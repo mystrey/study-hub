@@ -1,0 +1,16 @@
+{
+  "name": "阿中 · 标杆人物模仿学习索引",
+  "short_name": "学习索引",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f2",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

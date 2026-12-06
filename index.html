@@ -1,0 +1,2632 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="阿中学习索引" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cpolygon points='32,16 38,32 32,48 26,32' fill='%23fbbf24'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%230f766e'/%3E%3C/svg%3E" />
+  <title>阿中 · 标杆人物模仿学习索引与科研弹药库（v2.1 移动便携版）</title>
+  <style>
+    :root {
+      --bg: #f4f6f2;
+      --surface: #ffffff;
+      --surface-soft: #f8faf7;
+      --text: #15202b;
+      --text-muted: #526170;
+      --border: #dde4ea;
+      --border-strong: #c4d0db;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --accent-hover: #0b5d56;
+      --gold: #b45309;
+      --gold-soft: #fef3c7;
+      --danger: #b91c1c;
+      --danger-soft: #fee2e2;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --purple: #6d28d9;
+      --purple-soft: #f3e8ff;
+      --orange: #c2410c;
+      --orange-soft: #ffedd5;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      --radius: 15px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0e1419;
+      --surface: #161f27;
+      --surface-soft: #1c2731;
+      --text: #e6edf3;
+      --text-muted: #93a4b5;
+      --border: #2a3642;
+      --border-strong: #3d4f60;
+      --accent: #2dd4bf;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --accent-hover: #5eead4;
+      --gold: #fbbf24;
+      --gold-soft: rgba(251, 191, 36, 0.14);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.14);
+      --blue: #60a5fa;
+      --blue-soft: rgba(96, 165, 250, 0.14);
+      --purple: #c084fc;
+      --purple-soft: rgba(192, 132, 252, 0.14);
+      --orange: #fb923c;
+      --orange-soft: rgba(251, 146, 60, 0.14);
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.34);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 26px 20px 80px;
+    }
+
+    /* Sticky mini topnav */
+    .quick-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(244, 246, 242, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 9px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    [data-theme="dark"] .quick-nav {
+      background: rgba(14, 20, 25, 0.9);
+    }
+    .quick-nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 3px 9px;
+      border-radius: 7px;
+      transition: all 0.15s ease;
+    }
+    .quick-nav a:hover {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 30px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #0f766e, #2563eb, #c2410c, #6d28d9);
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    .hero-sub {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 14px;
+      max-width: 820px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 12.8px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.16s ease;
+      text-decoration: none;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    [data-theme="dark"] .btn-primary { color: #0a1414; }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #fff;
+    }
+    [data-theme="dark"] .btn-primary:hover { color: #0a1414; }
+
+    /* Stats */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .stat-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .stat-value {
+      font-size: 18px;
+      font-weight: 750;
+      color: var(--text);
+    }
+    .progress-bar-wrap {
+      margin-top: 7px;
+      height: 6px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* Section Card */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 16.5px;
+      font-weight: 750;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-hint {
+      font-size: 12.5px;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    /* Matrix */
+    .matrix-wrap { overflow-x: auto; }
+    table.matrix {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.2px;
+    }
+    table.matrix th, table.matrix td {
+      text-align: left;
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    table.matrix th {
+      font-size: 11.8px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      font-weight: 700;
+    }
+    table.matrix tbody tr {
+      cursor: pointer;
+      transition: background 0.14s ease;
+    }
+    table.matrix tbody tr:hover { background: var(--accent-soft); }
+
+    .prio-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 6px;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .prio-P0 { background: #dc2626; color: #fff; }
+    .prio-P1 { background: #d97706; color: #fff; }
+    .prio-P2 { background: #2563eb; color: #fff; }
+    .prio-P3 { background: #64748b; color: #fff; }
+    .order-num {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+    .window-tag {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 11.2px;
+      font-weight: 650;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .pill-teal { background: var(--accent-soft); color: var(--accent); }
+    .pill-blue { background: var(--blue-soft); color: var(--blue); }
+    .pill-gold { background: var(--gold-soft); color: var(--gold); }
+    .pill-purple { background: var(--purple-soft); color: var(--purple); }
+    .pill-orange { background: var(--orange-soft); color: var(--orange); }
+    .pill-red { background: var(--danger-soft); color: var(--danger); }
+
+    /* Controls */
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .filter-tabs {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    [data-theme="dark"] .tab-btn.active { color: #0a1414; }
+    .right-tools {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      min-width: 230px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+
+    /* Role Model Cards */
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .person-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+      scroll-margin-top: 56px;
+    }
+    .person-card.highlight {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft), var(--shadow);
+    }
+    .card-header {
+      padding: 18px 22px 15px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      flex-wrap: wrap;
+      cursor: pointer;
+    }
+    .person-card.collapsed .card-header {
+      border-bottom: none;
+    }
+    .person-card.collapsed .card-body {
+      display: none;
+    }
+    .person-name-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .person-name {
+      margin: 0;
+      font-size: 19.5px;
+      font-weight: 750;
+    }
+    .person-role {
+      font-size: 13.2px;
+      color: var(--text-muted);
+      margin: 0 0 8px;
+    }
+    .why-match {
+      display: inline-block;
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 6px 11px;
+      border-radius: 6px;
+      max-width: 880px;
+    }
+    .header-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+    .card-progress-badge {
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .collapse-hint {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .card-body {
+      padding: 20px 22px 22px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .block-label {
+      font-size: 12.2px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin: 0 0 9px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Timeline */
+    .timeline {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .tl-step {
+      flex: 1 1 180px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .tl-year {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+    .tl-text { font-size: 12.8px; color: var(--text); }
+
+    /* Links Grid */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 9px;
+    }
+    .link-tile {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.15s ease;
+    }
+    .link-tile:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-1px);
+    }
+    .link-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .link-kind {
+      font-size: 10.8px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 5px;
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+    .link-title {
+      font-size: 13.2px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .link-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Imitate Two Columns */
+    .imitate-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 13px;
+    }
+    .box-do, .box-dont {
+      border-radius: 11px;
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .box-do { border-left: 4px solid var(--accent); }
+    .box-dont { border-left: 4px solid var(--danger); }
+    .box-title {
+      font-size: 13.2px;
+      font-weight: 750;
+      margin: 0 0 7px;
+    }
+    .box-do .box-title { color: var(--accent); }
+    .box-dont .box-title { color: var(--danger); }
+    .box-do ul, .box-dont ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.2px;
+    }
+    .box-do li, .box-dont li { margin-bottom: 5px; }
+    .box-do li:last-child, .box-dont li:last-child { margin-bottom: 0; }
+
+    /* Prompts box */
+    .prompts-box {
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 12.8px;
+    }
+    .prompts-box strong {
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 12.5px;
+    }
+    .prompts-box ol {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--text);
+    }
+    .prompts-box li { margin-bottom: 3px; }
+
+    /* Checklist & Notes */
+    .study-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 14px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+    .checklist { display: flex; flex-direction: column; gap: 7px; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--surface-soft);
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .check-item:hover { border-color: var(--accent); }
+    .check-item input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+    .check-item.done span {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .notes-wrap { display: flex; flex-direction: column; gap: 6px; }
+    .notes-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .save-status {
+      color: var(--accent);
+      font-weight: 600;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .save-status.show { opacity: 1; }
+    textarea.note-box {
+      width: 100%;
+      min-height: 124px;
+      resize: vertical;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--text);
+      padding: 10px 12px;
+      font-family: var(--font);
+      font-size: 13px;
+      line-height: 1.55;
+      outline: none;
+    }
+    textarea.note-box:focus {
+      border-color: var(--accent);
+      background: var(--surface);
+    }
+
+    /* Hubs & Ammo Grids */
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .hub-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .hub-box h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .hub-links {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 8px;
+    }
+    .hub-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      padding: 7px 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 13px;
+      transition: all 0.14s ease;
+    }
+    .hub-link:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .hub-link strong { color: var(--accent); }
+    .hub-link span { font-size: 12px; color: var(--text-muted); }
+
+    .ammo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 10px;
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .phase-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+    }
+    .phase-tag {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .phase-card h4 { margin: 0 0 6px; font-size: 14.5px; }
+    .phase-card p { margin: 0; font-size: 13px; color: var(--text-muted); }
+
+    .footer-note {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Law x Econ x IELTS Checklist Section */
+    .le-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .le-group {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .le-group-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .le-group-head h3 {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 750;
+    }
+    .le-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .le-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--surface);
+      transition: border-color 0.15s ease, opacity 0.15s ease;
+    }
+    .le-item:hover { border-color: var(--accent); }
+    .le-item input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .le-item-body {
+      flex: 1;
+      min-width: 0;
+      font-size: 12.8px;
+    }
+    .le-item-title {
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .le-item-title a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .le-item-title a:hover { text-decoration: underline; }
+    .le-item.done .le-item-title,
+    .le-item.done .le-item-title a {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+    .le-item.done { opacity: 0.78; }
+    .le-meta {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin: 4px 0;
+    }
+    .le-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+    .hidden { display: none !important; }
+
+    /* Portable Sync Modal & Mobile Helpers */
+    .env-banner {
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.56);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-panel {
+      width: 100%;
+      max-width: 560px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .modal-head h3 { margin: 0; font-size: 16.5px; }
+    .sync-code-area {
+      width: 100%;
+      min-height: 110px;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--text);
+      padding: 10px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      word-break: break-all;
+      resize: vertical;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .fab-top {
+      position: fixed;
+      right: 16px;
+      bottom: calc(18px + env(safe-area-inset-bottom));
+      z-index: 50;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--accent);
+      font-size: 18px;
+      font-weight: 800;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .fab-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    @media (max-width: 900px) {
+      .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .imitate-grid, .study-grid, .hub-grid, .roadmap-grid, .le-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      body { font-size: 14.5px; }
+      .container {
+        padding: 14px 12px calc(76px + env(safe-area-inset-bottom));
+      }
+      .quick-nav {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 6px;
+        padding: 8px 12px;
+      }
+      .quick-nav::-webkit-scrollbar { display: none; }
+      .quick-nav a {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        padding: 6px 10px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        font-size: 12.5px;
+      }
+      .hero {
+        padding: 18px 15px 16px;
+        border-radius: 14px;
+      }
+      h1 { font-size: 20px; }
+      .hero-sub { font-size: 13px; }
+      .hero-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+      }
+      .btn {
+        justify-content: center;
+        min-height: 38px;
+        padding: 8px 10px;
+        font-size: 12.5px;
+      }
+      .stats-row { gap: 8px; margin-top: 14px; padding-top: 14px; }
+      .stat-box { padding: 10px 11px; }
+      .stat-value { font-size: 16px; }
+      .section-card { padding: 15px 13px; border-radius: 13px; }
+      .controls { gap: 10px; }
+      .filter-tabs {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .filter-tabs::-webkit-scrollbar { display: none; }
+      .tab-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        min-height: 36px;
+        padding: 7px 12px;
+      }
+      .right-tools { width: 100%; }
+      .search-input {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+        min-height: 40px;
+      }
+      .card-header { padding: 14px 14px 12px; }
+      .person-name { font-size: 17.5px; }
+      .header-right {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .card-body { padding: 14px 14px 16px; gap: 15px; }
+      .links-grid, .ammo-grid { grid-template-columns: 1fr; }
+      .tl-step { flex: 1 1 100%; }
+      .check-item, .le-item { padding: 10px; gap: 10px; }
+      .check-item input[type="checkbox"],
+      .le-item input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin-top: 1px;
+      }
+      textarea.note-box, .sync-code-area { font-size: 16px; }
+      table.matrix { font-size: 12.2px; min-width: 620px; }
+      table.matrix th, table.matrix td { padding: 8px 8px; }
+      .hub-link {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="quick-nav">
+    <a href="#top">总览仪表盘</a>
+    <a href="#matrix-sec">12人拼装矩阵</a>
+    <a href="#people-sec">标杆深度档案</a>
+    <a href="#schools-sec">四大主力校直通车</a>
+    <a href="#ammo-sec">开源弹药与数据库</a>
+    <a href="#roadmap-sec">三阶段防吃灰排期</a>
+    <a href="#law-econ-sec">法经×雅思清单</a>
+  </nav>
+
+  <div class="container" id="top">
+    <div id="envBanner" class="env-banner hidden">
+      <span id="envBannerText"></span>
+      <button class="btn" id="dismissBannerBtn" type="button" style="flex-shrink:0;">知道了</button>
+    </div>
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">阿中专属科研与申博模仿雷达 · v2.1 移动便携版（2026-12-06）</div>
+          <h1>标杆人物模仿学习索引 &amp; 开源科研弹药库</h1>
+          <p class="hero-sub">
+            完整覆盖你锁定的<strong>四大主力校（UNC Tropsha / 荷兰 UU / Duke CBB / UW Seattle）</strong>、监管级 ER 开源标准、工业防泄露私教、人工耳蜗灯塔与法经×雅思清单——
+            <strong>单文件零依赖，支持电脑/手机同步码互传与“带数据便携 HTML”一键打包</strong>。
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn" id="themeToggle" type="button">深浅色</button>
+          <button class="btn" id="toggleAllBtn" type="button">全部折叠</button>
+          <button class="btn" id="syncCodeBtn" type="button">手机同步码</button>
+          <button class="btn" id="exportPortableBtn" type="button">保存便携网页</button>
+          <button class="btn" id="importBtn" type="button">导入 JSON</button>
+          <input type="file" id="importFile" accept=".json" class="hidden" />
+          <button class="btn" id="exportJsonBtn" type="button">备份 JSON</button>
+          <button class="btn btn-primary" id="exportMdBtn" type="button">导出笔记 (.md)</button>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-label">收录核验标杆（全覆盖 4 主力校）</div>
+          <div class="stat-value">12 位（组）真人</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">核验直达主页 / 代码库 / DOI / 讲座</div>
+          <div class="stat-value" id="totalLinksCount">0 条</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">模仿拆解完成度</div>
+          <div class="stat-value" id="progressText">0 / 0</div>
+          <div class="progress-bar-wrap"><div class="progress-bar-fill" id="progressBar"></div></div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">已写琢磨笔记</div>
+          <div class="stat-value" id="notesCount">0 / 12 位</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Quick Mapping Matrix -->
+    <section class="section-card" id="matrix-sec">
+      <div class="section-title">
+        <span>12 位标杆拼装模仿总览矩阵（点击任意行直达展开）</span>
+        <span class="section-hint">已按 🔥 P0 立刻开抄 → ⭐ P1 紧随 → 🎯 P2 春季套磁 → 🧭 P3 视野参考 严格排定 #1–#12 顺位</span>
+      </div>
+      <div class="matrix-wrap">
+        <table class="matrix">
+          <thead>
+            <tr>
+              <th>顺位与优先级</th>
+              <th>标杆人物</th>
+              <th>核心机构与当前去向</th>
+              <th>对应你的目标模块</th>
+              <th>最该立刻拆解偷师的一招</th>
+              <th>赛道标签</th>
+            </tr>
+          </thead>
+          <tbody id="matrixBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Filter & Search -->
+    <div class="controls" id="people-sec">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab-btn active" data-filter="all" type="button">全部 (12)</button>
+        <button class="tab-btn" data-filter="p0" type="button">🔥 P0 立刻抄 (3)</button>
+        <button class="tab-btn" data-filter="p1" type="button">⭐ P1 紧随 (3)</button>
+        <button class="tab-btn" data-filter="p2" type="button">🎯 P2 套磁对标 (4)</button>
+        <button class="tab-btn" data-filter="p3" type="button">🧭 P3 视野参考 (2)</button>
+        <button class="tab-btn" data-filter="unc" type="button">UNC Tropsha 系</button>
+        <button class="tab-btn" data-filter="nl" type="button">荷兰 UU &amp; 欧陆</button>
+        <button class="tab-btn" data-filter="duke" type="button">Duke CBB 轮转</button>
+        <button class="tab-btn" data-filter="uw" type="button">UW PBPK 跃迁</button>
+        <button class="tab-btn" data-filter="code" type="button">开源代码与防泄露</button>
+        <button class="tab-btn" data-filter="regulatory" type="button">ER 与监管标准</button>
+        <button class="tab-btn" data-filter="ci" type="button">人工耳蜗灯塔</button>
+      </div>
+      <div class="right-tools">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索姓名、学校、OSPREY、Papyrus、PBPK、MMP…" />
+      </div>
+    </div>
+
+    <!-- Cards Container -->
+    <main class="cards-stack" id="cardsContainer"></main>
+
+    <!-- 4 Target Schools Direct Hub -->
+    <section class="section-card" id="schools-sec" style="margin-top: 26px;">
+      <div class="section-title">
+        <span>四大核心主力校 · 官方入口、实验室与博士论文库直通车</span>
+        <span class="section-hint">按 2026-12-04 封板阵型排列，随时回查招生页、导师代码与公开学位论文</span>
+      </div>
+      <div class="hub-grid" id="schoolsHub"></div>
+    </section>
+
+    <!-- Open-source Tools & Databases Ammo Hub -->
+    <section class="section-card" id="ammo-sec">
+      <div class="section-title">
+        <span>计算毒理 &amp; ADMET 开源弹药库（数据、工具、标准、基准全挂齐）</span>
+        <span class="section-hint">直接服务第一综述微调、第二综述立论与 768 配对原创主线 A</span>
+      </div>
+      <div class="ammo-grid" id="ammoHub"></div>
+    </section>
+
+    <!-- 3-Phase Roadmap -->
+    <section class="section-card" id="roadmap-sec">
+      <div class="section-title">
+        <span>防“收藏吃灰”三阶段模仿排期（零额外负担，直接嵌进 8h/周）</span>
+        <span class="section-hint">每次只带着 1 个具体问题去抄作业，琢磨完立刻记进上方笔记框</span>
+      </div>
+      <div class="roadmap-grid">
+        <div class="phase-card">
+          <div class="phase-tag">阶段 1 · 2026.12 — 2027.01</div>
+          <h4>先抄代码工程与防泄露纪律</h4>
+          <p>重点刷 <strong>Pat Walters</strong>（Scaffold Split / MMP）+ <strong>James Wellnitz</strong>（GitHub 仓库结构）+ <strong>Gerard van Westen</strong>（QSPRpred / CAPRICHO 数据清洗哲学），直接落地到你的 768 配对原创主线 A 与 5 项 pytest 单测。</p>
+        </div>
+        <div class="phase-card">
+          <div class="phase-tag">阶段 2 · 2027.02 — 2027.04</div>
+          <h4>再抄论文叙事与监管级标准</h4>
+          <p>精读 <strong>Vinicius Alves</strong> 1 篇 AD 代表作 + <strong>Kamel Mansouri</strong>（CERAPP / OPERA）+ <strong>Joseph Romano</strong>（ComptoxAI 开源工具写作），完成第一综述轻量微调、2027 春季硕士开题与英文去生态化术语统一。</p>
+        </div>
+        <div class="phase-card">
+          <div class="phase-tag">阶段 3 · 2027.03 — 2027.06</div>
+          <h4>四校套磁精准对标 + 耳蜗无障碍前置</h4>
+          <p>翻 <strong>Weize Huang / Faye Zhang / Ping Zhao</strong>（UW PBPK）、<strong>Thomas Dorlo</strong>（荷兰 UU 定量药理与 UU 博士论文库）、<strong>Graham Holt</strong>（Duke CBB OSPREY）定死 4 校套磁切入点；同步读 <strong>J. Tilak Ratnanather</strong> 访谈并落地 2027.03–04 雅思 Special Arrangements。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Law x Economics x IELTS Light-Study Checklist -->
+    <section class="section-card" id="law-econ-sec">
+      <div class="section-title">
+        <span>法学 × 经济学 × 雅思 7.0+ 轻学资源清单（独立休闲线 · 可勾选）</span>
+        <span class="card-progress-badge" id="leProgressBadge">0 / 16 已完成</span>
+      </div>
+      <p class="section-hint" style="margin: -4px 0 14px;">
+        每周碎片 1–3 小时随缘点菜，不打卡、不挤占科研；所有音视频均按「官方精准英文字幕 / 完整 Transcript」听觉友好标准筛选，勾选自动存入本地 localStorage。
+      </p>
+      <div class="le-grid" id="lawEconHub"></div>
+    </section>
+
+    <div class="footer-note">
+      本地单文件学习中枢（v2.1 移动便携版）· 零外部依赖 · 支持手机同步码互传与“保存便携网页”一键打包随身带走。
+    </div>
+  </div>
+
+  <!-- Sync Code Modal -->
+  <div id="syncModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>手机 ↔ 电脑一键同步码</h3>
+        <button class="btn" id="closeSyncBtn" type="button">关闭</button>
+      </div>
+      <div id="syncMsg" style="font-size:13px;color:var(--text-muted);"></div>
+      <textarea id="syncCodeBox" class="sync-code-area" placeholder="在此粘贴 AZHONG_SYNC_V1:... 同步码"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="copySyncBtn" type="button">复制本机同步码</button>
+        <button class="btn" id="applySyncBtn" type="button">粘贴后点此导入恢复</button>
+      </div>
+    </div>
+  </div>
+
+  <button id="fabTop" class="fab-top" type="button" aria-label="回到顶部">↑</button>
+  <script id="embedded-state" type="application/json">{}</script>
+
+  <script>
+    const PEOPLE = [
+      {
+        id: "alves",
+        name: "Dr. Vinicius M. Alves",
+        cnAlias: "维尼修斯·阿尔维斯",
+        role: "Novartis（瑞士巴塞尔）Principal Scientist II · 前 UNC Tropsha 实验室研究助理教授",
+        badge: "UNC #1 · 非欧美名校逆袭进诺华",
+        pillClass: "pill-teal",
+        tags: ["unc", "regulatory"],
+        matchAnchor: "非英美本土名校起步 → 凭 QSAR/毒理切入 UNC Tropsha 组 → 拿到诺华巴塞尔 Principal Scientist II，与你“非传统名校 CS → 华师生态 → UNC Tropsha → 欧美大药企”的跃迁路径高度同构。",
+        matrixShort: "UNC 熟手主场 / 非名校逆袭大药企",
+        matrixAction: "学他把毒理 QSAR 写成带清洗 + 适用域(AD) + 工业可用性的顶刊论文",
+        timeline: [
+          { year: "本科–2017", text: "巴西戈亚斯联邦大学（UFG）完成本硕博（药学/分子建模），期间通过联合研究切入 UNC Tropsha 实验室" },
+          { year: "2018–2021", text: "UNC-Chapel Hill 博士后 → NIEHS 研究员 → UNC Eshelman 药学院研究助理教授（Pred-hERG、急性毒性与皮肤致敏 QSAR）" },
+          { year: "现职", text: "诺华（Novartis，瑞士巴塞尔）Global Discovery Chemistry · Principal Scientist II，负责 CADD / 化学信息学与数据科学" }
+        ],
+        links: [
+          { kind: "ORCID", title: "ORCID 官方履历与论文全表", url: "https://orcid.org/0000-0002-6182-1748", desc: "完整核对他的每一步头衔跃迁、合作网络与每年产出节奏" },
+          { kind: "实验室", title: "UNC Molecular Modeling Lab (MML)", url: "https://molecularmodelinglab.github.io/", desc: "Tropsha 实验室官网，含团队、校友去向与开源预测工具全家桶" },
+          { kind: "代码库", title: "MML GitHub（STopTox / PhaKinPro）", url: "https://github.com/molecularmodelinglab", desc: "看 Tropsha 组怎么把毒理/PK 模型打包成可复跑代码与服务" },
+          { kind: "代表作 DOI", title: "Universal QSAR & AD（Food Chem Toxicol 2018）", url: "https://doi.org/10.1016/j.fct.2017.04.008", desc: "跨化妆品/药物/农药评估通用模型与适用域边界，极度贴合你的跨体系定位" },
+          { kind: "代表作 DOI", title: "Pred-hERG（Mol Inform 2015）", url: "https://doi.org/10.1002/minf.201500040", desc: "把心脏毒性 QSAR 做成可解释贡献图与在线工具的经典范本" },
+          { kind: "代表作 DOI", title: "皮肤致敏与渗透 QSAR（TAAP 2015）", url: "https://doi.org/10.1016/j.taap.2014.12.013", desc: "与 NIEHS/NICEATM 联合，看毒理机制如何融入 QSAR 建模" },
+          { kind: "方法圣经", title: "QSAR without borders（Chem Soc Rev 2020）", url: "https://doi.org/10.1039/D0CS00098A", desc: "Tropsha/Muratov 团队方法学权威综述，第一综述微调与原创必引" },
+          { kind: "公开讲座", title: "YouTube 讲座与学术报告检索", url: "https://www.youtube.com/results?search_query=%22Vinicius+Alves%22+QSAR+Tropsha", desc: "听他如何用英文向工业界与监管界汇报 QSAR 适用域与模型可信度" },
+          { kind: "论文检索", title: "Google Scholar 全量文献检索", url: "https://scholar.google.com/scholar?q=%22Vinicius+M.+Alves%22+Tropsha+QSAR", desc: "按时间倒序看他从巴西读博到进诺华的研究焦点转移" }
+        ],
+        imitateDo: [
+          "逐段拆解他 2018 年《Food Chem Toxicol》的摘要与讨论：学他如何把“模型在哪些化学空间会失效”写成核心学术贡献。",
+          "研究他与 UNC Tropsha 早期“先靠扎实合作/技术问题建立信任，再进入实验室”的破冰思路，直接迁移到你 2027 春季套磁信。",
+          "模仿他把“预测毒理”包装成大药企药物化学团队关心的 ADMET / 早期风险筛查语言，彻底去生态标签。"
+        ],
+        imitateDont: [
+          "不要在硕士 8h/周内模仿他搭建重型 Web 服务器（如 Pred-hERG 网站）；你的阶段只要干净的 Python 包 + GitHub + pytest。",
+          "他在巴西读完博士才去 UNC 做博后，你目标是硕士后直接申 PhD，必须把研一 GPA 90+、IELTS ≥ 7.0 和第一篇 ES&T 提前钉死。"
+        ],
+        prompts: [
+          "他这篇 2018 论文是如何定义“跨领域适用域失效”的？哪两句可以直接化用到我 768 配对 ER × CTox 论文里？",
+          "作为非欧美名校背景，他最初靠什么拿到了 UNC Tropsha 的强信任？我在 2027 春季发套磁邮件时能拿出什么等价筹码？"
+        ],
+        checklist: [
+          "打开 ORCID 完整浏览 Vinicius Alves 2014–2023 年论文清单，标出 2 篇最贴近“适用域/毒理机制”的精读目标",
+          "精读《Food Chem Toxicol 2018》（10.1016/j.fct.2017.04.008）的 Method 与 Applicability Domain 部分，摘录 5 句可化用英文表述",
+          "浏览 MML 官网（molecularmodelinglab.github.io），记录 Tropsha 组近 3 年最新工具命名风格与研究偏好"
+        ]
+      },
+      {
+        id: "wellnitz",
+        name: "Dr. James Wellnitz",
+        cnAlias: "詹姆斯·韦尔尼茨",
+        role: "Eli Lilly（礼来）Frontier AI · UNC Tropsha & Popov 组 2026 届博士",
+        badge: "UNC #2 · 同辈直系师兄 & GitHub 样板",
+        pillClass: "pill-blue",
+        tags: ["unc", "code"],
+        matchAnchor: "2026 年刚从你最喜欢的 UNC Tropsha 组毕业并直入礼来 Frontier AI——时代完全同步，他的 GitHub 工程标准就是你 2027.10 网申前的直接参照系。",
+        matrixShort: "UNC 同辈师兄 / GitHub 仓库规范",
+        matrixAction: "直接照抄他的开源包目录结构、README、测试规范与博士期药企实习节奏",
+        timeline: [
+          { year: "2021", text: "普渡大学（Purdue）生物与数据科学学士（Biology & Data Science）" },
+          { year: "2021–2026", text: "UNC Eshelman 药学院博士（Alexander Tropsha & Konstantin Popov 联合指导），攻克超大规模化学库 ML 筛选与 DNA 编码库（DEL）开源工程" },
+          { year: "读博期–2026", text: "在 Animol Discovery、Orogen Therapeutics 等 Biotech 实战历练后，加入 Eli Lilly（礼来）Frontier AI 团队" }
+        ],
+        links: [
+          { kind: "GitHub", title: "个人 GitHub 主页（@jimmyjbling）", url: "https://github.com/jimmyjbling", desc: "最直接的同辈代码样板：看他怎么组织项目、写提交记录与 README" },
+          { kind: "代码库", title: "ChemGED（molecularmodelinglab/ChemGED）", url: "https://github.com/molecularmodelinglab/ChemGED", desc: "化学结构近似图编辑距离 Python 包，看标准打包、测试与文档写法" },
+          { kind: "代码库", title: "DELi（Popov-Lab-UNC/DELi）", url: "https://github.com/Popov-Lab-UNC/DELi", desc: "DNA 编码库数据分析开源包，看工业级可复跑科研软件工程规范" },
+          { kind: "实验室", title: "UNC MML 团队与全量 Alumni 列表", url: "https://molecularmodelinglab.github.io/team/", desc: "对照查看他及其他 Tropsha 组近届博士的工业界去向（Novartis/Vertex/Lilly）" },
+          { kind: "论文检索", title: "Google Scholar 全量文献检索", url: "https://scholar.google.com/scholar?q=%22James+Wellnitz%22+Tropsha+UNC", desc: "看 Tropsha 组 2023–2026 最新博士论文选题与算法风向" }
+        ],
+        imitateDo: [
+          "照抄 ChemGED / DELi 的仓库骨架（pyproject.toml、tests/、清晰 README、一键复现命令）来搭建你原创主线 A 的 768 配对代码库。",
+          "学习他“发方法论文的同时交付干净 Python 工具包”的双交付意识——这比只甩一堆乱七八糟的 Notebook 杀伤力大十倍。",
+          "复制他博士期间去 Biotech/药企实习的节奏：以后面试 UNC/Duke/UW 导师时，把“是否支持暑期大药企实习”当第一试金石。"
+        ],
+        imitateDont: [
+          "不要被他的“十亿级虚拟筛选 / DEL”方向带偏；你当前 8h/周死守 768 配对 ER × CTox 代谢条件转移与细胞毒性遮蔽，不卷 GPU 算力战。",
+          "不为了凑 star 去做花哨的开源运营，先把 5 项防泄露 pytest 单测和主表复现跑通。"
+        ],
+        prompts: [
+          "ChemGED 与 DELi 的 README 结构、配置文件与 tests/ 写法中，哪 3 个细节我本周就能搬进自己的 768 原创仓库？",
+          "他的本科是数据科学+生物，进 Tropsha 组靠的是什么核心技能？我 CS/AI 本科的优势怎么最大化对齐？"
+        ],
+        checklist: [
+          "花 15 分钟翻看 github.com/jimmyjbling 与 ChemGED 仓库目录结构，列出一份 5 条仓库规范清单",
+          "把清单里的 README 结构（问题定义、安装、一键复现、防泄露测试）直接套进原创主线 A 项目",
+          "查看 UNC MML 官网近 3 年 Alumni 列表，记下 2–3 位进大药企的师兄师姐姓名作为未来调研对象"
+        ]
+      },
+      {
+        id: "holt",
+        name: "Dr. Graham T. Holt（+ Donald Lab → Ten63 校友群）",
+        cnAlias: "格雷厄姆·霍尔特 / 杜克 CBB 校友群",
+        role: "Duke University CBB PhD（2022，Bruce Donald 组）· OSPREY 核心作者（同组校友孵化 Ten63 Therapeutics）",
+        badge: "Duke CBB #1 · 轮转主场直系校友",
+        pillClass: "pill-blue",
+        tags: ["duke", "code"],
+        matchAnchor: "你锁定的 #3 主力校 **Duke CBB PhD** 直系毕业样本！展示 CS/算法背景如何在 Duke CBB 做出可证明开源药物设计软件（OSPREY3），同组博士校友 Marcel Frenkel / Jonathan Jou / Mark Hallen 更是直接凭此创立 AI 抗癌药企 Ten63。",
+        matrixShort: "Duke CBB 直系校友 / 开源算法落地药企",
+        matrixAction: "研究 Duke CBB 博士论文结构、OSPREY3 开源工程与 CS 背景切入生物医药的打法",
+        timeline: [
+          { year: "读博（Duke CBB）", text: "进入杜克大学计算生物学与生物信息学项目（CBB PhD），加入 Bruce R. Donald 实验室（CS + 生化交叉）" },
+          { year: "2022 博士毕业", text: "完成 CBB 博士论文《Ensemble-based Computational Protein Design》，成为开源算法套件 OSPREY 核心贡献者" },
+          { year: "同组产业化", text: "Donald Lab CBB/CS 博士校友 Marcel Frenkel（CEO）、Jonathan Jou、Mark Hallen 基于 OSPREY 孵化 Ten63 Therapeutics（AI 药物发现）" }
+        ],
+        links: [
+          { kind: "个人主页", title: "Graham T. Holt 个人学术主页", url: "https://grahamtholt.com/", desc: "直接看 Duke CBB 毕业博士如何展示论文、软件贡献与个人学术叙事" },
+          { kind: "核心代码库", title: "Duke Donald Lab · OSPREY3 GitHub", url: "https://github.com/donaldlab/OSPREY3", desc: "杜克 CBB 王牌开源药物/蛋白设计软件，看严谨算法与工程代码标准" },
+          { kind: "孵化药企", title: "Ten63 Therapeutics（Donald Lab 衍生）", url: "https://ten63tx.com/", desc: "看杜克 CBB 实验室的底层算法是如何转化为真实 AI 制药公司护城河的" },
+          { kind: "项目官网", title: "Duke CBB PhD 官方项目页", url: "https://medschool.duke.edu/education/biomedical-phd-programs/computational-biology-and-bioinformatics-program", desc: "核对首年 3 次轮转机制、课程先修补足规则与导师名单" },
+          { kind: "跨组参考", title: "Duke Benjamin Goldstein Lab（临床 ML）", url: "https://biostat.duke.edu/goldstein-lab", desc: "Duke 临床预测建模与算法决策支持标杆组（CBB 轮转潜在强选择）" },
+          { kind: "论文检索", title: "Google Scholar · Graham Holt & Donald Lab", url: "https://scholar.google.com/scholar?q=%22Graham+T.+Holt%22+%22Bruce+R.+Donald%22+OSPREY", desc: "看 Duke CBB 偏算法方向的代表作结构与数学严谨度要求" }
+        ],
+        imitateDo: [
+          "研究 Graham Holt 主页与 Duke CBB 论文范式：Duke CBB 极看重“**用 CS/数学的严谨性（provable / principled）去解决真实生物医药问题**”，千万别把自己包装成只会调包跑黑盒的流水线选手。",
+          "写 Duke CBB 文书（SOP）时，明确点出你本科 CS/AI（数据结构 95、AI 93、算法 86）+ 硕士计算毒理防泄露建模的交叉身份，并说明首年 3 次轮转如何对接结构药物设计/临床预测/DCRI 定量药理。",
+          "学他们“把核心方法沉淀为有长期维护价值的开源工具”，这是 Duke CBB 招生官和工业界都最买单的硬凭证。"
+        ],
+        imitateDont: [
+          "不要在硕士阶段为了迎合 Donald Lab 去硬学蛋白结构设计或分子动力学；Duke CBB 是**统一大池招生 + 首年 3 次自由轮转**，你用最拿手的 768 代谢条件转移 + 防泄露方法学进去，轮转时再选具体组。"
+        ],
+        prompts: [
+          "看 Graham Holt 的个人主页，他在介绍科研工作时是如何平衡“算法创新”与“生物医药意义”的？",
+          "如果拿到 Duke CBB 面试，我如何用 90 秒说明“我为什么选择 CBB 而不是纯统计，且 3 次轮转打算分别去哪三类实验室”？"
+        ],
+        checklist: [
+          "浏览 grahamtholt.com，记录他的个人简介与项目展示结构（未来做你自己的 GitHub Pages 学术主页直接参考）",
+          "打开 Duke CBB 官网核对先修课说明与首年 3 次轮转规则，对照自己研一生物课成绩单",
+          "翻阅 github.com/donaldlab/OSPREY3 的文档组织方式，感受顶级 CS+Bio 实验室的工程气质"
+        ]
+      },
+      {
+        id: "dorlo",
+        name: "Prof. Dr. Thomas P. C. Dorlo（+ Huitema 体系）",
+        cnAlias: "托马斯·多洛 / 乌得勒支定量药理体系",
+        role: "乌普萨拉大学定量药理教授 · 前荷兰乌得勒支大学（UU）助理教授 & NKI 资深研究员（Huitema 核心合作体系）",
+        badge: "荷兰 UU #1 · 欧陆定量药理直系路径",
+        pillClass: "pill-orange",
+        tags: ["nl", "uw"],
+        matchAnchor: "你 #2 欧陆主力校 **荷兰乌得勒支大学（UU）+ Prof. Alwin Huitema** 临床药理/定量药理（Pharmacometrics / PK-PD / PBPK）体系里走出的正教授标杆，直连欧洲定量药理最高殿堂。",
+        matrixShort: "荷兰 UU 定量药理 / 雇员博成长线",
+        matrixAction: "通过 UU 开源博士论文库（dspace）拆解 Huitema 体系博士的 4–5 年论文结构",
+        timeline: [
+          { year: "荷兰起步", text: "扎根荷兰癌症研究所（NKI）临床药理部与乌得勒支大学（UU）药理体系，深耕群体药代动力学（PopPK）、PK/PD 与 PBPK 建模" },
+          { year: "UU & NKI", text: "任乌得勒支大学（UU）药流行病与临床药理助理教授、NKI 资深研究员，与 Alwin Huitema 长期联合培养定量药理博士生" },
+          { year: "现职", text: "瑞典乌普萨拉大学（Uppsala University，全球定量药理圣地）药学院正教授（Pharmacometrics / Tropical Pharmacology）" }
+        ],
+        links: [
+          { kind: "ORCID", title: "Thomas Dorlo ORCID 完整履历", url: "https://orcid.org/0000-0003-3076-8435", desc: "看荷兰定量药理学者如何从临床药代建模一路做到欧洲名校正教授" },
+          { kind: "目标博导", title: "Prof. Alwin Huitema ORCID（UU/UMC Utrecht）", url: "https://orcid.org/0000-0003-1939-4639", desc: "你荷兰 UU 主力目标博导的完整论文与联合培养网络（UMC Utrecht / Máxima / NKI）" },
+          { kind: "博士论文库", title: "乌得勒支大学（UU）官方开放博士论文库", url: "https://dspace.library.uu.nl/", desc: "宝藏！直接搜 \"Huitema\" 或 \"Legler\" 下载真实 UU 博士论文全文，看清毕业到底需要几篇文章" },
+          { kind: "欧陆大联盟", title: "VHP4Safety 荷兰虚拟人安全评估官网", url: "https://www.vhp4safety.nl/", desc: "UU Prof. Juliette Legler 统筹的荷兰国家级 NAMs/NGRA 平台，看荷兰雇员博岗位风向" },
+          { kind: "开源代码", title: "VHP4Safety GitHub 组织仓库", url: "https://github.com/VHP4Safety", desc: "看荷兰国家级无动物安全评估项目的 FAIR 数据与模型工程规范" },
+          { kind: "论文检索", title: "Google Scholar · Dorlo & Huitema 定量药理", url: "https://scholar.google.com/scholar?q=%22Thomas+Dorlo%22+%22Alwin+Huitema%22+pharmacometrics", desc: "了解荷兰 UU/NKI 体系 PopPK / PBPK 论文的常规体例与统计方法" }
+        ],
+        imitateDo: [
+          "立刻善用 **UU 官方开放博士论文库（dspace.library.uu.nl）**：直接搜 `Huitema` 和 `Legler`，下载 2 本 2023–2025 年刚答辩的真实 UU 博士论文目录——你会彻底明白荷兰雇员博 4–5 年是怎么靠 4–5 篇成体系论文拿证的。",
+          "熟悉荷兰多导师制度（2 Promotors + Copromotor）和雇员博招聘逻辑（岗位挂钩具体基金如 VHP4Safety / NWO / Máxima，看重立刻能干活的量化建模技能 + 硕士学位证）。",
+          "把你的 2028.06 提前拿硕士证作为投递 UU / UvA / RUG 雇员博的黄金入场券。"
+        ],
+        imitateDont: [
+          "荷兰合同写 4 年但 Rathenau Instituut 统计全国平均拿证约 4.8–5 年，做人生和财务预期时按 4.5–5 年算，别轻信“3.5 年稳毕业”。",
+          "投递 UU VHP4Safety 相关岗位时，务必先核实最终授位学院是否为 UIPS/药学/生命科学非环境口，且绝不碰奖学金制博士（promotiestudent）。"
+        ],
+        prompts: [
+          "从 dspace.library.uu.nl 翻开 1 本 Huitema 指导的近期博士论文目录，它包含几篇原创文章、用了哪些建模工具（NONMEM / R / Python）？",
+          "如果 2028 年春夏我拿着 ES&T 录用 + 768 原创仓库 + 硕士证申请荷兰 UU 雇员博，Cover Letter 里最该突出哪 3 条即战力？"
+        ],
+        checklist: [
+          "打开 dspace.library.uu.nl 搜索 \"Alwin Huitema\"，下载并翻看 1 本 2023–2025 年 UU 定量药理博士论文目录",
+          "浏览 vhp4safety.nl 与 github.com/VHP4Safety，记下 2 个与你 ER/代谢/NAMs 最贴近的 Case Study",
+          "核对 Huitema 的 ORCID 近 3 年合作者名单，了解他与 UMC Utrecht / Princess Máxima 的日常联合指导模式"
+        ]
+      },
+      {
+        id: "vanwesten",
+        name: "Prof. Dr. Gerard J. P. van Westen",
+        cnAlias: "杰拉德·范·韦斯滕",
+        role: "荷兰莱顿大学（LACDR）AI 与药物化学正教授 · KNCV 金质奖章得主（2023）",
+        badge: "荷兰 #2 · 欧陆 QSAR/ADMET 开源王者",
+        pillClass: "pill-orange",
+        tags: ["nl", "code", "regulatory"],
+        matchAnchor: "荷兰乃至全欧洲计算药学、QSAR/ADMET 与数据清洗开源生态的头号标杆（QSPRpred、Papyrus、CAPRICHO、DrugEx），深度参与欧盟 EU-ToxRisk / eTRANSAFE 安全毒理大项目。",
+        matrixShort: "荷兰开源计算药学 / 数据清洗标杆",
+        matrixAction: "学习他团队 CAPRICHO“绝不静默丢数据”清洗哲学与 QSPRpred 模块化架构",
+        timeline: [
+          { year: "2001–2007", text: "荷兰莱顿大学生物药学硕士（Bio-Pharmaceutical Sciences）" },
+          { year: "2007–2013", text: "莱顿大学 LACDR 博士（强生 Janssen 资助），主攻蛋白化学计量学（Proteochemometrics）与多靶点建模" },
+          { year: "2012–2015", text: "英国剑桥 EMBL-EBI（ChEMBL 数据库核心组）居里夫人跨学科博士后" },
+          { year: "2016–至今", text: "莱顿大学助理教授 → AI 与药物化学正教授；获 2023 荷兰化学会 KNCV 金质奖章；领衔 Oncode Accelerator AI 平台" }
+        ],
+        links: [
+          { kind: "个人主页", title: "Gerard van Westen 官方个人主页", url: "https://gjpvanwesten.nl/", desc: "看欧洲顶配计算药学大牛的履历、项目合作网络与科研理念" },
+          { kind: "GitHub 组织", title: "CDDLeiden 实验室全部开源仓库", url: "https://github.com/CDDLeiden", desc: "欧洲最高产的计算药物发现开源库之一，代码质量极高" },
+          { kind: "QSAR 引擎", title: "QSPRpred（CDDLeiden/QSPRpred）", url: "https://github.com/CDDLeiden/QSPRpred", desc: "模块化 Python QSAR 建模库，看数据切分、超参搜索与模型封装最佳实践" },
+          { kind: "清洗数据集", title: "Papyrus-scripts（大规模清洗活性库）", url: "https://github.com/CDDLeiden/Papyrus-scripts", desc: "论文 DOI 10.1186/s13321-022-00672-x，学习标准化大规模生物活性数据治理" },
+          { kind: "清洗论文", title: "Papyrus 论文（J Cheminform 2023）", url: "https://doi.org/10.1186/s13321-022-00672-x", desc: "精读他们对质量分级与数据来源可追溯的设计思路" },
+          { kind: "生成式工具", title: "DrugEx（CDDLeiden/DrugEx）", url: "https://github.com/CDDLeiden/DrugEx", desc: "论文 DOI 10.1021/acs.jcim.3c00434，了解荷兰计算药学界如何做多目标分子优化" },
+          { kind: "公开讲座", title: "YouTube 学术报告与访谈检索", url: "https://www.youtube.com/results?search_query=%22Gerard+van+Westen%22+QSAR+AI", desc: "听他讲如何把 AI 模型做成药物化学家真正敢用、愿意用的工具" }
+        ],
+        imitateDo: [
+          "直接吸收他团队 **CAPRICHO** 的核心信条——**“Never silently drop data（绝不静默丢弃数据）”**：这与你在 768 配对表里单列 12 个缺失 SMILES 审计账本、显式处理 `tcpl` 阴性 `AC50` 陷阱和 `HITC < 0` 负尾的理念 100% 契合！",
+          "参考 **QSPRpred** 的轻量模块化分层（data → descriptors → splits → models → evaluation），让你原创主线 A 的代码既极简又透着资深计算化学工程师的审美。",
+          "如果未来荷兰滚动池扩展，莱顿大学 LACDR（离乌得勒支仅 40 分钟火车，同样享受荷兰雇员博待遇与医保）也是极佳的跨校学术参照系。"
+        ],
+        imitateDont: [
+          "不要在硕士阶段照搬 DrugEx 去做强化学习分子生成（De Novo Generation）；你主攻的是“条件转移 + 细胞毒性遮蔽 + 适用域拒识”，做减法才能打穿。"
+        ],
+        prompts: [
+          "QSPRpred 的仓库架构里，哪一层最值得我借鉴来保持 768 原创代码干净、不写面条脚本？",
+          "“Never silently drop data” 这句话怎么变成我原创论文数据清洗一节里的核心亮点？"
+        ],
+        checklist: [
+          "打开 github.com/CDDLeiden/QSPRpred 浏览 README 与目录分层，记下 2 条可借鉴的代码组织技巧",
+          "速读 Papyrus（10.1186/s13321-022-00672-x）摘要与数据质控图，对照强化自己的 768 数据卫生规则",
+          "在 YouTube 听 15 分钟 Gerard van Westen 的报告，熟悉荷兰计算药学界的沟通风格与核心关切"
+        ]
+      },
+      {
+        id: "mansouri",
+        name: "Dr. Kamel Mansouri",
+        cnAlias: "卡迈勒·曼苏里",
+        role: "NIH / NIEHS / NICEATM Staff Scientist（北卡 RTP）· OPERA / CERAPP 核心带头人",
+        badge: "监管标杆 · ER 受体 + 开源 QSAR 权威",
+        pillClass: "pill-gold",
+        tags: ["regulatory", "code", "unc"],
+        matchAnchor: "你综述和原创里绕不开的 CERAPP（雌激素受体 ER）与 OPERA 开源套件正出自他手——他把“环境/内分泌计算毒理”做成了 EPA、ECHA 与跨国药企/日化共用的监管标准。",
+        matrixShort: "ER 受体开源基准 / OECD 监管规范",
+        matrixAction: "学他把数据清洗、QMRF 报告、适用域与透明基准做到监管机构敢直接采用",
+        timeline: [
+          { year: "博士", text: "意大利米兰比可卡大学（居里夫人奖学金 ECO-ITN）计算化学 / 化学信息学博士" },
+          { year: "博士后/EPA", text: "美国 EPA 计算毒理中心（CCTE）ORISE / 合作研究员，牵头 CERAPP（32,000+ 化学物 ER 全球协同预测）" },
+          { year: "现职", text: "北卡 RTP · NIH/NIEHS/NICEATM Staff Scientist，主导 OPERA、CoMPARA、CATMoS 与 ICE 平台（与 UNC Tropsha 长期合作）" }
+        ],
+        links: [
+          { kind: "ORCID", title: "ORCID 官方履历与出版全表", url: "https://orcid.org/0000-0002-6426-8036", desc: "完整追踪从欧洲博士到美国 EPA/NIEHS 监管科学核心的成长线" },
+          { kind: "代码库", title: "OPERA 官方 GitHub（kmansouri/OPERA）", url: "https://github.com/kmansouri/OPERA", desc: "包含开源代码、公开数据集、以及极珍贵的 OECD QMRF 报告模板" },
+          { kind: "官方平台", title: "NIEHS / NICEATM ICE 平台", url: "https://ice.ntp.niehs.nih.gov/", desc: "看 OPERA / CERAPP 模型与高通量毒理数据如何真正服务于监管决策" },
+          { kind: "必读 DOI", title: "CERAPP: ER 活性协同预测（EHP 2016）", url: "https://doi.org/10.1289/ehp.1510267", desc: "你 ER 赛道必读地基：看结合/激动/拮抗拆分与共识评估框架" },
+          { kind: "必读 DOI", title: "OPERA 开源 QSAR 套件（J Cheminform 2018）", url: "https://doi.org/10.1186/s13321-018-0263-1", desc: "看他如何按 OECD 五原则写结构标准化、特征选择与适用域边界" },
+          { kind: "扩展 DOI", title: "CoMPARA 雄激素受体（EHP 2020）", url: "https://doi.org/10.1289/EHP5580", desc: "同套方法跨受体复用的示范（帮你写论文 Discussion 的泛化展望）" },
+          { kind: "扩展 DOI", title: "CATMoS 急性毒性协同建模（EHP 2021）", url: "https://doi.org/10.1289/EHP8495", desc: "看工业界与监管机构如何评估多终点/多类别毒性模型的实用性" },
+          { kind: "公开讲座", title: "YouTube OPERA / NICEATM 讲座检索", url: "https://www.youtube.com/results?search_query=%22Kamel+Mansouri%22+OPERA+QSAR", desc: "听他亲自拆解 OECD 验证原则与监管级适用域输出" }
+        ],
+        imitateDo: [
+          "把 OPERA 的结构清洗与 QMRF 报告字段直接用到你 768 配对数据集的清洗审计与技术文档里。",
+          "在第二综述与原创论文引言中，明确承接 CERAPP（静态无代谢 ER 预测的巅峰）→ 引出你的切口（±S9 代谢条件转移 + 75.3% 细胞毒性遮蔽），立意立刻站上巨人肩膀。",
+          "坚持“极简、透明、可审计 > 黑盒刷榜”的审美，这在北卡 RTP（UNC/Duke/NIEHS/EPA）与荷兰 UU（VHP4Safety）都是最受尊重的工程文化。"
+        ],
+        imitateDont: [
+          "不要在硕士阶段贪大去做“全球几十家单位协同的 Consensus 平台”或覆盖几十个终点；只把 768 配对 ER × CTox 这一口井打穿。",
+          "OPERA 早期含 MATLAB/桌面 GUI，你全程坚持轻量纯 Python（RDKit + scikit-learn）即可。"
+        ],
+        prompts: [
+          "CERAPP 解决的是静态 ER 预测，它最明显的盲区是什么？如何用 3 句话自然过渡到我的“±S9 条件转移 + 细胞毒性遮蔽”？",
+          "OPERA 里的 QMRF 报告强制披露哪些信息？我能否在自己的 GitHub 仓库里附一份精简版 Model Card / QMRF 摘要？"
+        ],
+        checklist: [
+          "打开 github.com/kmansouri/OPERA 查看 QMRF（QSAR Model Reporting Format）示例文档，记下监管级模型必报的 5 个字段",
+          "重温 CERAPP（10.1289/ehp.1510267）对 Binding / Agonist / Antagonist 与细胞毒性过滤的处理，写进原创主线 A 讨论提纲",
+          "浏览 ICE 平台（ice.ntp.niehs.nih.gov），熟悉北卡 RTP 监管计算毒理的现行工具生态"
+        ]
+      },
+      {
+        id: "walters",
+        name: "Dr. Pat Walters",
+        cnAlias: "帕特·沃尔特斯",
+        role: "资深工业界计算化学与 ML 领袖（前 Vertex / Relay Therapeutics）· OpenADMET 核心推动者",
+        badge: "代码私教 · 防泄露 & MMP 实战之王",
+        pillClass: "pill-teal",
+        tags: ["code"],
+        matchAnchor: "全球化学信息学界最硬核的“反虚假 SOTA”教父——他的博客、RDKit 工具包和 OpenADMET 几乎就是为你 768 配对原创主线 A（Scaffold Split、MMP 悬崖、统计显著性）免费定制的私教课。",
+        matrixShort: "工业界代码私教 / 防泄露与 MMP",
+        matrixAction: "直接用他的 useful_rdkit_utils 与教程模板写 Scaffold 切分、MMP 悬崖与配对检验",
+        timeline: [
+          { year: "Vertex 时期", text: "长期担任福泰制药（Vertex Pharmaceuticals）计算化学与建模全球负责人，深度参与真实药物发现管线" },
+          { year: "Relay 时期", text: "担任 Relay Therapeutics 计算化学首席科学家 / 资深计算负责人，推动物理建模与 ML 落地" },
+          { year: "开源生态", text: "运营 Practical Cheminformatics 博客、useful_rdkit_utils 与 OpenADMET 开源联盟，全网公开工业级防泄露验证代码" }
+        ],
+        links: [
+          { kind: "必刷博客", title: "Practical Cheminformatics 博客", url: "https://patwalters.github.io/", desc: "每周必刷宝库：专讲防泄露切分、活性悬崖、MMP、统计对比与戳穿水论文" },
+          { kind: "GitHub", title: "Pat Walters GitHub 主页", url: "https://github.com/PatWalters", desc: "工业界一线老炮的真实代码风格与日常工具库" },
+          { kind: "核心工具包", title: "useful_rdkit_utils（含 Scaffold/Butina 切分）", url: "https://github.com/PatWalters/useful_rdkit_utils", desc: "可直接 pip 安装或抄思路：Bemis-Murcko 骨架、环系分析、数据切分" },
+          { kind: "官方文档", title: "useful_rdkit_utils ReadTheDocs", url: "https://useful-rdkit-utils.readthedocs.io/", desc: "速查 API，省掉重复造轮子的时间" },
+          { kind: "实战教程", title: "practical_cheminformatics_tutorials", url: "https://github.com/PatWalters/practical_cheminformatics_tutorials", desc: "高质量 Jupyter Notebook 集合：QSAR、特征、模型对比与可视化" },
+          { kind: "博客代码", title: "practical_cheminformatics_posts", url: "https://github.com/PatWalters/practical_cheminformatics_posts", desc: "每篇爆款技术文章的完整可复跑代码（含统计比较与 MMP 示例）" },
+          { kind: "开源联盟", title: "OpenADMET 官网与盲测挑战", url: "https://openadmet.org/", desc: "ARPA-H 等支持的 ADMET 开放科学联盟，跟踪 CYP/hERG 等前沿盲测标准" },
+          { kind: "公开讲座", title: "YouTube 工业界 ML 验证讲座检索", url: "https://www.youtube.com/results?search_query=%22Pat+Walters%22+cheminformatics+machine+learning", desc: "听他犀利吐槽学术界常见数据泄露坑，帮你提前避掉所有审稿人雷点" }
+        ],
+        imitateDo: [
+          "把他的“严格对比简单基线 + 骨架/聚类切分 + 非参数统计显著性检验”直接做成你原创主线 A 的标配验证流水线。",
+          "从他关于 Matched Molecular Pairs（MMP）与活性悬崖的博文里借现成 RDKit 脚本思路，在 756 个唯一 SMILES 上扫出最经典的“代谢活化/细胞毒性遮蔽悬崖”案例图。",
+          "学习他写技术文字的直白风格：零废话、零防御性套话、用图和统计数直接说话。"
+        ],
+        imitateDont: [
+          "不要一次性把他的几百个 Notebook 全克隆下来学——按需索取，本月只精读与你 768 项目直接相关的 2–3 篇（切分、基线比较、MMP）。"
+        ],
+        prompts: [
+          "Pat Walters 为什么反复强调随机切分会制造虚假高分？在我的 756 化合物数据里，Bemis-Murcko Scaffold 与 Butina 聚类切分各会暴露什么问题？",
+          "他的 MMP 分析里怎么定义“有意义的活性悬崖”？在我的 22 个活化 / 17 个失活样本里，如何挑出最具说服力的 3 对悬崖案例？"
+        ],
+        checklist: [
+          "在 patwalters.github.io 精读 1 篇关于 Dataset Splitting（Scaffold / Butina）与模型统计对比的博文",
+          "在 practical_cheminformatics_posts 或 tutorials 里找到 1 份 MMP / Activity Cliff 示例代码并跑通思路",
+          "查阅 useful_rdkit_utils 文档，确认 Bemis-Murcko Scaffold 提取与去盐规范化函数是否可直接复用"
+        ]
+      },
+      {
+        id: "huang",
+        name: "Dr. Weize Huang",
+        cnAlias: "黄伟泽",
+        role: "Genentech（基因泰克）临床药理与 PK 科学家 · UW Seattle Isoherranen 组 PhD",
+        badge: "UW #1 · Isoherranen 组直系进 Genentech",
+        pillClass: "pill-purple",
+        tags: ["uw"],
+        matchAnchor: "你梦校天花板 #4（UW Seattle Pharmaceutics · Dr. Nina Isoherranen 组）的直系博士校友，专攻药物与代谢物机制 PBPK 建模并直入基因泰克。",
+        matrixShort: "UW Isoherranen 直系校友 / 代谢 PBPK",
+        matrixAction: "精读他 2 篇博士代表作 + 翻实验室 GitHub，摸透套磁 Isoherranen 的精准切口",
+        timeline: [
+          { year: "本科", text: "普渡大学（Purdue）生物化学学士" },
+          { year: "Pharm.D. & ~2020 PhD", text: "华盛顿大学西雅图分校（UW Seattle）Pharm.D. 与药剂学博士（导师 Dr. Nina Isoherranen），攻克动态肾脏与代谢物机制 PBPK" },
+          { year: "现职", text: "Genentech（基因泰克）临床药理与药代动力学（Clinical Pharmacology / PK）建模与仿真科学家" }
+        ],
+        links: [
+          { kind: "实验室代码", title: "UW Isoherranen Lab GitHub", url: "https://github.com/Isoherranen-Lab", desc: "直接看目标导师组的开源代码库、编程语言习惯与建模重点" },
+          { kind: "代表作 DOI", title: "CKD 机制肾清除 PBPK（CPT:PSP 2020）", url: "https://doi.org/10.1002/psp4.12553", desc: "看机制 PBPK 如何一步步做生理假设、参数标定与临床验证" },
+          { kind: "代表作 DOI", title: "尿液 pH 对母体/代谢物 PBPK（JPET 2020）", url: "https://doi.org/10.1124/jpet.120.264994", desc: "最贴近你的“母体-代谢物处置”视角，套磁 Isoherranen 前必翻" },
+          { kind: "代表作 DOI", title: "采样位点对 PBPK 的关键影响（JPET 2020）", url: "https://doi.org/10.1124/jpet.119.262154", desc: "极佳的方法学反思范本：挑出领域默认忽略的隐性假设并量化其误差" },
+          { kind: "代表作 DOI", title: "动态机制肾脏模型（CPT:PSP 2018）", url: "https://doi.org/10.1002/psp4.12321", desc: "了解他博士课题从基础框架搭建到应用拓展的递进结构" },
+          { kind: "论文检索", title: "Google Scholar 全量文献检索", url: "https://scholar.google.com/scholar?q=%22Weize+Huang%22+Isoherranen+PBPK", desc: "看他毕业进入 Genentech 后的工业界发文章与关注点变化" }
+        ],
+        imitateDo: [
+          "看懂他《Sampling Site Has a Critical Impact on PBPK Modeling》的选题心法：不靠堆复杂公式，而是抓住领域习以为常的一个隐性漏洞（就像你抓住 AIME 里的 75.3% 细胞毒性遮蔽和 tcpl 阴性 AC50 陷阱！）做深做透。",
+          "翻一遍 github.com/Isoherranen-Lab，提前摸清 Isoherranen 组用 R / Python 做 PK 统计建模的风格，让 2027 春季套磁一击即中。"
+        ],
+        imitateDont: [
+          "Weize 有 Pharm.D. 临床药学背景，你绝不要去硬背临床药理学或硕士期间从零手写整套 PBPK 微分方程；你的王牌是 CS/AI + 统计建模 + 代谢条件转移，带着这套优势进去补机制动力学。"
+        ],
+        prompts: [
+          "Isoherranen 组在 GitHub 上公开了哪些模型代码？她最在意“代谢物定量建模”的哪一个痛点，能跟我的第二综述对接上？",
+          "他的《采样位点影响 PBPK》跟我发现的“75.3% 细胞毒性遮蔽影响 ER 转移判定”在论证结构上有哪些神似之处？"
+        ],
+        checklist: [
+          "浏览 github.com/Isoherranen-Lab，记下该组使用的语言、模型类型和最近更新的仓库",
+          "速读 Weize Huang 2020 JPET（采样位点或代谢物 PBPK）摘要与图件，提炼 1 个能写进 Isoherranen 套磁信的真实技术问题",
+          "对照自己的研一成绩单进度，牢记 UW Seattle 需要 12–18+ 硕士学分冲到 90+ 分以稳过 Scholaro 3.0 线"
+        ]
+      },
+      {
+        id: "unadkat_alumni",
+        name: "Dr. Zufei \"Faye\" Zhang & Dr. Olena Anoshchenko",
+        cnAlias: "张祖斐（FDA）/ 奥莱娜（Gilead）",
+        role: "UW Seattle Unadkat 组直系博士双子星 · 分别去往美国 FDA CDER 与 Gilead Sciences",
+        badge: "UW #2 · Unadkat 组直通 FDA & Gilead",
+        pillClass: "pill-purple",
+        tags: ["uw", "regulatory"],
+        matchAnchor: "UW Seattle Pharmaceutics 另一位顶级大牛 **Dr. Jashvant Unadkat**（UWRAPT 默沙东/基因泰克/辉瑞大药企联盟主席）门下的直系博士毕业样本——直接展示“机制外推建模”毕业进 FDA 与大药企的真实路径。",
+        matrixShort: "UW Unadkat 校友 / 转运体与 PBPK 外推",
+        matrixAction: "学习“Part I 模型构建敏感性分析 + Part II 独立验证”的经典两段式方法论写法",
+        timeline: [
+          { year: "2017（Faye Zhang）", text: "在 UW Seattle Jashvant Unadkat 组连续发表母胎 PBPK 奠基两部曲（*DMD* Part I & Part II），博士毕业后进入美国 FDA CDER" },
+          { year: "2021（Olena Anoshchenko）", text: "在 Unadkat 组用蛋白组学相对表达因子（REF）+ PBPK 成功预测 P-gp 底物人体暴露，博士毕业进入 Gilead Sciences" }
+        ],
+        links: [
+          { kind: "经典 DOI", title: "母胎 PBPK Part I: 构建与敏感性分析（DMD 2017）", url: "https://doi.org/10.1124/dmd.116.073916", desc: "看顶级药代刊如何做系统参数敏感性分析与机制归因" },
+          { kind: "经典 DOI", title: "母胎 PBPK Part II: 模型验证（DMD 2017）", url: "https://doi.org/10.1124/dmd.116.073957", desc: "看什么叫严丝合缝的“先冻结模型，再用独立体外/临床数据做验证”" },
+          { kind: "经典 DOI", title: "蛋白组 REF + PBPK 外推 P-gp（DMD 2021）", url: "https://doi.org/10.1124/dmd.121.000538", desc: "看“体外数据 → 人体跨体系外推（IVIVE）”如何靠定量因子打通" },
+          { kind: "院系官网", title: "UW Seattle 药剂学系官方页", url: "https://sop.washington.edu/department-of-pharmaceutics/", desc: "查看 Unadkat / Isoherranen / Joanne Wang 与 UWRAPT 联盟动态" },
+          { kind: "论文检索", title: "Google Scholar · Faye Zhang & Unadkat", url: "https://scholar.google.com/scholar?q=%22Zufei+Zhang%22+%22Jashvant+Unadkat%22+PBPK", desc: "追踪华人博士校友从 UW 读博到进入 FDA 审评体系的完整研究脉络" }
+        ],
+        imitateDo: [
+          "学习 Faye Zhang“把模型构建/敏感性分析（Part I）与严格验证边界（Part II）彻底拆清”的科学纪律，让评审一眼看出你的验证没有偷看测试集。",
+          "在申请 UW Pharmaceutics 时，把 **Isoherranen（代谢物 DDI/PBPK）** 与 **Unadkat（转运体/IVIVE/UWRAPT 药企联盟）** 列为双目标导师，大幅提高匹配命中率。"
+        ],
+        imitateDont: [
+          "同样不要在硕士期硬开母胎生理模型或湿实验蛋白组测定；只借他们的“跨体系定量外推与验证逻辑”去反哺你的体外 ±S9 转移基准。"
+        ],
+        prompts: [
+          "为什么 UW Pharmaceutics 毕业生能稳定成批进入 FDA CDER、Genentech、Gilead 和 Pfizer？他们博士期间的核心交付物有什么共性？",
+          "我在套磁 Unadkat 或 Isoherranen 时，如何把自己“定量跨体系外推 + 失效边界审计”的工作翻译成他们熟悉的 IVIVE / DDI 语境？"
+        ],
+        checklist: [
+          "速读 Faye Zhang 2017 DMD Part I/II 摘要与验证图，学习“先建模、后独立验证”的严谨表述",
+          "在 UW 药剂学系官网核对 2027 申请季时间线（通常 12 月 1 日截止）与先修数学/微积分说明"
+        ]
+      },
+      {
+        id: "zhao",
+        name: "Dr. Ping Zhao",
+        cnAlias: "赵平",
+        role: "比尔及梅琳达·盖茨基金会定量科学高级项目官 · 前美国 FDA 临床药理部 PBPK 科学负责人",
+        badge: "UW #3 · 华人 PBPK 与 FDA 监管天花板",
+        pillClass: "pill-purple",
+        tags: ["uw", "regulatory"],
+        matchAnchor: "中国本科 → UW Seattle 药剂学 PhD → 辉瑞/安进 → 美国 FDA 执笔国家 PBPK 指导原则，帮你看清“定量建模 + 监管决策标准”这条赛道十年后的最高天花板。",
+        matrixShort: "长期天花板 / 监管建模话语权",
+        matrixAction: "读懂 FDA 审评员究竟如何评判一个定量模型的“预期用途与置信边界”",
+        timeline: [
+          { year: "1994", text: "北京医科大学（现北大医学部）药学学士" },
+          { year: "2002", text: "华盛顿大学西雅图分校（UW Seattle）药剂学博士（PhD in Pharmaceutics）" },
+          { year: "2002–2008", text: "Pfizer（辉瑞）、Sonus、Amgen（安进）DMPK 与临床药理科学家" },
+          { year: "2008–2017", text: "美国 FDA 临床药理部 PBPK 科学负责人，执笔 FDA 首份 PBPK 监管指导原则（2016）并主导 DDI 指南更新" },
+          { year: "2017–至今", text: "比尔及梅琳达·盖茨基金会（西雅图）定量科学高级项目官，用定量药理支持全球健康药物研发" }
+        ],
+        links: [
+          { kind: "经典 DOI", title: "FDA 审评中的 PBPK 应用（CPT 2011）", url: "https://doi.org/10.1038/clpt.2010.298", desc: "理解“监管级模型”和“发灌水论文的模型”之间最本质的分水岭" },
+          { kind: "规范 DOI", title: "FDA PBPK 最佳实践规范（CPT 2012）", url: "https://doi.org/10.1038/clpt.2012.68", desc: "学习工业界与监管界如何用“预期用途 + 置信边界”做模型验证" },
+          { kind: "实证 DOI", title: "CYP3A 诱导剂 FDA PBPK 审查分析（AAPS J 2016）", url: "https://doi.org/10.1208/s12248-015-9824-3", desc: "看代谢酶诱导/抑制定量外推在真实新药申报里的通过与失败边界" },
+          { kind: "公开讲座", title: "YouTube FDA / PBPK 报告检索", url: "https://www.youtube.com/results?search_query=%22Ping+Zhao%22+PBPK+FDA", desc: "听顶级监管科学家如何谈模型可信度与不确定性沟通" },
+          { kind: "论文检索", title: "Google Scholar 全量文献检索", url: "https://scholar.google.com/scholar?q=%22Ping+Zhao%22+FDA+PBPK", desc: "按高引排序浏览监管定量药理的核心议题演变" }
+        ],
+        imitateDo: [
+          "借他的 FDA 审评视角武装你的论文与面试：所有模型都先问“服务什么决策（Context of Use）？什么条件下可以放行？超出什么边界必须拒识并做实验？”——这正是你 2D AD 与 Abstention 的灵魂。",
+          "看清五高赛道的底层真相：越靠近**法规决策边界与临床/安全拍板**的定量建模，越抗 AI 替代、护城河越深。"
+        ],
+        imitateDont: [
+          "他是 20 年资深行业领袖，不拿他的履历给自己制造焦虑；把他当成校准 10 年职业大方向（高护城河、远离低端流水线）的北极星即可。"
+        ],
+        prompts: [
+          "CPT 2012 里提到的“模型置信度与决策风险匹配（fit-for-purpose）”原则，怎么用在我第一综述的 PBK/QIVIVE 展望段里？"
+        ],
+        checklist: [
+          "快速浏览 CPT 2012（10.1038/clpt.2012.68）摘要与框架图，提炼 3 条“监管级验证”关键词放进第一/二综述展望",
+          "把“Context of Use（预期用途）与失效判据”写进你未来所有博士面试的 2 分钟自我介绍里"
+        ]
+      },
+      {
+        id: "romano",
+        name: "Dr. Joseph D. Romano",
+        cnAlias: "约瑟夫·罗马诺",
+        role: "宾夕法尼亚大学（UPenn）医学院生物信息与药理助理教授 · ComptoxAI 作者",
+        badge: "跨学科标杆 · 生信/AI 切入计算毒理",
+        pillClass: "pill-teal",
+        tags: ["code", "regulatory"],
+        matchAnchor: "非传统毒理出身，凭生物医学信息学 + 自动化 ML + 开源计算毒理工具（ComptoxAI）在 UPenn 医学院站稳教职，并与 Trevor Penning 深度合作——完美示范“CS/生信人如何降维做计算毒理”。",
+        matrixShort: "跨学科生信切计算毒理 / 开源工具打法",
+        matrixAction: "看他如何把 ToxCast/毒理数据做成标准化开源工具并发表在 Chem Res Toxicol",
+        timeline: [
+          { year: "本科", text: "佛蒙特大学（UVM）分子遗传学学士" },
+          { year: "硕士 & 博士", text: "哥伦比亚大学（Columbia）生物医学信息学博士（PhD in Biomedical Informatics），主攻计算生物与数据挖掘" },
+          { year: "博后 → 现职", text: "UPenn Jason Moore 组博后（AutoML / TPOT / 基准测试 PMLB）→ 开发 ComptoxAI → UPenn 医学院 DBEI & 系统药理系助理教授" }
+        ],
+        links: [
+          { kind: "实验室主页", title: "Romano Lab 官网（romanolab.org）", url: "https://romanolab.org/", desc: "看跨学科 AI + 计算毒理年轻教授如何包装课题组定位与开源产品" },
+          { kind: "核心代码库", title: "ComptoxAI GitHub（RomanoLab/comptox_ai）", url: "https://github.com/RomanoLab/comptox_ai", desc: "计算毒理开源数据基础设施与 ML 工具包，直接对标你的软件交付感" },
+          { kind: "代表作 DOI", title: "ComptoxAI（Chem Res Toxicol 2022，与 Penning 合著）", url: "https://doi.org/10.1021/acs.chemrestox.2c00074", desc: "必读！看懂如何把“开源毒理软件框架”发进顶级毒理化学期刊" },
+          { kind: "代表作全文", title: "Semantic Graph & QSAR 毒理（PSB 2022, PMC）", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714189/", desc: "看生信/ML 顶会视角下如何评判计算毒理的预测任务" },
+          { kind: "论文检索", title: "Google Scholar 全量文献检索", url: "https://scholar.google.com/scholar?q=%22Joseph+D.+Romano%22+ComptoxAI", desc: "跟踪他 2023–2026 年在计算毒理与生物医学 AI 的最新工作" }
+        ],
+        imitateDo: [
+          "精读他发在 *Chem. Res. Toxicol.*（2022）的 ComptoxAI 论文结构：学他怎么把一个工程感很强的 Python/数据框架讲出毒理学与监管价值，而不是写成枯燥的软件说明书。",
+          "留意他从 AutoML 基准（PMLB）跨入毒理的打法——“把机器学习里成熟的防泄露与基准测试标准带进毒理学”，正是你的杀手锏！"
+        ],
+        imitateDont: [
+          "不盲目照搬他的重型 Neo4j 知识图谱架构（你 8h/周坚决不做 Neo4j 全家桶）；同时牢记 UPenn PSIP 2026–27 合同明文排除人工耳蜗，在他和 Penning 处保持学术交流与合作视野，未获医保书面例外前不作安全位。"
+        ],
+        prompts: [
+          "ComptoxAI 那篇 *Chem. Res. Toxicol.* 论文的摘要、引言和案例验证是怎么组织的？如果我原创主线 A 走出口 B（768 无泄露基准 + 诊断工具），能照抄哪几节结构？"
+        ],
+        checklist: [
+          "浏览 romanolab.org 与 github.com/RomanoLab/comptox_ai，观察他的项目文档与毒理基准包装方式",
+          "速读 10.1021/acs.chemrestox.2c00074 摘要与方法框图，作为你第二综述与原创软件论文的参考样板"
+        ]
+      },
+      {
+        id: "ratnanather",
+        name: "Dr. J. Tilak Ratnanather",
+        cnAlias: "蒂拉克·拉特纳纳瑟",
+        role: "约翰斯·霍普金斯大学（JHU）生物医学工程系（BME）与计算医学研究所副教授 · 白宫 PAESMEM 奖得主",
+        badge: "听障灯塔 · 人工耳蜗 + 欧美顶校终身轨",
+        pillClass: "pill-red",
+        tags: ["ci"],
+        matchAnchor: "先天双侧极重度听损、2012 年植入人工耳蜗、数学/计算背景出身，在你的候选校 JHU BME 站稳终身轨，并获白宫总统奖专门指导听障学生攻读 STEMM 博士。",
+        matrixShort: "人工耳蜗 / 欧美顶校无障碍实操",
+        matrixAction: "学他在欧美顶校与国际会议中坦然用好无障碍支持，彻底打消听损心理内耗",
+        timeline: [
+          { year: "本科", text: "伦敦大学学院（UCL）数学学士（该校首位先天极重度听损数学本科生）" },
+          { year: "1989", text: "牛津大学（University of Oxford）数学博士（DPhil），专攻流体力学数值分析" },
+          { year: "2012", text: "在约翰斯·霍普金斯医院植入人工耳蜗，切身经历成人 CI 康复与听觉适应" },
+          { year: "现职与荣誉", text: "JHU BME / CIS / 计算医学研究所副教授；主导 NIDCD 资助的 STEMM-HEAR 听障生医科研指导项目；获白宫 PAESMEM 奖、AIMBE Fellow（2022）、OHBM 包容冠军奖（2026）" }
+        ],
+        links: [
+          { kind: "官方主页", title: "JHU BME 官方教授主页", url: "https://www.bme.jhu.edu/people/faculty/tilak-ratnanather/", desc: "查看他在 JHU BME 的正式职衔、计算医学研究与听障指导履历" },
+          { kind: "实验室页", title: "JHU CIS 个人与科研主页", url: "http://cis.jhu.edu/~tilak/", desc: "了解他的计算解剖学、听觉生物力学与指导项目详情" },
+          { kind: "必读专访", title: "JHU 人物特稿《Can You Hear Me Now?》", url: "https://engineering.jhu.edu/magazine-archive/fall-2015/can-you-hear-me-now/", desc: "必读！详述他的求学经历、人工耳蜗康复过程以及如何帮助听障 STEM 学者" },
+          { kind: "公开讲座", title: "YouTube 听障 STEM 指导与访谈检索", url: "https://www.youtube.com/results?search_query=%22Tilak+Ratnanather%22+cochlear+STEM", desc: "直接看他在公开场合谈无障碍支持与听障研究者的职业发展" },
+          { kind: "论文检索", title: "Google Scholar 全量文献检索", url: "https://scholar.google.com/scholar?q=%22J.+Tilak+Ratnanather%22", desc: "查看他在计算医学与听觉训练技术领域的学术产出" }
+        ],
+        imitateDo: [
+          "精读 JHU 特稿《Can You Hear Me Now?》，学他把人工耳蜗与无障碍安排当作极其专业、平常的工作条件去主动沟通，而不是藏着掖着的内耗包袱。",
+          "直接把这种“前置专业沟通”的习惯用到 2027.03–04 申请 IELTS Special Arrangements、以及未来欧美网申面试（提前申请实时字幕/安静收音环境）与医保条款书面核实中。",
+          "记住一个硬事实：在美国（ADA 法规 + Duke/UW 合同明文覆盖）与荷兰（法定无既往症拒保 + UMC Utrecht 专业中心），高水平定量学者佩戴科利耳人工耳蜗完全有成熟制度托底。"
+        ],
+        imitateDont: [
+          "他的科研主业是脑影像计算解剖与耳蜗生物力学，不需要为了贴近他而换方向；你是来借他的欧美听障 STEM 学者生存经验与无障碍实操打法的。"
+        ],
+        prompts: [
+          "读完《Can You Hear Me Now?》，他在面对学术会议、嘈杂讨论或新环境时，最实用的一招自我倡导（self-advocacy）是什么？",
+          "面向 2027 年欧美博士线上面试，我可以提前准备哪 2 句简短礼貌的英文话术，确保实时字幕和音频清晰度万无一失？"
+        ],
+        checklist: [
+          "完整读完 JHU 人物专访《Can You Hear Me Now?》，记录 3 条对欧美读博/开会/面试最有启发的实操细节",
+          "把 2027 年 3–4 月“备妥 2 年内英文医学证明 + 联系考点申请 IELTS Special Arrangements”钉进个人日程提醒",
+          "写一段 3 句话、不卑不亢的英文无障碍沟通模板（用于未来线上面试申请开启自动字幕或清晰麦克风）"
+        ]
+      }
+    ];
+
+    const SCHOOLS_HUB = [
+      {
+        title: "熟手主场 #1 · UNC-Chapel Hill（美）",
+        badge: "CBMC / BBSP-BCB · 🟡 待核完整 CI Booklet",
+        pill: "pill-teal",
+        links: [
+          { name: "Tropsha MML 实验室官网", url: "https://molecularmodelinglab.github.io/", note: "团队、Alumni、STopTox/PhaKinPro" },
+          { name: "UNC MML GitHub 组织", url: "https://github.com/molecularmodelinglab", note: "全部开源 QSAR/化学信息学工具" },
+          { name: "UNC BBSP 博士总入口", url: "https://www.med.unc.edu/oge/bbsp/", note: "大类轮转招生与时间线" },
+          { name: "NIEHS / NICEATM ICE（同在 RTP）", url: "https://ice.ntp.niehs.nih.gov/", note: "紧邻 UNC 的计算毒理监管生态" }
+        ]
+      },
+      {
+        title: "熟手欧陆主场 #2 · 乌得勒支大学 UU（荷）",
+        badge: "UIPS / UMC Utrecht 雇员博 · 🟢 CI 过关",
+        pill: "pill-orange",
+        links: [
+          { name: "UU 开放博士论文库（dspace）", url: "https://dspace.library.uu.nl/", note: "搜 Huitema / Legler 免费读真博士论文" },
+          { name: "VHP4Safety 虚拟人安全平台", url: "https://www.vhp4safety.nl/", note: "荷兰国家级 NAMs/NGRA 联合体" },
+          { name: "VHP4Safety GitHub 仓库", url: "https://github.com/VHP4Safety", note: "查看项目技术栈与 FAIR 规范" },
+          { name: "莱顿 CDDLeiden（荷兰开源参照）", url: "https://github.com/CDDLeiden", note: "QSPRpred / Papyrus / DrugEx" }
+        ]
+      },
+      {
+        title: "轮转主场 #3 · 杜克大学 Duke（美）",
+        badge: "CBB PhD · 3 次轮转 · 🟢 177页 COC 过关",
+        pill: "pill-blue",
+        links: [
+          { name: "Duke CBB PhD 官方项目页", url: "https://medschool.duke.edu/education/biomedical-phd-programs/computational-biology-and-bioinformatics-program", note: "5年全奖 $43,775 + 首年3次轮转" },
+          { name: "Bruce Donald Lab · OSPREY3", url: "https://github.com/donaldlab/OSPREY3", note: "Duke CBB 核心算法药物设计开源库" },
+          { name: "Ten63 Therapeutics（Donald 组孵化）", url: "https://ten63tx.com/", note: "了解算法实验室向 AI 药企转化路径" },
+          { name: "Benjamin Goldstein Lab", url: "https://biostat.duke.edu/goldstein-lab", note: "Duke 临床预测建模与统计 ML" }
+        ]
+      },
+      {
+        title: "跃迁天花板 #4 · 华盛顿大学 UW Seattle（美）",
+        badge: "Pharmaceutics PhD · 🟢 99页 GAIP 过关",
+        pill: "pill-purple",
+        links: [
+          { name: "UW 药剂学系官方页", url: "https://sop.washington.edu/department-of-pharmaceutics/", note: "全美前三 PBPK/DMPK，截止约12.01" },
+          { name: "Isoherranen Lab GitHub", url: "https://github.com/Isoherranen-Lab", note: "目标博导组开源 PK/清除建模代码" },
+          { name: "Weize Huang PBPK 代表作", url: "https://doi.org/10.1002/psp4.12553", note: "Isoherranen 组机制建模标杆论文" },
+          { name: "Faye Zhang 母胎 PBPK 验证", url: "https://doi.org/10.1124/dmd.116.073957", note: "Unadkat 组直通 FDA CDER 范本" }
+        ]
+      }
+    ];
+
+    const AMMO_HUB = [
+      { kind: "核心数据集", title: "AIME 2022 Dryad 官方原始表（768配对）", url: "https://doi.org/10.5061/dryad.s4mw6m97m", desc: "Hopperstad & Deisenroth 2022 CC0 数据包（人工浏览器下载核对浓度上限）" },
+      { kind: "原文锚点", title: "AIME 2022 原论文（Toxicol Sci）", url: "https://doi.org/10.1093/toxsci/kfac019", desc: "你 768 配对 ER × CTox 原创主线 A 的核心实验数据源原文" },
+      { kind: "2026 对话新文", title: "Msemakweli et al. 2026（Comput Toxicol）", url: "https://doi.org/10.1016/j.comtox.2026.100456", desc: "ToxCast 细胞毒性过滤边界审计新文，用于精准凸显你 ±S9 遮蔽差异化" },
+      { kind: "开源标准", title: "OPERA（kmansouri/OPERA）", url: "https://github.com/kmansouri/OPERA", desc: "OECD QSAR 五原则 + QMRF 报告 + CERAPP/CoMPARA 监管级开源套件" },
+      { kind: "工业盲测", title: "OpenADMET 官网与 GitHub", url: "https://github.com/OpenADMET", desc: "CYP/hERG 等 ADMET 开放数据集与工业级盲测评估基准" },
+      { kind: "防泄露工具", title: "useful_rdkit_utils（Pat Walters）", url: "https://github.com/PatWalters/useful_rdkit_utils", desc: "RDKit 清洗、Bemis-Murcko 骨架提取与 Butina/Scaffold 切分利器" },
+      { kind: "建模框架", title: "QSPRpred（CDDLeiden）", url: "https://github.com/CDDLeiden/QSPRpred", desc: "荷兰莱顿大学模块化 QSAR/ADMET Python 框架" },
+      { kind: "活性大库", title: "Papyrus-scripts（高质量 ChEMBL 清洗）", url: "https://github.com/CDDLeiden/Papyrus-scripts", desc: "学习大规模生物活性数据质控、分级与防静默丢弃规范" },
+      { kind: "毒理框架", title: "ComptoxAI（RomanoLab）", url: "https://github.com/RomanoLab/comptox_ai", desc: "计算毒理数据整合与 ML 工具包（Chem Res Toxicol 2022）" },
+      { kind: "基础引擎", title: "RDKit 官方文档", url: "https://www.rdkit.org/docs/", desc: "去盐、标准 SMILES、Morgan 指纹、Bemis-Murcko 骨架与 MMP API 速查" },
+      { kind: "监管数据库", title: "US EPA CompTox Chemicals Dashboard", url: "https://comptox.epa.gov/dashboard/", desc: "按 DTXSID 核查化学物结构、理化性质与 ToxCast/invitrodb 记录" },
+      { kind: "方法圣经", title: "QSAR without borders（Chem Soc Rev 2020）", url: "https://doi.org/10.1039/D0CS00098A", desc: "Tropsha 团队关于数据清洗、适用域与严格验证的必引权威综述" }
+    ];
+
+    const LAW_ECON_GROUPS = [
+      {
+        id: "courses",
+        title: "一、公开课（带官方字幕 / 逐字稿）",
+        pillClass: "pill-teal",
+        items: [
+          {
+            id: "le_course_justice",
+            title: "Harvard Justice (Michael Sandel)",
+            url: "https://justiceharvard.org/",
+            lang: "英文",
+            caption: "edX 精准字幕+可搜 Transcript",
+            desc: "法哲学、契约自由与市场道德边界（涨价法/代孕/电车难题）。配雅思：Task 2 伦理与政府干预母题 + 口语 Part 3 辩驳节奏。"
+          },
+          {
+            id: "le_course_gametheory",
+            title: "Yale Game Theory (Ben Polak, ECON 159)",
+            url: "https://oyc.yale.edu/economics/econ-159",
+            lang: "英文",
+            caption: "Open Yale 官方全套 Transcript",
+            desc: "纳什均衡、承诺与威慑，CS 思维极度丝滑。配雅思：先读稿预判再精听 5 分钟片段，攒策略/因果类学术词伙。"
+          },
+          {
+            id: "le_course_contract",
+            title: "HarvardX Contract Law (Charles Fried)",
+            url: "https://pll.harvard.edu/course/contract-law-trust-promise-contract",
+            lang: "英文",
+            caption: "edX 官方字幕 + 可下载文字稿",
+            desc: "承诺为何具法律约束力与违约救济，无缝衔接经济学“效率违约”。配雅思：拆解严密法律长难句，直击阅读细节定位。"
+          },
+          {
+            id: "le_course_finmarkets",
+            title: "Yale Financial Markets (Robert Shiller, ECON 252)",
+            url: "https://oyc.yale.edu/economics/econ-252",
+            lang: "英文",
+            caption: "Open Yale / Coursera 完整 Transcript",
+            desc: "风险定价、保险、公司治理、金融监管与行为偏差。配雅思：补齐金融监管场景词，练听力 Part 4 讲座结构。"
+          },
+          {
+            id: "le_course_mit1401",
+            title: "MIT OCW 14.01 微观经济学 (Jonathan Gruber)",
+            url: "https://ocw.mit.edu/search/?q=14.01+Principles+of+Microeconomics",
+            lang: "英文",
+            caption: "MIT OCW 官方完整 Transcript",
+            desc: "外部性、垄断、税收归宿、信息不对称，直白无废话。配雅思：快速建立政策利弊分析框架，直接搬进 Task 2 环保/税收题。"
+          }
+        ]
+      },
+      {
+        id: "blogs",
+        title: "二、英文博客与带文字稿播客",
+        pillClass: "pill-blue",
+        items: [
+          {
+            id: "le_blog_freakonomics",
+            title: "Freakonomics Radio",
+            url: "https://freakonomics.com/podcasts/",
+            lang: "英文",
+            caption: "官网每期 Full Transcript",
+            desc: "反直觉因果、政策带来的意外激励后果。配雅思：先扫文字稿抓论点再精听核心 3 分钟，案例直接做写作/口语例证。"
+          },
+          {
+            id: "le_blog_planetmoney",
+            title: "NPR Planet Money",
+            url: "https://www.npr.org/sections/money/",
+            lang: "英文",
+            caption: "NPR 官网附官方 Transcript",
+            desc: "15–20 分钟拆透版权、专利流氓、反垄断与定价权。配雅思：语速自然偏快，练“看稿→盲听复盘→抓转折词”抗噪。"
+          },
+          {
+            id: "le_blog_econtalk",
+            title: "EconTalk (Russ Roberts)",
+            url: "https://www.econtalk.org/",
+            lang: "英文",
+            caption: "官网每期官方完整 Transcript",
+            desc: "顶流法学家/经济学家深度长访谈。配雅思：拆解“让步—反驳”句式，拔高 Task 2 论证深度与口语 Part 3 思辨感。"
+          },
+          {
+            id: "le_blog_mr",
+            title: "Marginal Revolution (Cowen & Tabarrok)",
+            url: "https://marginalrevolution.com/",
+            lang: "英文",
+            caption: "纯文字博客 · 短平快日更",
+            desc: "150–400 词短评微观激励、AI 规制与新论文速评。配雅思：天然“今日选材”原矿，零负担练每日 3 分钟 C1 精读。"
+          },
+          {
+            id: "le_blog_lawfare",
+            title: "Lawfare",
+            url: "https://www.lawfaremedia.org/",
+            lang: "英文",
+            caption: "纯硬核法律分析文章为主",
+            desc: "专攻科技法、AI 治理、版权争议与宪法实务。配雅思：顶配 C1/C2 法律规范论述范本，直接供科技监管类写作。"
+          },
+          {
+            id: "le_blog_economist",
+            title: "The Economist (Free Exchange / Leaders)",
+            url: "https://www.economist.com/",
+            lang: "英文",
+            caption: "需订阅 · 官方英音朗读+原文",
+            desc: "经济学专栏与社论标杆。配雅思：直接对标雅思阅读最高难度与官方英音语音，精练一词多义与高级同义替换。"
+          }
+        ]
+      },
+      {
+        id: "books",
+        title: "三、书单（中英文搭配，挑着读不吃灰）",
+        pillClass: "pill-gold",
+        items: [
+          {
+            id: "le_book_lawsorder",
+            title: "《经济学语境下的法律规则》/ Law's Order (David Friedman)",
+            url: "http://www.daviddfriedman.com/",
+            lang: "中 / 英",
+            caption: "作者主页有免费英文网页版",
+            desc: "法经济学第一神书，用交易成本和激励打通财产、合同、侵权与刑法。配雅思：英文句式极清晰，直接摘“规则 vs 激励”核心论点。"
+          },
+          {
+            id: "le_book_legalanalyst",
+            title: "The Legal Analyst / 《法律人的思维工具》(Ward Farnsworth)",
+            url: "",
+            lang: "中 / 英",
+            caption: "每章仅几页 · 设计模式手册",
+            desc: "31 个法学×经济学思维工具（事前/事后视角、科斯定理、规则 vs 标准）。配雅思：单章点菜，每章可直出 Task 2 提纲。"
+          },
+          {
+            id: "le_book_metrics",
+            title: "《精通计量》/ Mastering 'Metrics (Angrist & Pischke)",
+            url: "",
+            lang: "中 / 英",
+            caption: "因果推断五把刀 · 幽默硬核",
+            desc: "随机实验、回归、IV、RDD、DID，一眼看穿“相关性冒充因果”。配雅思：精准区分 correlation vs causation，告别套路论证。"
+          },
+          {
+            id: "le_book_undercover",
+            title: "《卧底经济学》/ The Undercover Economist (Tim Harford)",
+            url: "",
+            lang: "中 / 英",
+            caption: "B2→C1 英文原版最丝滑",
+            desc: "用咖啡馆租金、二手车、医保讲透稀缺、信息不对称与外部性。配雅思：刷英文裸读手感，积攒地道日常经济 C1 表达。"
+          },
+          {
+            id: "le_book_circle",
+            title: "《圆圈正义》(罗翔)",
+            url: "",
+            lang: "中文",
+            caption: "纯休闲翻阅 · 零门槛",
+            desc: "补齐中文刑法法理底色：罪刑法定、形式正义与实质正义、法律谦抑。配雅思：建立不走极端、承认价值权衡的成熟思考底色。"
+          }
+        ]
+      }
+    ];
+
+    const PRIORITY_META = {
+      walters:        { order: 1,  tier: "P0", label: "P0 必抄", window: "2026.12–2027.01", whyOrder: "直接用于 768 原创首轮 Scaffold 切分、防泄露基线与 MMP 悬崖" },
+      wellnitz:       { order: 2,  tier: "P0", label: "P0 必抄", window: "2026.12–2027.01", whyOrder: "15 分钟抄完 UNC Tropsha 组 GitHub 仓库结构与 README 规范" },
+      alves:          { order: 3,  tier: "P0", label: "P0 必抄", window: "2026.12–2027.02", whyOrder: "同步支撑第一综述 Tropsha/AD 补强与原创去生态化英文叙事" },
+      mansouri:       { order: 4,  tier: "P1", label: "P1 核心", window: "2027.01–2027.03", whyOrder: "定死 2027 春季开题：承接 CERAPP 静态 ER → 引出 ±S9 与遮蔽" },
+      vanwesten:      { order: 5,  tier: "P1", label: "P1 核心", window: "2027.01–2027.03", whyOrder: "对齐 QSPRpred 模块分层与 CAPRICHO 绝不静默丢数据规范" },
+      ratnanather:    { order: 6,  tier: "P1", label: "P1 核心", window: "2027.02–2027.03", whyOrder: "配合 2027.03–04 提前搞定雅思 Special Arrangements 与面试无障碍" },
+      huang:          { order: 7,  tier: "P2", label: "P2 套磁", window: "2027.03–2027.05", whyOrder: "套磁 UW Isoherranen 前必翻代谢物 PBPK 代表作与实验室 GitHub" },
+      dorlo:          { order: 8,  tier: "P2", label: "P2 套磁", window: "2027.03–2027.05", whyOrder: "刷 UU 开放博士论文库（dspace），摸清荷兰雇员博真毕业门槛" },
+      holt:           { order: 9,  tier: "P2", label: "P2 套磁", window: "2027.04–2027.06", whyOrder: "对标 Duke CBB 个人主页与 CS+Bio 3 次轮转 SOP 叙事" },
+      unadkat_alumni: { order: 10, tier: "P2", label: "P2 套磁", window: "2027.04–2027.06", whyOrder: "补齐 UW Unadkat 组（UWRAPT 联盟）双导师套磁锚点" },
+      romano:         { order: 11, tier: "P3", label: "P3 参考", window: "按需速览",        whyOrder: "若原创走出口 B（开源基准工具论文），照抄 ComptoxAI 框架写法" },
+      zhao:           { order: 12, tier: "P3", label: "P3 参考", window: "按需速览",        whyOrder: "20 分钟读 CPT 2012 摘要，锚定 10 年监管建模天花板与面试格局" }
+    };
+
+    PEOPLE.forEach((p) => {
+      const m = PRIORITY_META[p.id] || { order: 99, tier: "P3", label: "P3 参考", window: "按需", whyOrder: "" };
+      p.order = m.order;
+      p.tier = m.tier;
+      p.prioLabel = m.label;
+      p.studyWindow = m.window;
+      p.whyOrder = m.whyOrder;
+      const tLower = m.tier.toLowerCase();
+      if (!p.tags.includes(tLower)) p.tags.push(tLower);
+    });
+    PEOPLE.sort((a, b) => a.order - b.order);
+
+    const STORAGE_KEY = "azhong_role_models_state_v1";
+    let storageAvailable = true;
+
+    function readEmbeddedState() {
+      try {
+        const el = document.getElementById("embedded-state");
+        if (!el || !el.textContent.trim()) return null;
+        const parsed = JSON.parse(el.textContent);
+        return parsed && typeof parsed === "object" && Object.keys(parsed).length ? parsed : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function loadState() {
+      const embedded = readEmbeddedState();
+      let local = null;
+      try {
+        const testKey = "__azhong_ls_test__";
+        localStorage.setItem(testKey, "1");
+        localStorage.removeItem(testKey);
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) local = JSON.parse(raw);
+      } catch {
+        storageAvailable = false;
+      }
+
+      let chosen = { checks: {}, notes: {}, theme: "light", collapsed: {}, updatedAt: 0 };
+      if (embedded && local) {
+        chosen = (embedded.updatedAt || 0) > (local.updatedAt || 0) ? embedded : local;
+      } else if (local) {
+        chosen = local;
+      } else if (embedded) {
+        chosen = embedded;
+      }
+      if (!chosen.checks) chosen.checks = {};
+      if (!chosen.notes) chosen.notes = {};
+      if (!chosen.collapsed) chosen.collapsed = {};
+
+      // On first mobile visit with no saved collapse state, keep P0 expanded & collapse P1-P3 for clean scrolling
+      if (window.innerWidth <= 640 && Object.keys(chosen.collapsed).length === 0) {
+        PEOPLE.forEach((p) => {
+          chosen.collapsed[p.id] = p.tier !== "P0";
+        });
+      }
+      return chosen;
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      state.updatedAt = Date.now();
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        storageAvailable = false;
+        console.warn("localStorage unavailable", e);
+      }
+      updateStats();
+    }
+
+    function encodeSyncCode(obj) {
+      const json = JSON.stringify({
+        checks: obj.checks || {},
+        notes: obj.notes || {},
+        theme: obj.theme || "light",
+        updatedAt: obj.updatedAt || Date.now()
+      });
+      const bytes = new TextEncoder().encode(json);
+      let bin = "";
+      bytes.forEach((b) => { bin += String.fromCharCode(b); });
+      return "AZHONG_SYNC_V1:" + btoa(bin);
+    }
+
+    function decodeSyncCode(str) {
+      const cleaned = str.trim().replace(/^AZHONG_SYNC_V1:/, "").replace(/\s+/g, "");
+      const bin = atob(cleaned);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const json = new TextDecoder().decode(bytes);
+      const parsed = JSON.parse(json);
+      if (!parsed || typeof parsed !== "object") throw new Error("Invalid state");
+      return parsed;
+    }
+
+    function exportPortableHtml() {
+      const now = new Date().toISOString().slice(0, 10);
+      state.updatedAt = Date.now();
+      const embeddedEl = document.getElementById("embedded-state");
+      if (embeddedEl) {
+        embeddedEl.textContent = JSON.stringify(state).replace(/<\//g, "<\\/");
+      }
+      const htmlOut = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      downloadFile(`阿中学习索引_便携快照_${now}.html`, htmlOut, "text/html;charset=utf-8");
+    }
+
+    function checkMobileEnv() {
+      const ua = navigator.userAgent || "";
+      const isInApp = /MicroMessenger|QQ\/|Weibo|DingTalk/i.test(ua);
+      const banner = document.getElementById("envBanner");
+      const text = document.getElementById("envBannerText");
+      if (!banner || !text) return;
+      if (isInApp) {
+        text.textContent = "检测到微信/QQ 内置浏览器：建议点右上角菜单选「在系统浏览器（Safari / Chrome / Edge）中打开」，勾选、笔记和导出才不会受限。";
+        banner.classList.remove("hidden");
+      } else if (!storageAvailable) {
+        text.textContent = "当前预览环境禁用了本地存储（localStorage）：刷新会丢失勾选，建议用「手机同步码」或「保存便携网页」留存进度。";
+        banner.classList.remove("hidden");
+      }
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme || "light");
+      document.getElementById("themeToggle").textContent =
+        state.theme === "dark" ? "浅色模式" : "深色模式";
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderMatrix() {
+      const tbody = document.getElementById("matrixBody");
+      tbody.innerHTML = PEOPLE.map((p) => `
+        <tr data-jump="${p.id}">
+          <td><span class="order-num">#${p.order}</span><span class="prio-badge prio-${p.tier}">${escapeHtml(p.prioLabel)}</span><br><span class="window-tag">${escapeHtml(p.studyWindow)}</span></td>
+          <td><strong>${escapeHtml(p.name)}</strong><br><span style="font-size:11.8px;color:var(--text-muted)">${escapeHtml(p.cnAlias)}</span></td>
+          <td>${escapeHtml(p.role.split("·")[0].trim())}</td>
+          <td>${escapeHtml(p.matrixShort)}</td>
+          <td>${escapeHtml(p.matrixAction)}</td>
+          <td><span class="pill ${p.pillClass}">${escapeHtml(p.badge.split("·")[0].trim())}</span></td>
+        </tr>
+      `).join("");
+
+      tbody.querySelectorAll("tr[data-jump]").forEach((tr) => {
+        tr.addEventListener("click", () => {
+          const id = tr.getAttribute("data-jump");
+          setFilter("all");
+          document.getElementById("searchInput").value = "";
+          filterCards();
+          const el = document.getElementById("person-" + id);
+          if (el) {
+            el.classList.remove("collapsed");
+            state.collapsed[id] = false;
+            saveState();
+            el.scrollIntoView({ behavior: "smooth", block: "start" });
+            el.classList.add("highlight");
+            setTimeout(() => el.classList.remove("highlight"), 1400);
+          }
+        });
+      });
+    }
+
+    function renderCards() {
+      const container = document.getElementById("cardsContainer");
+      container.innerHTML = PEOPLE.map((p) => {
+        const isCollapsed = !!state.collapsed[p.id];
+        const timelineHtml = p.timeline.map((t) => `
+          <div class="tl-step">
+            <div class="tl-year">${escapeHtml(t.year)}</div>
+            <div class="tl-text">${escapeHtml(t.text)}</div>
+          </div>
+        `).join("");
+
+        const linksHtml = p.links.map((l) => `
+          <a class="link-tile" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="link-top">
+              <span class="link-kind">${escapeHtml(l.kind)}</span>
+              <span style="font-size:12px;color:var(--text-muted)">↗</span>
+            </div>
+            <div class="link-title">${escapeHtml(l.title)}</div>
+            <div class="link-desc">${escapeHtml(l.desc)}</div>
+          </a>
+        `).join("");
+
+        const doHtml = p.imitateDo.map((d) => `<li>${escapeHtml(d)}</li>`).join("");
+        const dontHtml = p.imitateDont.map((d) => `<li>${escapeHtml(d)}</li>`).join("");
+        const promptsHtml = (p.prompts || []).map((q) => `<li>${escapeHtml(q)}</li>`).join("");
+
+        const checkHtml = p.checklist.map((item, idx) => {
+          const key = `${p.id}_${idx}`;
+          const checked = !!state.checks[key];
+          return `
+            <label class="check-item ${checked ? "done" : ""}" data-check-wrap="${key}">
+              <input type="checkbox" data-check-key="${key}" ${checked ? "checked" : ""} />
+              <span>${escapeHtml(item)}</span>
+            </label>
+          `;
+        }).join("");
+
+        const noteVal = state.notes[p.id] || "";
+        const searchBlob = (
+          p.name + " " + p.cnAlias + " " + p.role + " " + p.badge + " " +
+          p.matchAnchor + " " + p.links.map(l => l.title + " " + l.desc).join(" ") + " " +
+          p.imitateDo.join(" ") + " " + (p.prompts || []).join(" ")
+        ).toLowerCase();
+
+        return `
+          <article class="person-card ${isCollapsed ? "collapsed" : ""}" id="person-${p.id}" data-id="${p.id}" data-tags="${p.tags.join(",")}" data-search="${escapeHtml(searchBlob)}">
+            <div class="card-header" data-toggle-card="${p.id}">
+              <div>
+                <div class="person-name-row">
+                  <span class="prio-badge prio-${p.tier}">#${p.order} · ${escapeHtml(p.prioLabel)}（${escapeHtml(p.studyWindow)}）</span>
+                  <h2 class="person-name">${escapeHtml(p.name)}</h2>
+                  <span class="pill ${p.pillClass}">${escapeHtml(p.badge)}</span>
+                </div>
+                <p class="person-role">${escapeHtml(p.role)}</p>
+                <div class="why-match"><strong>为什么排第 #${p.order}：</strong>${escapeHtml(p.whyOrder)}<br><strong>为什么像你：</strong>${escapeHtml(p.matchAnchor)}</div>
+              </div>
+              <div class="header-right">
+                <div class="card-progress-badge" id="badge-${p.id}">0 / ${p.checklist.length} 已完成</div>
+                <div class="collapse-hint" id="hint-${p.id}">${isCollapsed ? "点击展开详情 ▾" : "点击折叠 ▴"}</div>
+              </div>
+            </div>
+
+            <div class="card-body">
+              <div>
+                <div class="block-label">01 · 履历跃迁时间线</div>
+                <div class="timeline">${timelineHtml}</div>
+              </div>
+
+              <div>
+                <div class="block-label">02 · 官方主页、代码库、代表作与讲座直达（${p.links.length} 项核验资源）</div>
+                <div class="links-grid">${linksHtml}</div>
+              </div>
+
+              <div>
+                <div class="block-label">03 · 精准模仿路径拆解</div>
+                <div class="imitate-grid">
+                  <div class="box-do">
+                    <div class="box-title">🟢 必须拆解照抄（What to Imitate）</div>
+                    <ul>${doHtml}</ul>
+                  </div>
+                  <div class="box-dont">
+                    <div class="box-title">🔴 清醒避坑 / 别盲抄（What NOT to Blindly Copy）</div>
+                    <ul>${dontHtml}</ul>
+                  </div>
+                </div>
+              </div>
+
+              ${promptsHtml ? `
+              <div class="prompts-box">
+                <strong>💡 深度琢磨引导题（看资料时带着这几个问题，直接把答案记进右边笔记框）</strong>
+                <ol>${promptsHtml}</ol>
+              </div>` : ""}
+
+              <div class="study-grid">
+                <div>
+                  <div class="block-label">04 · 可勾选模仿微任务</div>
+                  <div class="checklist">${checkHtml}</div>
+                </div>
+                <div class="notes-wrap">
+                  <div class="notes-head">
+                    <span class="block-label" style="margin:0;">05 · 阿中的琢磨笔记</span>
+                    <span class="save-status" id="saved-${p.id}">已自动保存</span>
+                  </div>
+                  <textarea class="note-box" data-note-id="${p.id}" placeholder="记下你拆解后的可执行动作：哪一招要写进 768 原创代码、第一/二综述，或 2027 套磁信？">${escapeHtml(noteVal)}</textarea>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      // Toggle single card
+      container.querySelectorAll('[data-toggle-card]').forEach((hdr) => {
+        hdr.addEventListener("click", () => {
+          const id = hdr.getAttribute("data-toggle-card");
+          const card = document.getElementById("person-" + id);
+          const nowCollapsed = card.classList.toggle("collapsed");
+          state.collapsed[id] = nowCollapsed;
+          const hint = document.getElementById("hint-" + id);
+          if (hint) hint.textContent = nowCollapsed ? "点击展开详情 ▾" : "点击折叠 ▴";
+          saveState();
+        });
+      });
+
+      // Checkboxes
+      container.querySelectorAll('input[data-check-key]').forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const key = cb.getAttribute("data-check-key");
+          state.checks[key] = cb.checked;
+          const wrap = container.querySelector(`[data-check-wrap="${key}"]`);
+          if (wrap) wrap.classList.toggle("done", cb.checked);
+          saveState();
+        });
+      });
+
+      // Notes
+      let timers = {};
+      container.querySelectorAll('textarea[data-note-id]').forEach((ta) => {
+        ta.addEventListener("input", () => {
+          const id = ta.getAttribute("data-note-id");
+          state.notes[id] = ta.value;
+          clearTimeout(timers[id]);
+          timers[id] = setTimeout(() => {
+            saveState();
+            const badge = document.getElementById("saved-" + id);
+            if (badge) {
+              badge.classList.add("show");
+              setTimeout(() => badge.classList.remove("show"), 1300);
+            }
+          }, 260);
+        });
+      });
+    }
+
+    function renderSchoolsAndAmmo() {
+      document.getElementById("schoolsHub").innerHTML = SCHOOLS_HUB.map((s) => `
+        <div class="hub-box">
+          <h3>
+            <span>${escapeHtml(s.title)}</span>
+            <span class="pill ${s.pill}">${escapeHtml(s.badge)}</span>
+          </h3>
+          <div class="hub-links">
+            ${s.links.map((l) => `
+              <a class="hub-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">
+                <strong>${escapeHtml(l.name)} ↗</strong>
+                <span>${escapeHtml(l.note)}</span>
+              </a>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("ammoHub").innerHTML = AMMO_HUB.map((a) => `
+        <a class="link-tile" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">
+          <div class="link-top">
+            <span class="link-kind">${escapeHtml(a.kind)}</span>
+            <span style="font-size:12px;color:var(--text-muted)">↗</span>
+          </div>
+          <div class="link-title">${escapeHtml(a.title)}</div>
+          <div class="link-desc">${escapeHtml(a.desc)}</div>
+        </a>
+      `).join("");
+    }
+
+    function renderLawEconChecklist() {
+      const hub = document.getElementById("lawEconHub");
+      if (!hub) return;
+      hub.innerHTML = LAW_ECON_GROUPS.map((g) => `
+        <div class="le-group">
+          <div class="le-group-head">
+            <h3>${escapeHtml(g.title)}</h3>
+            <span class="pill ${g.pillClass}" id="le-group-badge-${g.id}">0 / ${g.items.length}</span>
+          </div>
+          <div class="le-list">
+            ${g.items.map((item) => {
+              const checked = !!state.checks[item.id];
+              const titleHtml = item.url
+                ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)} ↗</a>`
+                : `<span>${escapeHtml(item.title)}</span>`;
+              return `
+                <div class="le-item ${checked ? "done" : ""}" data-le-wrap="${item.id}">
+                  <input type="checkbox" id="cb-${item.id}" data-le-key="${item.id}" ${checked ? "checked" : ""} />
+                  <div class="le-item-body">
+                    <div class="le-item-title">${titleHtml}</div>
+                    <div class="le-meta">
+                      <span class="link-kind">${escapeHtml(item.lang)}</span>
+                      <span class="link-kind">${escapeHtml(item.caption)}</span>
+                    </div>
+                    <div class="le-desc">${escapeHtml(item.desc)}</div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      hub.querySelectorAll('input[data-le-key]').forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const key = cb.getAttribute("data-le-key");
+          state.checks[key] = cb.checked;
+          const wrap = hub.querySelector(`[data-le-wrap="${key}"]`);
+          if (wrap) wrap.classList.toggle("done", cb.checked);
+          saveState();
+        });
+      });
+    }
+
+    function updateStats() {
+      let personLinks = 0;
+      let totalChecks = 0;
+      let doneChecks = 0;
+      let notesFilled = 0;
+
+      PEOPLE.forEach((p) => {
+        personLinks += p.links.length;
+        let pDone = 0;
+        p.checklist.forEach((_, idx) => {
+          totalChecks += 1;
+          if (state.checks[`${p.id}_${idx}`]) {
+            doneChecks += 1;
+            pDone += 1;
+          }
+        });
+        const badge = document.getElementById("badge-" + p.id);
+        if (badge) badge.textContent = `${pDone} / ${p.checklist.length} 已完成`;
+        if ((state.notes[p.id] || "").trim().length > 0) notesFilled += 1;
+      });
+
+      const schoolLinks = SCHOOLS_HUB.reduce((acc, s) => acc + s.links.length, 0);
+      const totalLinks = personLinks + schoolLinks + AMMO_HUB.length;
+
+      document.getElementById("totalLinksCount").textContent = `${totalLinks} 条`;
+      document.getElementById("progressText").textContent = `${doneChecks} / ${totalChecks}`;
+      const pct = totalChecks ? Math.round((doneChecks / totalChecks) * 100) : 0;
+      document.getElementById("progressBar").style.width = pct + "%";
+      document.getElementById("notesCount").textContent = `${notesFilled} / ${PEOPLE.length} 位`;
+
+      const allCollapsed = PEOPLE.every((p) => !!state.collapsed[p.id]);
+      document.getElementById("toggleAllBtn").textContent = allCollapsed ? "全部展开" : "全部折叠";
+
+      // Independent Law x Econ x IELTS checklist stats
+      let leTotal = 0;
+      let leDone = 0;
+      LAW_ECON_GROUPS.forEach((g) => {
+        let gDone = 0;
+        g.items.forEach((item) => {
+          leTotal += 1;
+          if (state.checks[item.id]) {
+            leDone += 1;
+            gDone += 1;
+          }
+        });
+        const gb = document.getElementById("le-group-badge-" + g.id);
+        if (gb) gb.textContent = `${gDone} / ${g.items.length}`;
+      });
+      const leBadge = document.getElementById("leProgressBadge");
+      if (leBadge) leBadge.textContent = `${leDone} / ${leTotal} 已完成`;
+    }
+
+    let currentFilter = "all";
+
+    function setFilter(f) {
+      currentFilter = f;
+      document.querySelectorAll(".tab-btn").forEach((b) => {
+        b.classList.toggle("active", b.getAttribute("data-filter") === f);
+      });
+    }
+
+    function filterCards() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      document.querySelectorAll(".person-card").forEach((card) => {
+        const tags = (card.getAttribute("data-tags") || "").split(",");
+        const hay = card.getAttribute("data-search") || "";
+        const passTag = currentFilter === "all" || tags.includes(currentFilter);
+        const passSearch = !q || hay.includes(q);
+        card.classList.toggle("hidden", !(passTag && passSearch));
+      });
+    }
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function exportMarkdown() {
+      const now = new Date().toISOString().slice(0, 10);
+      let md = `# 阿中 · 标杆人物模仿学习复盘笔记（导出于 ${now}）\n\n`;
+      PEOPLE.forEach((p, i) => {
+        md += `## #${p.order} [${p.prioLabel} · ${p.studyWindow}] ${p.name}（${p.badge}）\n`;
+        md += `- **头衔**：${p.role}\n`;
+        md += `- **模仿行动进度**：\n`;
+        p.checklist.forEach((item, idx) => {
+          const mark = state.checks[`${p.id}_${idx}`] ? "x" : " ";
+          md += `  - [${mark}] ${item}\n`;
+        });
+        const note = (state.notes[p.id] || "").trim();
+        md += `- **我的琢磨笔记**：\n`;
+        md += note ? `\n${note}\n\n` : `  *(暂未填写)*\n\n`;
+      });
+      md += `---\n\n## 法学 × 经济学 × 雅思 7.0+ 轻学资源清单\n\n`;
+      LAW_ECON_GROUPS.forEach((g) => {
+        md += `### ${g.title}\n`;
+        g.items.forEach((item) => {
+          const mark = state.checks[item.id] ? "x" : " ";
+          md += `- [${mark}] ${item.title}（${item.lang}｜${item.caption}）\n`;
+        });
+        md += `\n`;
+      });
+      downloadFile(`阿中_标杆模仿琢磨笔记_${now}.md`, md, "text/markdown;charset=utf-8");
+    }
+
+    // Event wiring
+    document.getElementById("filterTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      setFilter(btn.getAttribute("data-filter"));
+      filterCards();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", filterCards);
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      applyTheme();
+      saveState();
+    });
+
+    document.getElementById("toggleAllBtn").addEventListener("click", () => {
+      const allCollapsed = PEOPLE.every((p) => !!state.collapsed[p.id]);
+      const target = !allCollapsed;
+      PEOPLE.forEach((p) => {
+        state.collapsed[p.id] = target;
+        const card = document.getElementById("person-" + p.id);
+        const hint = document.getElementById("hint-" + p.id);
+        if (card) card.classList.toggle("collapsed", target);
+        if (hint) hint.textContent = target ? "点击展开详情 ▾" : "点击折叠 ▴";
+      });
+      saveState();
+    });
+
+    document.getElementById("exportMdBtn").addEventListener("click", exportMarkdown);
+
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      const now = new Date().toISOString().slice(0, 10);
+      downloadFile(`阿中_标杆模仿状态备份_${now}.json`, JSON.stringify(state, null, 2), "application/json;charset=utf-8");
+    });
+
+    document.getElementById("importBtn").addEventListener("click", () => {
+      document.getElementById("importFile").click();
+    });
+
+    document.getElementById("importFile").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (parsed && typeof parsed === "object") {
+            state = {
+              checks: parsed.checks || {},
+              notes: parsed.notes || {},
+              theme: parsed.theme || state.theme || "light",
+              collapsed: parsed.collapsed || {}
+            };
+            saveState();
+            applyTheme();
+            renderCards();
+            renderLawEconChecklist();
+            updateStats();
+            filterCards();
+            alert("导入成功！你的勾选进度与琢磨笔记已恢复。");
+          }
+        } catch {
+          alert("导入失败：JSON 文件格式无效。");
+        }
+      };
+      reader.readAsText(file, "utf-8");
+      e.target.value = "";
+    });
+
+    // Portable Sync & Floating Top Button Wiring
+    const syncModal = document.getElementById("syncModal");
+    const syncCodeBox = document.getElementById("syncCodeBox");
+    const syncMsg = document.getElementById("syncMsg");
+
+    document.getElementById("syncCodeBtn").addEventListener("click", () => {
+      syncCodeBox.value = encodeSyncCode(state);
+      syncMsg.textContent = "上方是当前设备的完整同步码：复制到微信/QQ文件传输助手发给手机，或直接粘贴另一台设备的同步码点「导入恢复」。";
+      syncModal.classList.remove("hidden");
+    });
+
+    document.getElementById("closeSyncBtn").addEventListener("click", () => {
+      syncModal.classList.add("hidden");
+    });
+
+    syncModal.addEventListener("click", (e) => {
+      if (e.target === syncModal) syncModal.classList.add("hidden");
+    });
+
+    document.getElementById("copySyncBtn").addEventListener("click", async () => {
+      const code = encodeSyncCode(state);
+      syncCodeBox.value = code;
+      try {
+        await navigator.clipboard.writeText(code);
+        syncMsg.textContent = "已复制同步码！发到手机后打开网页 → 点「手机同步码」粘贴导入即可。";
+      } catch {
+        syncCodeBox.focus();
+        syncCodeBox.select();
+        document.execCommand("copy");
+        syncMsg.textContent = "已为你全选同步码，请直接按复制发到另一台设备。";
+      }
+    });
+
+    document.getElementById("applySyncBtn").addEventListener("click", () => {
+      try {
+        const parsed = decodeSyncCode(syncCodeBox.value);
+        state = {
+          checks: parsed.checks || {},
+          notes: parsed.notes || {},
+          theme: parsed.theme || state.theme || "light",
+          collapsed: state.collapsed || {},
+          updatedAt: Date.now()
+        };
+        saveState();
+        applyTheme();
+        renderCards();
+        renderLawEconChecklist();
+        updateStats();
+        filterCards();
+        syncMsg.textContent = "恢复成功！全部勾选进度与琢磨笔记已同步到当前设备。";
+      } catch {
+        syncMsg.textContent = "同步码格式不对：请确认完整复制了 AZHONG_SYNC_V1:... 整段文字。";
+      }
+    });
+
+    document.getElementById("exportPortableBtn").addEventListener("click", exportPortableHtml);
+
+    document.getElementById("dismissBannerBtn").addEventListener("click", () => {
+      document.getElementById("envBanner").classList.add("hidden");
+    });
+
+    const fabTop = document.getElementById("fabTop");
+    window.addEventListener("scroll", () => {
+      fabTop.classList.toggle("visible", window.scrollY > 360);
+    }, { passive: true });
+    fabTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Init
+    applyTheme();
+    renderMatrix();
+    renderCards();
+    renderSchoolsAndAmmo();
+    renderLawEconChecklist();
+    updateStats();
+    checkMobileEnv();
+  </script>
+</body>
+</html>
