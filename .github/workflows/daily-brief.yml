@@ -1,0 +1,39 @@
+name: Daily 5-Min Intelligence Brief
+
+on:
+  schedule:
+    # 07:30 Asia/Shanghai (UTC+8) = 23:30 UTC previous day
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-daily:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch 24 global sources & build daily JSON
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python scripts/fetch_daily.py
+
+      - name: Commit and push updated daily data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily/data/latest.json daily/data/archive.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(daily): update brief $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

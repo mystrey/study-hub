@@ -1,6 +1,7 @@
 *.cmd
 *.bat
 *.ps1
-*.py
+sync_and_push.py
 .DS_Store
 Thumbs.db
+__pycache__/

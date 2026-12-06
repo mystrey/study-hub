@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T01:57:34.893425+08:00",
+  "updatedLabel": "12-07 01:57",
+  "okSources": 23,
+  "totalSources": 24,
+  "categories": {
+    "tox": {
+      "label": "计算毒理 / AI 药物",
+      "short": "毒理与AI药",
+      "color": "#0f766e"
+    },
+    "fmcg": {
+      "label": "跨国香精香料与日化",
+      "short": "香精与日化",
+      "color": "#ea580c"
+    },
+    "pharma": {
+      "label": "全球制药巨头",
+      "short": "制药巨头",
+      "color": "#2563eb"
+    },
+    "nih": {
+      "label": "NIH / FDA / 监管",
+      "short": "NIH与监管",
+      "color": "#7c3aed"
+    },
+    "aibio": {
+      "label": "AI 生命科学",
+      "short": "AI 生物",
+      "color": "#0891b2"
+    },
+    "econ_law": {
+      "label": "经济与法律规制",
+      "short": "经济与法律",
+      "color": "#b45309"
+    }
+  },
+  "editorial": {
+    "headline": "2026-12-07 六大前沿板块精选（48 条）",
+    "tldr": "已由云端直采 23/24 个全球权威信源，覆盖计算毒理、AI制药、跨国香精日化、药企巨头、NIH/FDA 及经济法律。",
+    "top3": [
+      {
+        "title": "Structure-based identification of quinolinone, thiazolidinone, dioxoimidazolidin derivatives targeting Klebsiella pneumoniae LpxH: An integr",
+        "cat": "毒理与AI药",
+        "what": "PubMed 最新文献（Comput Biol Chem，PMID: 42976567）",
+        "why": "覆盖你的核心关注板块「计算毒理 / AI 药物」，点击直达原文或一键交由 DeepSeek 深度精读。",
+        "impact": "点顶部「一键复制给 AI 5分钟精读」可秒出完整中文深度拆解与雅思词伙。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976567/"
+      },
+      {
+        "title": "Sunday assorted links",
+        "cat": "经济与法律",
+        "what": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joyce Carol Oates favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. B",
+        "why": "覆盖你的核心关注板块「经济与法律规制」，点击直达原文或一键交由 DeepSeek 深度精读。",
+        "impact": "点顶部「一键复制给 AI 5分钟精读」可秒出完整中文深度拆解与雅思词伙。",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593"
+      },
+      {
+        "title": "CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug - MedCity News",
+        "cat": "制药巨头",
+        "what": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeG",
+        "why": "覆盖你的核心关注板块「全球制药巨头」，点击直达原文或一键交由 DeepSeek 深度精读。",
+        "impact": "点顶部「一键复制给 AI 5分钟精读」可秒出完整中文深度拆解与雅思词伙。",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeGJCTkJQck00d1NNVExJV2tKVTJaRFJDOFF4NVlfWDg?oc=5"
+      }
+    ],
+    "ielts_bonus": {
+      "topic": "Regulatory Science & Innovation Policy",
+      "phrases": [
+        "regulatory bottleneck — 监管瓶颈",
+        "risk-benefit trade-off — 风险与收益权衡",
+        "empirical validation — 实证验证"
+      ],
+      "sentence": "Transparent empirical validation is essential if computational alternatives are to earn regulatory trust and replace legacy animal testing."
+    },
+    "ai_generated": false
+  },
+  "items": [
+    {
+      "cat": "tox",
+      "source": "PubMed·Comput Biol Chem",
+      "title": "Structure-based identification of quinolinone, thiazolidinone, dioxoimidazolidin derivatives targeting Klebsiella pneumoniae LpxH: An integr",
+      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42976567）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42976567/",
+      "date": "12-07",
+      "ts": 1796579856334
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·Comput Biol Chem",
+      "title": "SilicoSAR: An integrated machine-learning QSAR module within the SilicoXplore platform for QSAR-based virtual screening, demonstrated by the",
+      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42863365）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42863365/",
+      "date": "12-07",
+      "ts": 1796579856334
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·Comput Biol Chem",
+      "title": "In silico screening of phytochemical inhibitors against Agrobacterium proteins using ADMET prediction, molecular docking, molecular dynamics",
+      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42826572）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42826572/",
+      "date": "12-07",
+      "ts": 1796579856334
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·Comput Biol Chem",
+      "title": "Potential mechanisms linking polyethylene terephthalate microplastic-associated exposure factors to abnormal biomineralization.",
+      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42815322）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42815322/",
+      "date": "12-07",
+      "ts": 1796579856334
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·Comput Biol Chem",
+      "title": "Multi criteria evaluation of schizophrenia drugs: DFT, ADMET, and molecular docking investigations.",
+      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42800397）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42800397/",
+      "date": "12-07",
+      "ts": 1796579856334
+    },
+    {
+      "cat": "econ_law",
+      "source": "Marginal Revolution·经济",
+      "title": "Sunday assorted links",
+      "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joyce Carol Oates favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. B",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
+      "date": "12-07",
+      "ts": 1796577581000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Google News·经济与金融",
+      "title": "Trump Pressures Federal Reserve Again: Blasts Interest Rates as 'Too High,' Demands Sharp Cuts - BigGo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9fR0hrUTgxSWtuV3pIYzZwOGN0Z1cwc1JqQVJCaWVOa004UVRDend3X3FRbWNkNGQ3QW1HTmlXMl9Icm9XOXlKS0g5MUVlbVVSdG12TFBjamJGZ09mTWVOWl",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fR0hrUTgxSWtuV3pIYzZwOGN0Z1cwc1JqQVJCaWVOa004UVRDend3X3FRbWNkNGQ3QW1HTmlXMl9Icm9XOXlKS0g5MUVlbVVSdG12TFBjamJGZ09mTWVOWldyNUZYUzF0Qy1wRi1BTDBfNDJsZ0E?oc=5",
+      "date": "12-07",
+      "ts": 1796573100000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Google News·经济与金融",
+      "title": "‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates - The Times of India",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPXzZyUDJSa2tOeU9MbGhCeWE2dEdPVEZZb0Q1cXptZ0pKWGRSMHc1bjhLTzFFblNEVXJkNnl6T2RTcmxneFVXTzgxMk1zMnpMLVl4M0xsNU1ja09QaXNwc0",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPXzZyUDJSa2tOeU9MbGhCeWE2dEdPVEZZb0Q1cXptZ0pKWGRSMHc1bjhLTzFFblNEVXJkNnl6T2RTcmxneFVXTzgxMk1zMnpMLVl4M0xsNU1ja09QaXNwc0lXR3RxZ2xFQVpOOTFJR3JkRjQweXhWQTB4OTZyanhwLWpBbnNJZW82TmNOZ1VxMzlyUnpEZzJSUjdtZmxaeUFyQWZTYzAtczY5dEZwakxQV1ZGX1M0a0gtY3ZrcWR0Ml90SXgtZmVOa21jS1UwMk92WHJTblE3THI5VUF1SXFPcUhnZmQ3bjctRjFCTmtFZDFvUlUxcU9EWDJxY0tDQUMxNG10ZE1lVdIBjAJBVV95cUxPaW8yT1BIQ0ZPTGR1c2o1dkJOM3RTMG03c0ZvaFRKcDVEaTA5ekVHSlZiTGJpdDQteElqQ2p4U0xEOXp4YnkzMnppSEFYc3A5bE4tOGJISTNmSGZ3dVBoVnNsR0tnZmcwX0I4T0lScDZpU0VSVmk3WGsxNnpfcGhDQXI3NVRUZXB3NlhLTndRX1cydjc4cURzNDNQd0pzUTItSWNrUHc3MDBCZm1kOVVhdlRtUzlWbU5XNzNOYXV3UU9vVVlZaEx3c2JIUHU1Z0dUR3lfUWhmX3h5eTd5eVNGSFRSZ1J0elJqTU1MQTE4YlVZbjF5SVVHUlBxSFAtdkxHOFJIZU5Ba2p4Wmp3?oc=5",
+      "date": "12-06",
+      "ts": 1796571720000
+    },
+    {
+      "cat": "pharma",
+      "source": "Google News·制药巨头",
+      "title": "CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug - MedCity News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeG",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeGJCTkJQck00d1NNVExJV2tKVTJaRFJDOFF4NVlfWDg?oc=5",
+      "date": "12-06",
+      "ts": 1796570464000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Google News·法律与规制",
+      "title": "CPI | Glenmark’s US Unit Agrees to $6.6 Million Antitrust Settlement - PYMNTS.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOc25FaTF1LWEyVTZkVUNWNGI1eU5lTDhVTWZqbFB6b1pBSW1sMnJySGZ5NmEzc0pXS0dha0s5d1kwZFI2d2dLd0lEdG1PYUYtdlZIbmp5VWJkYU1abmNqSW",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc25FaTF1LWEyVTZkVUNWNGI1eU5lTDhVTWZqbFB6b1pBSW1sMnJySGZ5NmEzc0pXS0dha0s5d1kwZFI2d2dLd0lEdG1PYUYtdlZIbmp5VWJkYU1abmNqSWtjSWtXQWRXUmtDRzBOSWstd1lkYXlGbmYxbVExUUs5Y2Y3WnNuMXRlNENYZk94aF9pMnZQaklUd3h3?oc=5",
+      "date": "12-06",
+      "ts": 1796567815000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Google News·经济与金融",
+      "title": "Citi Expects Federal Reserve Rate Hikes in December and January Before Three Cuts in 2027 - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPd05pVW1xRlAtWGRZYURIS2JxWkJzN1k0Q0RjNUhJb1ZlenhtX3o4ODNHdFE1eEZiZlJ6VE15RWloZnkyMldWajhLMFlNSDdYSDU1VkF6dEhFaDNyWnNyVk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd05pVW1xRlAtWGRZYURIS2JxWkJzN1k0Q0RjNUhJb1ZlenhtX3o4ODNHdFE1eEZiZlJ6VE15RWloZnkyMldWajhLMFlNSDdYSDU1VkF6dEhFaDNyWnNyVkw0Q1VqQ0JsWUxsTmlFN3dYdWpLYk9mSDBWVjhobkdXTk9Yc1ZNc3kyRUVXTnAyN3d6MlRST25WeUR1azg?oc=5",
+      "date": "12-06",
+      "ts": 1796565300000
+    },
+    {
+      "cat": "aibio",
+      "source": "Google News·AI生命科学",
+      "title": "Powering next-generation synthetic biology by de novo protein design - Nature",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?o",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?oc=5",
+      "date": "12-06",
+      "ts": 1796564384000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Marginal Revolution·经济",
+      "title": "LaMonte Young, RIP",
+      "summary": "One of the truly great and original composers of his time, here is coverage from Pitchfork. The post LaMonte Young, RIP appeared first on Marginal REVOLUTION .",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip",
+      "date": "12-06",
+      "ts": 1796560445000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Marginal Revolution·经济",
+      "title": "Tsimerman on the What Riemann Heralds",
+      "summary": "Fields Medalist Jacob Tsimerman: Riemann was the herald not just of new math but of the singularity, an unrecognizable world of new science that will look like magic to us. https:/",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html?utm_source=rss&utm_medium=rss&utm_campaign=tsimerman-on-the-what-riemann-means",
+      "date": "12-06",
+      "ts": 1796559108000
+    },
+    {
+      "cat": "pharma",
+      "source": "Google News·制药巨头",
+      "title": "Gilead Sciences, Inc. (GILD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MZlRwenN6d0hTUjdBeFhqZjBFbE14T3cxSElrS2o0M3VZNllVbC1HN1NkT2tOZUFKc1dwN0doWWhmeDU4cWloc29lM3NNWDFZdVE?oc=5\" target=\"_bla",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MZlRwenN6d0hTUjdBeFhqZjBFbE14T3cxSElrS2o0M3VZNllVbC1HN1NkT2tOZUFKc1dwN0doWWhmeDU4cWloc29lM3NNWDFZdVE?oc=5",
+      "date": "12-06",
+      "ts": 1796553915000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Google News·经济与金融",
+      "title": "Erdoğan vows to elevate Türkiye’s role in global economy - Hürriyet Daily News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWdUTzVKWWdnQzRPMUhKNTJsVDY1TGdkcG1RMGQ2OGxma1RZZE9oR2NQeGkzMHkxek05M1FIYS1PYnpoc0tRekRxS2hfTmpFbzF1UUtLVUZNSE5XVHNxQm",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWdUTzVKWWdnQzRPMUhKNTJsVDY1TGdkcG1RMGQ2OGxma1RZZE9oR2NQeGkzMHkxek05M1FIYS1PYnpoc0tRekRxS2hfTmpFbzF1UUtLVUZNSE5XVHNxQm91OU1Ocm1GV0h6SmU0U1ZSazRuVG5BcGd0V1NEaUNiX0tNd2JLMXo1S2VYbUFnYkNScDBoNUx5eGw4NVA?oc=5",
+      "date": "12-06",
+      "ts": 1796544725000
+    },
+    {
+      "cat": "fmcg",
+      "source": "ACS C&EN·化学安全",
+      "title": "Aftermath of the US Army’s lead azide detonation is better than anticipated",
+      "summary": "Preliminary testing by the EPA and University of Iowa shows no lead contamination in the surrounding areas",
+      "url": "https://cen.acs.org/environment/lead-azide-detonation-iowa-army-environmental-monitoring/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "date": "12-05",
+      "ts": 1796424932000
+    },
+    {
+      "cat": "pharma",
+      "source": "Google News·制药巨头",
+      "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2Uk",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5",
+      "date": "12-05",
+      "ts": 1796420100000
+    },
+    {
+      "cat": "pharma",
+      "source": "STAT News",
+      "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+      "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
+      "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+      "date": "12-05",
+      "ts": 1796412867000
+    },
+    {
+      "cat": "pharma",
+      "source": "STAT News",
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+      "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "date": "12-05",
+      "ts": 1796410747000
+    },
+    {
+      "cat": "pharma",
+      "source": "STAT News",
+      "title": "STAT+: FDA approves first drug for CNS lymphoma",
+      "summary": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "date": "12-05",
+      "ts": 1796404657000
+    },
+    {
+      "cat": "pharma",
+      "source": "STAT News",
+      "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
+      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+      "date": "12-05",
+      "ts": 1796404298000
+    },
+    {
+      "cat": "fmcg",
+      "source": "ACS C&EN·化学安全",
+      "title": "The Beatles’ scientific legacy is surprisingly secure",
+      "summary": "The Fab Four’s influence reaches into academia and medical diagnostics",
+      "url": "https://cen.acs.org/education/outreach/beatles-scientific-legacy/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "date": "12-05",
+      "ts": 1796400844000
+    },
+    {
+      "cat": "pharma",
+      "source": "BioPharma Dive",
+      "title": "The week in charts: the FDA’s revolving door",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/pYD3j5yHNQKa20_p-YozLhgHtUmmjO5JVAIccUnyifU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0x",
+      "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+      "date": "12-05",
+      "ts": 1796400540000
+    },
+    {
+      "cat": "tox",
+      "source": "OpenAlex·AI药物发现",
+      "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts",
+      "summary": "期刊/平台：Journal of Chemical Information and Modeling",
+      "url": "https://doi.org/10.1021/acs.jcim.6c03043",
+      "date": "12-05",
+      "ts": 1796400000000
+    },
+    {
+      "cat": "aibio",
+      "source": "bioRxiv·生物信息",
+      "title": "PointillViz: an extensible workbench for dynamic exploration and AI-enhanced analysis of spatial omics data",
+      "summary": "Converting spatial omics data into biological discovery requires an iterative process of exploration, hypothesis identification, and quantitative analysis. This process is supporte",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770895v1?rss=1",
+      "date": "12-05",
+      "ts": 1796400000000
+    },
+    {
+      "cat": "aibio",
+      "source": "bioRxiv·生物信息",
+      "title": "spDecon: a simple, unified model for spatial omics deconvolution",
+      "summary": "Spatial molecular measurements often combine signals from multiple cell populations, and differences in reference availability, tissue composition and assay properties make these m",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771269v1?rss=1",
+      "date": "12-05",
+      "ts": 1796400000000
+    },
+    {
+      "cat": "aibio",
+      "source": "bioRxiv·生物信息",
+      "title": "Incorporating RNA 3D Motifs into RNA secondary structure prediction",
+      "summary": "The function of a non-coding RNA is tightly linked to its structure, which is formed in a hierarchical folding process. During the folding process, the secondary structure forms fi",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771361v1?rss=1",
+      "date": "12-05",
+      "ts": 1796400000000
+    },
+    {
+      "cat": "aibio",
+      "source": "bioRxiv·生物信息",
+      "title": "Flow matching-based transcript assignment with EBB&Flow",
+      "summary": "Imaging-based spatial transcriptomics resolves individual transcripts at subcellular resolution, but nearly every downstream analysis first requires those transcripts to be partiti",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771369v1?rss=1",
+      "date": "12-05",
+      "ts": 1796400000000
+    },
+    {
+      "cat": "fmcg",
+      "source": "Google News·跨国日化香精",
+      "title": "Firmenich, Givaudan, and IFF Face $627 Million in Antitrust Fines - BeautyMatter",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMVmZESFhPcWhRMVpZTHBNZS1QRlJvOVlHVjhLdDVtMTluSDB1aWRmU1VobGFjUHdFSXgwWllBZGhodGZkWFByWnZNM09wdGNzQU5tbWgxem9iZWxXVn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMVmZESFhPcWhRMVpZTHBNZS1QRlJvOVlHVjhLdDVtMTluSDB1aWRmU1VobGFjUHdFSXgwWllBZGhodGZkWFByWnZNM09wdGNzQU5tbWgxem9iZWxXVnFZYkZLbExtRWdESDJPR1JhMW50eG9ZWkcwTWpUUkYteHR4WS1RajFCbm9ZcnpORFhjWXkzZnJnY0h3?oc=5",
+      "date": "12-04",
+      "ts": 1796398896000
+    },
+    {
+      "cat": "fmcg",
+      "source": "GCI 全球日化工业",
+      "title": "Shark Beauty Simplifies Hair Drying With Shark Jet",
+      "summary": "Power, size, design.<i> Shark Beauty launches the Shark Jet, putting full-sized power in a compact design, with fast drying across hair types in the hands of consumers and professi",
+      "url": "https://www.gcimagazine.com/brands-products/hair-care/article/22979479/shark-beauty-simplifies-hair-drying-with-shark-jet",
+      "date": "12-04",
+      "ts": 1796398173000
+    },
+    {
+      "cat": "fmcg",
+      "source": "Google News·日化中文",
+      "title": "欧莱雅携手中国贸促会研究院举办2026进博会虹桥国际经济论坛会员活动 - 凤凰网财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1cHlJcV93WlZkeURNNUtMODBrdmpXdHBlZU9oY2FvRVBrangzczlWS05TYnVqN09xaFJOZGdJcjVMQkNTSUJPcWJVYnlHVlBS?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1cHlJcV93WlZkeURNNUtMODBrdmpXdHBlZU9oY2FvRVBrangzczlWS05TYnVqN09xaFJOZGdJcjVMQkNTSUJPcWJVYnlHVlBS?oc=5",
+      "date": "12-04",
+      "ts": 1796368577000
+    },
+    {
+      "cat": "aibio",
+      "source": "Google News·AI生命科学",
+      "title": "Free tool uses clues from evolution to check AI predictions of protein shapes - Phys.org",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcG1kT3czdXhUNWMzU2hXcWRUT2dZQ1N5ZHBwNVFPLWVPYXE1eVNveUZ6UDN5Ti1FTlR0MzZnb2VqaDVLQkVwY252OWNidmJjYTg0XzJlTVdaNHFIdU01Nj",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUcG1kT3czdXhUNWMzU2hXcWRUT2dZQ1N5ZHBwNVFPLWVPYXE1eVNveUZ6UDN5Ti1FTlR0MzZnb2VqaDVLQkVwY252OWNidmJjYTg0XzJlTVdaNHFIdU01NjJ1OUlOM094TWdkQlJGTkE?oc=5",
+      "date": "12-04",
+      "ts": 1796342406000
+    },
+    {
+      "cat": "tox",
+      "source": "Google News·AI制药/毒理",
+      "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1NOSXVQQkNfZXkzRmtEcU42aGdaZ0loMHNNTTU2ZTFDOHZPcHZfZVNBVHg2c0cwMjVza3hEWWxOVDQzT1V6Z2VpQWoxc1N6a0FXcjlTaUNTRm1LejU5S1",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1NOSXVQQkNfZXkzRmtEcU42aGdaZ0loMHNNTTU2ZTFDOHZPcHZfZVNBVHg2c0cwMjVza3hEWWxOVDQzT1V6Z2VpQWoxc1N6a0FXcjlTaUNTRm1LejU5S1BWZldNNnNTNjhiZ09hVjJ0bWNlWkw1Y1k1T2pxcG10LVdONl9iX0RVWk45dXJuRVNvZ1hjbjNiMUpldDFvWV90cFpyOGkwakRHWkdkSnoycDdVOG1yWXZKRDBjMmdR?oc=5",
+      "date": "12-04",
+      "ts": 1796327553000
+    },
+    {
+      "cat": "nih",
+      "source": "US FDA 官方公告",
+      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically i",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "date": "12-04",
+      "ts": 1796314263000
+    },
+    {
+      "cat": "tox",
+      "source": "OpenAlex·AI药物发现",
+      "title": "Artificial Intelligence-Driven Medicinal Chemistry: From Target Identification to De Novo Drug Design, Lead Optimisation and ADMET Predictio",
+      "summary": "期刊/平台：Iconic Research and Engineering Journals",
+      "url": "https://doi.org/10.64388/ire1726187",
+      "date": "12-04",
+      "ts": 1796313600000
+    },
+    {
+      "cat": "fmcg",
+      "source": "Google News·跨国日化香精",
+      "title": "IFF Opens Mumbai Scent Creative Center to Accelerate Fragrance Innovation for India’s Fast-Growing Market - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3dpaVVRZDAzeDN3WHhMdnpNVFNqNEFDem1BWEdLbWRYTGhSU3A2QUxucXkyYTNzTkt5REd4Q1NQUTFMaWVxeTR3ZkxNMERrV0ZnWEd3SGV5MHNzR2lMTD",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3dpaVVRZDAzeDN3WHhMdnpNVFNqNEFDem1BWEdLbWRYTGhSU3A2QUxucXkyYTNzTkt5REd4Q1NQUTFMaWVxeTR3ZkxNMERrV0ZnWEd3SGV5MHNzR2lMTDRQYkRVdXdMTXFyek9VdDZvcGx2amhUZ1pic254V19NaV9iWE1zWS1kNEt0a0JySWtMblZtUmNBOWJhS2g?oc=5",
+      "date": "12-03",
+      "ts": 1796283000000
+    },
+    {
+      "cat": "fmcg",
+      "source": "Google News·日化中文",
+      "title": "一江水起，宜美宜人：欧莱雅“美丽事业，美好人生“美妆公益培训项目落地宜昌 - 中华网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVGg5WEVPeFNKT2lqMDAxSUpDQTR1c0E3UDhqOUVYNUhnVXZ4Q3NTOHdPMFJVX0pPM2hySEdmVVhBZUVWVGpJczFpT1dreXNTdHFZVG04U1RMVURYR0V2QT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIVGg5WEVPeFNKT2lqMDAxSUpDQTR1c0E3UDhqOUVYNUhnVXZ4Q3NTOHdPMFJVX0pPM2hySEdmVVhBZUVWVGpJczFpT1dreXNTdHFZVG04U1RMVURYR0V2QTF6M1ZkajNIY0JJ?oc=5",
+      "date": "12-03",
+      "ts": 1796276635000
+    },
+    {
+      "cat": "nih",
+      "source": "Google News·NIH/NIEHS/EPA",
+      "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer - Civil Eats",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWk",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWkJvdUNTSlN4YU5kVVc0cmpxTmxHSTNmcU9KSzFUUVZ4VjlFSENxbVN2cnVMazNuMzdiOXZDZ2lPdGpuU1dNZw?oc=5",
+      "date": "12-03",
+      "ts": 1796257661000
+    },
+    {
+      "cat": "nih",
+      "source": "Google News·NIH/NIEHS/EPA",
+      "title": "FDA Finalizes Guidance on Transfer of a Premarket Notification (510(k)) Clearance in Q&A Form - Akin Gump Strauss Hauer & Feld LLP",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFFaNXV4emJ0MEtXZjRvME1PbHA2YTg2UkMxSWxfYTNPRFV6STUtNmk0cFdkLWJKYWtLNjUxcE5wTnFpOVB6Sl9YcDk2VVJkc2tVUU1EUm5MWGl0NjZ6M3",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFFaNXV4emJ0MEtXZjRvME1PbHA2YTg2UkMxSWxfYTNPRFV6STUtNmk0cFdkLWJKYWtLNjUxcE5wTnFpOVB6Sl9YcDk2VVJkc2tVUU1EUm5MWGl0NjZ6M3AxV0VtTUZBZFJLYUhzelF6azcwdC1Na1ZfcHRPMXh5VGJtcmowZ1BSbHY3YmZxanF3UFBiNFB2WWVtN3NOTVp0ZldxZEp4aVJHTWNINHljcDZuMUNqaFVNUU1oenlUU183ajBldmFTanVnMklkWXZ6OFBXNmJyQThxMUJ0SVE?oc=5",
+      "date": "12-03",
+      "ts": 1796232083000
+    },
+    {
+      "cat": "aibio",
+      "source": "Nature Biotechnology",
+      "title": "Author Correction: Multiplexed, precise genome engineering in monocots with twin prime editing systems",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41587-026-03400-0",
+      "date": "12-03",
+      "ts": 1796227200000
+    },
+    {
+      "cat": "fmcg",
+      "source": "Google News·跨国日化香精",
+      "title": "dsm-firmenich bottles Pantone’s 2027 color Aqua Splash in water-inspired fragrance - Personal Care Insights",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWs3Wk1iVUUxeWZLSHNGYTM5NHpxbWVrYnY1RW8xUkdKYXhVMXBBZHNSTGZmdjIzQVcwSmNreWtEUy1GeVphbnV0SkJFY1owR2ZYRk4xemxBQjl0bjNmaF",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWs3Wk1iVUUxeWZLSHNGYTM5NHpxbWVrYnY1RW8xUkdKYXhVMXBBZHNSTGZmdjIzQVcwSmNreWtEUy1GeVphbnV0SkJFY1owR2ZYRk4xemxBQjl0bjNmaFc4dXhMekZTQUtkUGhKLUdFZDFOa2FtS3VZQmNOTVBQZnZ0SndTOXdid09FVkhMbkRsdUhq?oc=5",
+      "date": "12-02",
+      "ts": 1796224571000
+    },
+    {
+      "cat": "nih",
+      "source": "Google News·NIH/NIEHS/EPA",
+      "title": "Tobacco 21 - U.S. Food and Drug Administration (.gov)",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVZoY0NQaWtZYlJqZEdPUzVrYlFaWlZKanh1enZRVDI2SnozYXctOWc5T1F5SmJ6NWZfUzVGUE5NY05sMFcwSHRzWE4tNld2d0lGTldoVm1PUGh5ejBkRH",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVZoY0NQaWtZYlJqZEdPUzVrYlFaWlZKanh1enZRVDI2SnozYXctOWc5T1F5SmJ6NWZfUzVGUE5NY05sMFcwSHRzWE4tNld2d0lGTldoVm1PUGh5ejBkRHpjdW5rVl9DYzlMYk9jdVkweXlmNndDUXN3TTFSbmdCSGZMQQ?oc=5",
+      "date": "12-02",
+      "ts": 1796169600000
+    },
+    {
+      "cat": "aibio",
+      "source": "Google News·AI生命科学",
+      "title": "NASA Launches Foundation Model to Support Medical Research - NASA Science (.gov)",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUR1d3dsbElnLVhYcUhHOXd5RG1pdEZXVDNwejBCSWpTblpBcUZ4SlIxbWZGcGMwRWhpQ1YwSzllcTRnbW5GblV6RXNtN2UydkNHbW11bGtqbzNKVmRhd1",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUR1d3dsbElnLVhYcUhHOXd5RG1pdEZXVDNwejBCSWpTblpBcUZ4SlIxbWZGcGMwRWhpQ1YwSzllcTRnbW5GblV6RXNtN2UydkNHbW11bGtqbzNKVmRhd1V0RUQzTmpTMF9DQXpzakZ5ZFVMR2t0NmxsSWE0dWpjeklWWEtHOEVjOFE?oc=5",
+      "date": "12-02",
+      "ts": 1796155248000
+    },
+    {
+      "cat": "nih",
+      "source": "Google News·NIH/NIEHS/EPA",
+      "title": "Key groups ask FDA for limits, flexibility in robotic surgery device guidance - RAPS",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmh2d0FKZVpmenB4MzVPWWVjWHpUajE5Q3RTSkNlZVhWTzktNmotcUQxNzM1eGp1cEpDbUJ0M2xxc0hIczdEUm9SSFctUDhQT2NPSUhXaHgyZWpYby1WYm",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmh2d0FKZVpmenB4MzVPWWVjWHpUajE5Q3RTSkNlZVhWTzktNmotcUQxNzM1eGp1cEpDbUJ0M2xxc0hIczdEUm9SSFctUDhQT2NPSUhXaHgyZWpYby1WYm5pNl9iRnJ1aXMxOG9Bd0Rua05EYnBBVEZxSzFRRW1MOHB6MlVCbHhROENxSjBCSDRfX3lxUHA0Ny1TZEd6LURCWkFyS09uTy1FSmpuRnE5Nw?oc=5",
+      "date": "12-01",
+      "ts": 1796074980000
+    },
+    {
+      "cat": "nih",
+      "source": "US FDA 官方公告",
+      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "summary": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adu",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "date": "11-24",
+      "ts": 1795458308000
+    },
+    {
+      "cat": "nih",
+      "source": "US FDA 官方公告",
+      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+      "summary": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the di",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "date": "11-23",
+      "ts": 1795449337000
+    },
+    {
+      "cat": "nih",
+      "source": "US FDA 官方公告",
+      "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+      "summary": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at le",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "date": "11-19",
+      "ts": 1795029206000
+    }
+  ]
+}
