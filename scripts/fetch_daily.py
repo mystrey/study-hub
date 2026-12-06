@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-AZhong Daily 5-Minute Intelligence Crawler (Cloud-First, Zero External Dependencies)
+AZhong Daily 5-Minute Intelligence Crawler (High-Signal, Zero-Cost Cloud Edition)
 Runs daily at 07:30 Asia/Shanghai on GitHub Actions (US network -> zero GFW blocking)
-and publishes daily/data/latest.json + daily/data/archive.json to GitHub Pages.
+and publishes purified daily/data/latest.json + daily/data/archive.json to GitHub Pages.
 """
 
 import concurrent.futures
@@ -24,13 +24,25 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
 
 CAT_META = {
-    "tox": {"label": "计算毒理 / AI 药物", "short": "毒理与AI药", "color": "#0f766e"},
-    "fmcg": {"label": "跨国香精香料与日化", "short": "香精与日化", "color": "#ea580c"},
-    "pharma": {"label": "全球制药巨头", "short": "制药巨头", "color": "#2563eb"},
-    "nih": {"label": "NIH / FDA / 监管", "short": "NIH与监管", "color": "#7c3aed"},
-    "aibio": {"label": "AI 生命科学", "short": "AI 生物", "color": "#0891b2"},
-    "econ_law": {"label": "经济与法律规制", "short": "经济与法律", "color": "#b45309"},
+    "tox": {"label": "计算毒理 / PBPK / NAMs", "short": "毒理与PBPK", "color": "#0f766e"},
+    "fmcg": {"label": "香精香料与日化研发", "short": "香精与日化", "color": "#ea580c"},
+    "pharma": {"label": "跨国药企研发管线", "short": "制药巨头", "color": "#2563eb"},
+    "nih": {"label": "NIH / FDA / EPA / ECHA", "short": "监管科学", "color": "#7c3aed"},
+    "aibio": {"label": "小分子与蛋白 AI 制药", "short": "AI 制药", "color": "#0891b2"},
+    "econ_law": {"label": "法经济学与规制政策", "short": "经济与法律", "color": "#b45309"},
 }
+
+# Hard global noise, paywall, stock-ticker, PR fluff, and pure-omics pipeline blocklist
+NOISE_RE = re.compile(
+    r"(?:^STAT\+:|paywall|subscribe to read|stock price|quote & history|yahoo!? finance|"
+    r"earnings call|quarterly dividend|share price|author correction|publisher correction|"
+    r"corrigendum|erratum|retraction notice|phytochemical|agrobacterium|plant extract|"
+    r"essential oil|hair dry|shampoo|lip gloss|mascara|color of the year|pantone|beatles|"
+    r"lead azide|assorted links|\brip\b|riemann|ehlers-danlos|tobacco 21|school vaccine|"
+    r"spatial omics|single-cell|scrna|rna-seq|transcript assignment|deconvolution|monocot|"
+    r"公益培训|美丽事业|美妆公益|进博会.*论坛|联名款|彩妆新品|明星代言)",
+    re.I,
+)
 
 
 def gnews(query, hl="en-US", gl="US", ceid="US:en"):
@@ -39,179 +51,160 @@ def gnews(query, hl="en-US", gl="US", ceid="US:en"):
 
 
 SOURCES = [
-    # 1. 计算毒理 & AI 药物
+    # 1. 计算毒理 / QSAR / PBPK / NAMs
     {
         "cat": "tox",
         "kind": "pubmed",
-        "source": "PubMed·毒理/QSAR/PBPK",
-        "term": '(QSAR[Title] OR PBPK[Title] OR ADMET[Title] OR "computational toxicology"[Title/Abstract] OR "read-across"[Title/Abstract])',
-        "limit": 5,
+        "source": "PubMed·毒理/PBPK/NAMs",
+        "term": '("computational toxicology"[Title/Abstract] OR "applicability domain"[Title/Abstract] OR PBPK[Title] OR QIVIVE[Title/Abstract] OR "new approach methodologies"[Title/Abstract] OR "read-across"[Title/Abstract] OR ToxCast[Title/Abstract] OR Tox21[Title/Abstract]) NOT (phytochemical OR "plant extract" OR Agrobacterium)',
+        "limit": 4,
     },
     {
         "cat": "tox",
         "kind": "rss",
         "source": "Nature Drug Discovery",
         "url": "https://www.nature.com/nrd.rss",
-        "limit": 4,
+        "limit": 3,
     },
     {
         "cat": "tox",
         "kind": "rss",
-        "source": "Google News·AI制药/毒理",
-        "url": gnews('"computational toxicology" OR "AI drug discovery" OR ADMET OR PBPK when:7d'),
+        "source": "GNews·计算毒理/PBPK",
+        "url": gnews('("computational toxicology" OR PBPK OR pharmacometrics OR QSAR OR ADMET OR "new approach methodologies") when:14d'),
         "limit": 4,
+    },
+    # 2. 跨国香精香料与日化巨头（严格限 R&D / 安全 / NAMs / 合规 / 反垄断 / 并购）
+    {
+        "cat": "fmcg",
+        "kind": "rss",
+        "source": "GNews·香精日化研发安全",
+        "url": gnews('("L\'Oreal" OR Unilever OR Givaudan OR "dsm-firmenich" OR IFF OR RIFM) (toxicology OR safety OR "animal-free" OR NAMs OR "R&D" OR antitrust OR AI OR acquisition OR research) when:14d'),
+        "limit": 5,
     },
     {
-        "cat": "tox",
-        "kind": "openalex",
-        "source": "OpenAlex·AI药物发现",
-        "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(%22drug+discovery%22+AND+%22machine+learning%22),from_publication_date:2026-01-01&sort=publication_date:desc&per-page=4&select=id,title,publication_date,doi,primary_location",
-        "limit": 4,
+        "cat": "fmcg",
+        "kind": "rss",
+        "source": "GNews·日化研发中文",
+        "url": gnews('(欧莱雅 OR 联合利华 OR 奇华顿 OR 帝斯曼芬美意 OR 国际香料) (研发 OR 毒理 OR 安全评估 OR 替代实验 OR AI OR 收购 OR 反垄断) when:14d', hl="zh-CN", gl="CN", ceid="CN:zh-Hans"),
+        "limit": 3,
     },
-    # 2. 跨国香精香料与日化巨头
     {
         "cat": "fmcg",
         "kind": "rss",
         "source": "Perfumer & Flavorist+",
         "url": "https://www.perfumerflavorist.com/rss",
-        "limit": 4,
-    },
-    {
-        "cat": "fmcg",
-        "kind": "rss",
-        "source": "GCI 全球日化工业",
-        "url": "https://www.gcimagazine.com/rss",
-        "limit": 4,
-    },
-    {
-        "cat": "fmcg",
-        "kind": "rss",
-        "source": "Google News·跨国日化香精",
-        "url": gnews('("L\'Oreal" OR Unilever OR Givaudan OR "dsm-firmenich" OR IFF) (R&D OR fragrance OR safety OR AI OR innovation) when:7d'),
-        "limit": 4,
-    },
-    {
-        "cat": "fmcg",
-        "kind": "rss",
-        "source": "Google News·日化中文",
-        "url": gnews("欧莱雅 OR 联合利华 OR 奇华顿 OR 帝斯曼芬美意 OR 国际香料 when:7d", hl="zh-CN", gl="CN", ceid="CN:zh-Hans"),
+        "filter_re": r"research|r&d|safety|toxic|regulat|rifm|ifra|ai\b|iff\b|givaudan|firmenich|acqui|antitrust|sustainab|biotech|ferment",
         "limit": 3,
     },
     {
         "cat": "fmcg",
         "kind": "rss",
-        "source": "ACS C&EN·化学安全",
+        "source": "ACS C&EN·化学品安全",
         "url": "https://cen.acs.org/feeds/rss/latestnews.xml",
-        "filter_re": r"cosmetic|fragrance|perfume|loreal|unilever|givaudan|firmenich|iff|pfas|toxic|epa|reach|safety",
+        "filter_re": r"cosmetic|fragrance|loreal|unilever|givaudan|firmenich|iff\b|pfas|toxicolog|epa\b|echa|reach\b|endocrine",
         "limit": 3,
     },
-    # 3. 全球制药巨头
+    # 3. 跨国制药巨头（研发、管线、AI、DMPK、FDA 审批、并购）
     {
         "cat": "pharma",
         "kind": "rss",
         "source": "BioPharma Dive",
         "url": "https://www.biopharmadive.com/feeds/news/",
-        "limit": 5,
+        "limit": 4,
     },
     {
         "cat": "pharma",
         "kind": "rss",
         "source": "STAT News",
         "url": "https://www.statnews.com/feed/",
+        "filter_re": r"fda|drug|pharma|biotech|trial|novartis|lilly|roche|pfizer|gilead|merck|vertex|nih|ai\b|cancer|therapy",
+        "limit": 3,
+    },
+    {
+        "cat": "pharma",
+        "kind": "rss",
+        "source": "GNews·制药巨头研发",
+        "url": gnews('(Novartis OR "Eli Lilly" OR Roche OR Genentech OR Pfizer OR Gilead OR Vertex OR AstraZeneca) (FDA OR pipeline OR "AI drug" OR "R&D" OR acquisition OR clinical) -stock -quote when:7d'),
         "limit": 4,
     },
     {
         "cat": "pharma",
         "kind": "rss",
-        "source": "Google News·制药巨头",
-        "url": gnews('(Novartis OR "Eli Lilly" OR Roche OR Genentech OR Pfizer OR Gilead OR Vertex) (drug OR AI OR pipeline OR FDA) when:5d'),
-        "limit": 5,
-    },
-    {
-        "cat": "pharma",
-        "kind": "rss",
-        "source": "Google News·药企中文",
-        "url": gnews("诺华 OR 礼来 OR 罗氏 OR 辉瑞 OR 吉利德 OR 阿斯利康 新药 OR 研发 when:7d", hl="zh-CN", gl="CN", ceid="CN:zh-Hans"),
+        "source": "GNews·药企研发中文",
+        "url": gnews('(诺华 OR 礼来 OR 罗氏 OR 辉瑞 OR 吉利德 OR 阿斯利康) (研发 OR 临床 OR 获批 OR AI制药 OR 收购) when:7d', hl="zh-CN", gl="CN", ceid="CN:zh-Hans"),
         "limit": 3,
     },
-    # 4. NIH / NIEHS / FDA / EPA 监管政策
+    # 4. NIH / NIEHS / FDA / EPA / ECHA 监管科学
     {
         "cat": "nih",
         "kind": "rss",
         "source": "US FDA 官方公告",
         "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
-        "limit": 5,
+        "limit": 4,
     },
     {
         "cat": "nih",
         "kind": "rss",
         "source": "NIH 官方新闻",
         "url": "https://www.nih.gov/news-events/news-releases/feed",
-        "limit": 4,
+        "limit": 3,
     },
     {
         "cat": "nih",
         "kind": "rss",
-        "source": "Google News·NIH/NIEHS/EPA",
-        "url": gnews('(NIH OR NIEHS OR FDA OR EPA OR ECHA) (toxicology OR NAMs OR "animal testing" OR pharmacology OR guidance) when:7d'),
+        "source": "GNews·NIH/FDA/EPA/ECHA",
+        "url": gnews('(NIH OR NIEHS OR "FDA CDER" OR EPA OR ECHA OR EMA) (toxicology OR NAMs OR "animal testing" OR PBPK OR guidance OR PFAS OR REACH OR "drug approval") when:7d'),
         "limit": 4,
     },
-    # 5. AI 在生命科学与生物领域
+    # 5. 小分子与蛋白-配体 AI 制药（严格避开纯 scRNA-seq 流水线）
+    {
+        "cat": "aibio",
+        "kind": "openalex",
+        "source": "OpenAlex·AI制药",
+        "url": "https://api.openalex.org/works?filter=title_and_abstract.search:(%22drug+discovery%22+AND+%22machine+learning%22),from_publication_date:2026-01-01&sort=publication_date:desc&per-page=4&select=id,title,publication_date,doi,primary_location",
+        "limit": 3,
+    },
     {
         "cat": "aibio",
         "kind": "rss",
         "source": "Nature Biotechnology",
         "url": "https://www.nature.com/nbt.rss",
-        "limit": 4,
+        "limit": 3,
     },
     {
         "cat": "aibio",
         "kind": "rss",
-        "source": "bioRxiv·生物信息",
-        "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics",
+        "source": "GNews·AI药物与蛋白设计",
+        "url": gnews('("AI drug discovery" OR "de novo protein design" OR AlphaFold OR cheminformatics OR OpenADMET OR "molecular machine learning") when:10d'),
         "limit": 4,
     },
-    {
-        "cat": "aibio",
-        "kind": "rss",
-        "source": "Google News·AI生命科学",
-        "url": gnews('("AI biology" OR AlphaFold OR "protein design" OR "foundation model" biology) when:7d'),
-        "limit": 4,
-    },
-    # 6. 宏观经济与法律规制
+    # 6. 法经济学与规制政策（聚焦专利/反垄断/医药监管/AI法/经济政策，零八卦）
     {
         "cat": "econ_law",
         "kind": "rss",
-        "source": "Marginal Revolution·经济",
-        "url": "https://marginalrevolution.com/feed",
-        "limit": 4,
-    },
-    {
-        "cat": "econ_law",
-        "kind": "rss",
-        "source": "SCOTUSblog·法律",
+        "source": "SCOTUSblog·法律判例",
         "url": "https://www.scotusblog.com/feed/",
-        "limit": 4,
+        "limit": 3,
     },
     {
         "cat": "econ_law",
         "kind": "rss",
         "source": "Freakonomics·经济学",
         "url": "https://freakonomics.com/feed/",
-        "limit": 3,
+        "limit": 2,
     },
     {
         "cat": "econ_law",
         "kind": "rss",
-        "source": "Google News·经济与金融",
-        "url": gnews('("Federal Reserve" OR "global economy" OR "trade policy" OR "biotech market") when:5d'),
+        "source": "GNews·专利/反垄断/AI法",
+        "url": gnews('("patent law" OR antitrust OR "pharmaceutical patent" OR "AI regulation" OR "health insurance" law OR "FDA" lawsuit) when:7d'),
         "limit": 4,
     },
     {
         "cat": "econ_law",
         "kind": "rss",
-        "source": "Google News·法律与规制",
-        "url": gnews('("patent law" OR "antitrust" OR "AI regulation" OR "FDA regulation") when:5d'),
+        "source": "GNews·经济与医药政策",
+        "url": gnews('("health economics" OR "drug pricing" OR "biotech funding" OR "labor market" economics OR "regulatory policy") -Trump when:7d'),
         "limit": 4,
     },
 ]
@@ -236,6 +229,28 @@ def safe_https(url):
     if not u.startswith("https://") or len(u) > 2000:
         return ""
     return u
+
+
+def is_noise(title, summary=""):
+    return bool(NOISE_RE.search(f"{title} {summary[:160]}"))
+
+
+def title_tokens(title):
+    words = re.findall(r"[a-z0-9]{3,}|[\u4e00-\u9fff]{2,}", title.lower())
+    stop = {"the", "and", "for", "with", "from", "that", "this", "are", "was", "new", "first", "using"}
+    return set(w for w in words if w not in stop)
+
+
+def is_near_duplicate(title, existing_token_sets):
+    toks = title_tokens(title)
+    if len(toks) < 3:
+        return False
+    for prev in existing_token_sets:
+        inter = len(toks & prev)
+        union = len(toks | prev)
+        if union > 0 and (inter / union) >= 0.45:
+            return True
+    return False
 
 
 def parse_date(raw):
@@ -283,7 +298,7 @@ def fetch_source(src):
         if kind == "pubmed":
             es_url = (
                 "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
-                f"?db=pubmed&term={urllib.parse.quote(src['term'])}&sort=pub+date&retmax={limit}&retmode=json"
+                f"?db=pubmed&term={urllib.parse.quote(src['term'])}&sort=pub+date&retmax={limit + 4}&retmode=json"
             )
             j1 = json.loads(fetch_url(es_url))
             ids = j1.get("esearchresult", {}).get("idlist", [])
@@ -292,9 +307,11 @@ def fetch_source(src):
             sum_url = f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id={','.join(ids)}&retmode=json"
             j2 = json.loads(fetch_url(sum_url))
             for pid in ids:
+                if len(items) >= limit:
+                    break
                 rec = j2.get("result", {}).get(pid, {})
                 title = clean_text(rec.get("title", ""))
-                if not title:
+                if not title or is_noise(title):
                     continue
                 ts, dstr = parse_date(rec.get("pubdate", ""))
                 journal = clean_text(rec.get("source", ""))
@@ -313,11 +330,13 @@ def fetch_source(src):
 
         if kind == "openalex":
             j = json.loads(fetch_url(src["url"]))
-            for w in j.get("results", [])[:limit]:
+            for w in j.get("results", []):
+                if len(items) >= limit:
+                    break
                 title = clean_text(w.get("title", ""))
                 raw_url = w.get("doi") or (w.get("primary_location") or {}).get("landing_page_url") or w.get("id") or ""
                 url = safe_https(raw_url)
-                if not title or not url:
+                if not title or not url or is_noise(title):
                     continue
                 ts, dstr = parse_date(w.get("publication_date", ""))
                 venue = clean_text(((w.get("primary_location") or {}).get("source") or {}).get("display_name", ""))
@@ -354,12 +373,11 @@ def fetch_source(src):
             title = clean_text(tm.group(1) if tm else "")
             url = safe_https(clean_text(lm.group(1) if lm else ""))
             summary = clean_text(sm.group(1) if sm else "")
-            if not title or not url:
+            if not title or not url or is_noise(title, summary):
                 continue
             if filter_re and not filter_re.search(title + " " + summary[:300]):
                 continue
             ts, dstr = parse_date(dm.group(1) if dm else "")
-            # Avoid duplicate title inside Google News descriptions
             if summary.lower().startswith(title[:30].lower()):
                 summary = ""
             items.append(
@@ -392,7 +410,7 @@ def generate_editorial_with_deepseek(items, today_str):
         '  "headline": "20字以内今日总标题",\n'
         '  "tldr": "60-90字今日全局导读",\n'
         '  "top3": [\n'
-        '    {"title": "中文标题", "cat": "板块名", "what": "发生了什么(1-2句)", "why": "为什么重要(1句)", "impact": "与计算毒理/AI制药/跨国日化药企/申博或法经视野的关系(1句)", "url": "原链接"}\n'
+        '    {"title": "中文标题", "cat": "板块名", "what": "发生了什么(1-2句)", "why": "为什么重要(1句)", "impact": "与计算毒理/QSAR/PBPK/AI制药/跨国日化药企/申博或法经视野的关系(1句)", "url": "原链接"}\n'
         "  ],\n"
         '  "ielts_bonus": {\n'
         '    "topic": "从今日经济/法律/监管动态提炼的雅思主题",\n'
@@ -441,24 +459,28 @@ def main():
                 ok_sources += 1
             raw_items.extend(items)
 
-    # Deduplicate and balance across all 6 categories (up to 8 per category)
-    seen = set()
+    # Deduplicate (exact + near-duplicate Jaccard) & keep tight 5 per category (max 30 high-signal items)
+    seen_exact = set()
+    seen_tokens = []
     raw_items.sort(key=lambda x: x.get("ts", 0), reverse=True)
     per_cat = {}
     balanced = []
     for it in raw_items:
         key = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", it["title"].lower())[:40]
-        if not key or key in seen:
+        if not key or key in seen_exact:
             continue
-        seen.add(key)
+        if is_near_duplicate(it["title"], seen_tokens):
+            continue
         c = it["cat"]
+        if per_cat.get(c, 0) >= 5:
+            continue
+        seen_exact.add(key)
+        seen_tokens.append(title_tokens(it["title"]))
         per_cat[c] = per_cat.get(c, 0) + 1
-        if per_cat[c] <= 8:
-            balanced.append(it)
+        balanced.append(it)
 
     editorial = generate_editorial_with_deepseek(balanced, today_str)
     if not editorial:
-        # Clean automatic editorial fallback when DEEPSEEK_API_KEY is not set
         top_picks = []
         picked_cats = set()
         for it in balanced:
@@ -469,14 +491,14 @@ def main():
                         "title": it["title"],
                         "cat": CAT_META[it["cat"]]["short"],
                         "what": it["summary"] or f"来源：{it['source']}（{it['date']}）",
-                        "why": f"覆盖你的核心关注板块「{CAT_META[it['cat']]['label']}」，点击直达原文或一键交由 DeepSeek 深度精读。",
-                        "impact": "点顶部「一键复制给 AI 5分钟精读」可秒出完整中文深度拆解与雅思词伙。",
+                        "why": f"精准命中你的核心赛道「{CAT_META[it['cat']]['label']}」，零付费墙可直达原文。",
+                        "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
                         "url": it["url"],
                     }
                 )
         editorial = {
-            "headline": f"{today_str} 六大前沿板块精选（{len(balanced)} 条）",
-            "tldr": f"已由云端直采 {ok_sources}/{len(SOURCES)} 个全球权威信源，覆盖计算毒理、AI制药、跨国香精日化、药企巨头、NIH/FDA 及经济法律。",
+            "headline": f"{today_str} 高信噪比精选（{len(balanced)} 条）",
+            "tldr": f"已去噪提纯并直采 {ok_sources}/{len(SOURCES)} 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
             "top3": top_picks,
             "ielts_bonus": {
                 "topic": "Regulatory Science & Innovation Policy",
@@ -506,7 +528,6 @@ def main():
     with open(LATEST_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    # Maintain rolling 14-day archive
     archive = []
     if os.path.exists(ARCHIVE_PATH):
         try:
