@@ -1,5 +1,6 @@
 *.cmd
 *.bat
 *.ps1
+*.py
 .DS_Store
 Thumbs.db
