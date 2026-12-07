@@ -38,8 +38,9 @@ jobs:
             git push
           fi
 
-      - name: Send WeChat push via PushPlus
+      - name: Send daily brief to QQ Mail (WeChat alert)
         continue-on-error: true
         env:
-          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
-        run: python scripts/notify_pushplus.py
+          QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
+          QQ_SMTP_PASS: ${{ secrets.QQ_SMTP_PASS }}
+        run: python scripts/notify_email.py
