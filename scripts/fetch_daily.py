@@ -30,6 +30,7 @@ CAT_META = {
     "nih": {"label": "NIH / FDA / EPA / ECHA", "short": "监管科学", "color": "#7c3aed"},
     "aibio": {"label": "小分子与蛋白 AI 制药", "short": "AI 制药", "color": "#0891b2"},
     "econ_law": {"label": "法经济学与规制政策", "short": "经济与法律", "color": "#b45309"},
+    "fun": {"label": "摸鱼下饭 · 精准英字视频", "short": "摸鱼下饭", "color": "#9333ea"},
 }
 
 # Hard global noise, paywall, stock-ticker, PR fluff, and pure-omics pipeline blocklist
@@ -196,16 +197,55 @@ SOURCES = [
     {
         "cat": "econ_law",
         "kind": "rss",
+        "source": "NPR Planet Money·带文稿",
+        "url": "https://feeds.npr.org/510289/podcast.xml",
+        "limit": 3,
+    },
+    {
+        "cat": "econ_law",
+        "kind": "rss",
+        "source": "Lawfare·科技与法律",
+        "url": "https://www.lawfaremedia.org/feeds/articles",
+        "limit": 3,
+    },
+    {
+        "cat": "econ_law",
+        "kind": "rss",
         "source": "GNews·专利/反垄断/AI法",
         "url": gnews('("patent law" OR antitrust OR "pharmaceutical patent" OR "AI regulation" OR "health insurance" law OR "FDA" lawsuit) when:7d'),
-        "limit": 4,
+        "limit": 3,
     },
     {
         "cat": "econ_law",
         "kind": "rss",
         "source": "GNews·经济与医药政策",
         "url": gnews('("health economics" OR "drug pricing" OR "biotech funding" OR "labor market" economics OR "regulatory policy") -Trump when:7d'),
-        "limit": 4,
+        "limit": 3,
+    },
+    # 7. 摸鱼下饭（官方精准英字 YouTube 频道正片，自动过滤 Shorts）
+    {
+        "cat": "fun",
+        "kind": "rss",
+        "source": "Wendover Productions·商业规则",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9RM-iSvTu1uPJb8X5yp3EQ",
+        "skip_shorts": True,
+        "limit": 3,
+    },
+    {
+        "cat": "fun",
+        "kind": "rss",
+        "source": "Vox·现象拆解",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLXo7UDZvByw2ixzpQCufnA",
+        "skip_shorts": True,
+        "limit": 3,
+    },
+    {
+        "cat": "fun",
+        "kind": "rss",
+        "source": "LegalEagle·律师吐槽",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpa-Zb0ZcQjTCPP1Dx_1M8Q",
+        "skip_shorts": True,
+        "limit": 3,
     },
 ]
 
@@ -375,6 +415,8 @@ def fetch_source(src):
             summary = clean_text(sm.group(1) if sm else "")
             if not title or not url or is_noise(title, summary):
                 continue
+            if src.get("skip_shorts") and "/shorts/" in url.lower():
+                continue
             if filter_re and not filter_re.search(title + " " + summary[:300]):
                 continue
             ts, dstr = parse_date(dm.group(1) if dm else "")
@@ -413,9 +455,9 @@ def generate_editorial_with_deepseek(items, today_str):
         '    {"title": "中文标题", "cat": "板块名", "what": "发生了什么(1-2句)", "why": "为什么重要(1句)", "impact": "与计算毒理/QSAR/PBPK/AI制药/跨国日化药企/申博或法经视野的关系(1句)", "url": "原链接"}\n'
         "  ],\n"
         '  "ielts_bonus": {\n'
-        '    "topic": "从今日经济/法律/监管动态提炼的雅思主题",\n'
-        '    "phrases": ["C1表达1 — 中文释义", "C1表达2 — 中文释义", "C1表达3 — 中文释义"],\n'
-        '    "sentence": "1句可直接用于 IELTS Task 2 的英文高分论点句"\n'
+        '    "topic": "今日 1 分钟法经吃瓜彩蛋标题",\n'
+        '    "quote": "从今日经济/法律/摸鱼下饭新片里摘 1 句最带感的英文原话或标题（自然大白话即可，不堆生僻词）",\n'
+        '    "takeaway": "2 句大白话拆解背后谁赚了、谁亏了，或触发了什么好玩的规则/激励漏洞（严禁背单词和考试说教）"\n'
         "  }\n"
         "}\n\n"
         "今日采集原文列表：\n" + "\n".join(sample_lines)
@@ -501,13 +543,12 @@ def main():
             "tldr": f"已去噪提纯并直采 {ok_sources}/{len(SOURCES)} 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
             "top3": top_picks,
             "ielts_bonus": {
-                "topic": "Regulatory Science & Innovation Policy",
-                "phrases": [
-                    "regulatory bottleneck — 监管瓶颈",
-                    "risk-benefit trade-off — 风险与收益权衡",
-                    "empirical validation — 实证验证",
-                ],
-                "sentence": "Transparent empirical validation is essential if computational alternatives are to earn regulatory trust and replace legacy animal testing.",
+                "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
+                "quote": (
+                    next((it["title"] for it in balanced if it["cat"] in ("econ_law", "fun")), "")
+                    or "Good rules align incentives instead of fighting human nature."
+                ),
+                "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。",
             },
             "ai_generated": False,
         }

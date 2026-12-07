@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T12:25:41.494641+08:00",
-  "updatedLabel": "12-07 12:25",
-  "okSources": 18,
-  "totalSources": 21,
+  "updatedAt": "2026-12-07T15:10:20.878471+08:00",
+  "updatedLabel": "12-07 15:10",
+  "okSources": 25,
+  "totalSources": 26,
   "categories": {
     "tox": {
       "label": "计算毒理 / PBPK / NAMs",
@@ -34,11 +34,16 @@
       "label": "法经济学与规制政策",
       "short": "经济与法律",
       "color": "#b45309"
+    },
+    "fun": {
+      "label": "摸鱼下饭 · 精准英字视频",
+      "short": "摸鱼下饭",
+      "color": "#9333ea"
     }
   },
   "editorial": {
-    "headline": "2026-12-07 高信噪比精选（29 条）",
-    "tldr": "已去噪提纯并直采 18/21 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-07 高信噪比精选（35 条）",
+    "tldr": "已去噪提纯并直采 25/26 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
         "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
@@ -49,30 +54,26 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
       },
       {
+        "title": "A Ticking Time Bomb",
+        "cat": "经济与法律",
+        "what": "<p dir=\"ltr\">The 2009 Fort Hood terror attack was a harbinger for homegrown extremism.</p><div><br /></div>",
+        "why": "精准命中你的核心赛道「法经济学与规制政策」，零付费墙可直达原文。",
+        "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+        "url": "https://www.lawfaremedia.org/article/a-ticking-time-bomb"
+      },
+      {
         "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
         "cat": "监管科学",
         "what": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?o",
         "why": "精准命中你的核心赛道「NIH / FDA / EPA / ECHA」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5"
-      },
-      {
-        "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
-        "cat": "经济与法律",
-        "what": "来源：SCOTUSblog·法律判例（12-06）",
-        "why": "精准命中你的核心赛道「法经济学与规制政策」，零付费墙可直达原文。",
-        "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/"
       }
     ],
     "ielts_bonus": {
-      "topic": "Regulatory Science & Innovation Policy",
-      "phrases": [
-        "regulatory bottleneck — 监管瓶颈",
-        "risk-benefit trade-off — 风险与收益权衡",
-        "empirical validation — 实证验证"
-      ],
-      "sentence": "Transparent empirical validation is essential if computational alternatives are to earn regulatory trust and replace legacy animal testing."
+      "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
+      "quote": "A Ticking Time Bomb",
+      "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
   },
@@ -84,7 +85,7 @@
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
       "date": "12-07",
-      "ts": 1796617542057
+      "ts": 1796627422477
     },
     {
       "cat": "tox",
@@ -93,7 +94,7 @@
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
       "date": "12-07",
-      "ts": 1796617542057
+      "ts": 1796627422477
     },
     {
       "cat": "tox",
@@ -102,7 +103,7 @@
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42971126）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971126/",
       "date": "12-07",
-      "ts": 1796617542057
+      "ts": 1796627422477
     },
     {
       "cat": "tox",
@@ -111,7 +112,16 @@
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42892167）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42892167/",
       "date": "12-07",
-      "ts": 1796617542057
+      "ts": 1796627422477
+    },
+    {
+      "cat": "econ_law",
+      "source": "Lawfare·科技与法律",
+      "title": "A Ticking Time Bomb",
+      "summary": "<p dir=\"ltr\">The 2009 Fort Hood terror attack was a harbinger for homegrown extremism.</p><div><br /></div>",
+      "url": "https://www.lawfaremedia.org/article/a-ticking-time-bomb",
+      "date": "12-07",
+      "ts": 1796574399000
     },
     {
       "cat": "nih",
@@ -141,15 +151,6 @@
       "ts": 1796500489000
     },
     {
-      "cat": "econ_law",
-      "source": "GNews·经济与医药政策",
-      "title": "It's (Not) Fine - Moody's",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkdUYzlBOEg2MzRCeWttSE5fbFRRXzNFNDNEN1hsQ2tfMGlRNWFrUmRfOWxmSDhFRUExd0NFYjY2THhXd0ZiNHhqTGFPS2ZHXzZUQ2JDOEZUVzgxWXhsck",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkdUYzlBOEg2MzRCeWttSE5fbFRRXzNFNDNEN1hsQ2tfMGlRNWFrUmRfOWxmSDhFRUExd0NFYjY2THhXd0ZiNHhqTGFPS2ZHXzZUQ2JDOEZUVzgxWXhsck5TZXV0UHloWkl2V0V5Ny1xV1pIZ2tPQ1lRdFJIX3dkVGNxMC1ZSmtIMnJPczZB?oc=5",
-      "date": "12-05",
-      "ts": 1796440218000
-    },
-    {
       "cat": "pharma",
       "source": "GNews·药企研发中文",
       "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市 - 东方财富网",
@@ -157,6 +158,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMHdTN3AzNmNnT0F5dHpaWko4VF9wX0o1YzBoZkptWEpqLXZVbmdDVjNkTlhOSlNVRXpXOWJzLTZONTBtNkdmOGlqZ05pbEI2c3dxRVpoSXNGTjhpMnJ6RWViVm50d28?oc=5",
       "date": "12-05",
       "ts": 1796434909000
+    },
+    {
+      "cat": "econ_law",
+      "source": "NPR Planet Money·带文稿",
+      "title": "How Warren Buffett actually got rich",
+      "summary": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Bu",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065758/warren-buffett-geico-berkshire-hathaway",
+      "date": "12-05",
+      "ts": 1796423702000
     },
     {
       "cat": "pharma",
@@ -200,6 +210,15 @@
       "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts",
       "summary": "期刊/平台：Journal of Chemical Information and Modeling",
       "url": "https://doi.org/10.1021/acs.jcim.6c03043",
+      "date": "12-05",
+      "ts": 1796400000000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump’s Crypto Company Implodes",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=DEsvrfBIOWU",
       "date": "12-05",
       "ts": 1796400000000
     },
@@ -249,15 +268,6 @@
       "ts": 1796339243000
     },
     {
-      "cat": "econ_law",
-      "source": "GNews·专利/反垄断/AI法",
-      "title": "New York joins federal antitrust lawsuit to block $5.5 billion workwear monopoly - NEWS10 ABC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1LQjJKY1I1OHRyMFdPNmlxbEVNelZHUnNpcGtQTHFCaWNSdEx2ZGViMVZsOGpTdE80X1NwUWNxZnpvNmFjR3luUEp1WnZ2MlRmeE9SZDRaQjRzci0tNWFjMC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LQjJKY1I1OHRyMFdPNmlxbEVNelZHUnNpcGtQTHFCaWNSdEx2ZGViMVZsOGpTdE80X1NwUWNxZnpvNmFjR3luUEp1WnZ2MlRmeE9SZDRaQjRzci0tNWFjMC1iejI0dVFsQ2U2Q19vYU1CQdIBd0FVX3lxTE1IdHZEV0VDbEVJMlZJaHJuYy1NbDdNWWZwS0lvQ1FaMFE4ZEdSVmNEN0x3STRidW50XzY2SXR6ME5HUVgwUHAxOVRvbWZoY1NNWmJHa3BaS2NBSkVUYXpsRzVMTE9pWUlJRlAyamI4bnphcnVsNV9B?oc=5",
-      "date": "12-04",
-      "ts": 1796333443000
-    },
-    {
       "cat": "aibio",
       "source": "GNews·AI药物与蛋白设计",
       "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News",
@@ -276,6 +286,15 @@
       "ts": 1796317605000
     },
     {
+      "cat": "nih",
+      "source": "US FDA 官方公告",
+      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically i",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "date": "12-04",
+      "ts": 1796314263000
+    },
+    {
       "cat": "aibio",
       "source": "OpenAlex·AI制药",
       "title": "Artificial Intelligence-Driven Medicinal Chemistry: From Target Identification to De Novo Drug Design, Lead Optimisation and ADMET Predictio",
@@ -290,6 +309,15 @@
       "title": "Hit identification and optimization in the era of AI/ML-powered drug discovery",
       "summary": "期刊/平台：Expert Opinion on Drug Discovery",
       "url": "https://doi.org/10.1080/17460441.2026.2769815",
+      "date": "12-04",
+      "ts": 1796313600000
+    },
+    {
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "The post-America, post-Trump world order | The Gray Area",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=NbvuDgxnTRg",
       "date": "12-04",
       "ts": 1796313600000
     },
@@ -337,6 +365,33 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhGazRPN2tUblUtQTNXQ3piTXo4ejd2UGIxUk9kb0hKeWM4Z2NkQVVFbGZsYWdpdkpFRGZYeHNCYm1zXzlaR29qNWI1VDRZT2RyeDMtaG9yY2kxZzNRdjNQZVc1QUthRnRXX21oWVk4RjYxSTQ5enBibjBKdHlQbDg2T2dwbmUyV0VMeUZJZ013eEU?oc=5",
       "date": "12-01",
       "ts": 1796112000000
+    },
+    {
+      "cat": "fun",
+      "source": "Wendover Productions·商业规则",
+      "title": "The Decay of the National Park Service",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=uyCqyj-MDNg",
+      "date": "12-01",
+      "ts": 1796054400000
+    },
+    {
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "You have more time than you think (ft Ben Cahn & Emil DeRosa) | Best of Luck with Kyla Scanlon",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=7liX4xtQw9k",
+      "date": "12-01",
+      "ts": 1796054400000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Are You Kidding Me?",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=ts9_SavMaFs",
+      "date": "12-01",
+      "ts": 1796054400000
     }
   ]
 }

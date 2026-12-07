@@ -424,12 +424,12 @@
     <section class="bonus-box" id="bonusBox"></section>
 
     <div class="sec-head">
-      <h2>六大板块实时情报流</h2>
+      <h2>七大板块实时情报流</h2>
       <span id="feedCount">0 条</span>
     </div>
     <div class="controls">
       <div class="tabs" id="catTabs"></div>
-      <input id="searchBox" class="search" type="search" placeholder="搜索关键词（如 FDA、QSAR、Lilly、L'Oreal）…" />
+      <input id="searchBox" class="search" type="search" placeholder="搜索关键词（如 FDA、QSAR、Lilly、Planet Money、Wendover）…" />
     </div>
     <section class="feed-list" id="feedList"></section>
   </main>
@@ -444,7 +444,8 @@
       { id: "pharma", label: "制药巨头" },
       { id: "nih", label: "NIH/FDA/监管" },
       { id: "aibio", label: "AI 生命科学" },
-      { id: "econ_law", label: "经济与法律" }
+      { id: "econ_law", label: "经济与法律" },
+      { id: "fun", label: "摸鱼下饭" }
     ];
 
     let archive = [];
@@ -507,11 +508,19 @@
 
       const b = ed.ielts_bonus || {};
       const phrases = Array.isArray(b.phrases) ? b.phrases : [];
-      document.getElementById("bonusBox").innerHTML = `
-        <h3>顺手 1 分钟 · 法经 × 雅思 7.0+ 彩蛋（${esc(b.topic || "Policy & Economics")}）</h3>
-        <div class="phrase-row">${phrases.map((p) => `<span class="phrase-chip">${esc(p)}</span>`).join("")}</div>
-        <p class="ielts-sent">${esc(b.sentence || "")}</p>
-      `;
+      if (b.quote || b.takeaway) {
+        document.getElementById("bonusBox").innerHTML = `
+          <h3>顺手 1 分钟 · 法经吃瓜彩蛋（${esc(b.topic || "Law & Economics")}）</h3>
+          ${b.quote ? `<p class="ielts-sent" style="margin-bottom:8px;">“${esc(b.quote)}”</p>` : ""}
+          ${b.takeaway ? `<p class="kv" style="font-size:13.5px;">${esc(b.takeaway)}</p>` : ""}
+        `;
+      } else {
+        document.getElementById("bonusBox").innerHTML = `
+          <h3>顺手 1 分钟 · 法经彩蛋（${esc(b.topic || "Policy & Economics")}）</h3>
+          <div class="phrase-row">${phrases.map((p) => `<span class="phrase-chip">${esc(p)}</span>`).join("")}</div>
+          <p class="ielts-sent">${esc(b.sentence || "")}</p>
+        `;
+      }
     }
 
     function renderTabs() {
@@ -568,7 +577,7 @@
     document.getElementById("copyPromptBtn").addEventListener("click", async () => {
       const items = (currentDay?.items || []).slice(0, 18);
       const lines = items.map((it, i) => `${i + 1}. [${it.cat}|${it.source}|${it.date}] ${it.title} (${it.url})`);
-      const txt = `请基于以下 ${currentDay?.date || "今日"} 全球直采资讯，写一份 800-1200 字「每日 5 分钟前沿专报」（Top 3 头条写清：发生了什么/为什么重要/与我计算毒理+AI制药+跨国职业规划的关系 + 六大板块速览 + 1分钟法经雅思7.0+词伙）：\n\n` + lines.join("\n");
+      const txt = `请基于以下 ${currentDay?.date || "今日"} 全球直采资讯，写一份 800-1200 字「每日 5 分钟前沿专报」（Top 3 头条写清：发生了什么/为什么重要/与我计算毒理+AI制药+跨国职业规划的关系 + 各板块速览 + 1 分钟法经吃瓜彩蛋：1 句自然英文原话 + 2 句大白话拆解背后谁赚了谁亏了，严禁背单词和考试说教）：\n\n` + lines.join("\n");
       try {
         await navigator.clipboard.writeText(txt);
         showToast("已复制！直接粘进 DSH Go 或 DeepSeek 发送");
