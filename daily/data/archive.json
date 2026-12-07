@@ -1,9 +1,9 @@
 [
   {
     "date": "2026-12-07",
-    "updatedAt": "2026-12-07T02:09:33.868162+08:00",
-    "updatedLabel": "12-07 02:09",
-    "okSources": 20,
+    "updatedAt": "2026-12-07T12:25:41.494641+08:00",
+    "updatedLabel": "12-07 12:25",
+    "okSources": 18,
     "totalSources": 21,
     "categories": {
       "tox": {
@@ -38,8 +38,8 @@
       }
     },
     "editorial": {
-      "headline": "2026-12-07 高信噪比精选（30 条）",
-      "tldr": "已去噪提纯并直采 20/21 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+      "headline": "2026-12-07 高信噪比精选（29 条）",
+      "tldr": "已去噪提纯并直采 18/21 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
       "top3": [
         {
           "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
@@ -50,12 +50,12 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
         },
         {
-          "title": "Powering next-generation synthetic biology by de novo protein design - Nature",
-          "cat": "AI 制药",
-          "what": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?o",
-          "why": "精准命中你的核心赛道「小分子与蛋白 AI 制药」，零付费墙可直达原文。",
+          "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
+          "cat": "监管科学",
+          "what": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?o",
+          "why": "精准命中你的核心赛道「NIH / FDA / EPA / ECHA」，零付费墙可直达原文。",
           "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5"
         },
         {
           "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
@@ -85,7 +85,7 @@
         "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
         "date": "12-07",
-        "ts": 1796580575702
+        "ts": 1796617542057
       },
       {
         "cat": "tox",
@@ -94,7 +94,7 @@
         "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
         "date": "12-07",
-        "ts": 1796580575702
+        "ts": 1796617542057
       },
       {
         "cat": "tox",
@@ -103,7 +103,7 @@
         "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42971126）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42971126/",
         "date": "12-07",
-        "ts": 1796580575702
+        "ts": 1796617542057
       },
       {
         "cat": "tox",
@@ -112,16 +112,16 @@
         "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42892167）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42892167/",
         "date": "12-07",
-        "ts": 1796580575702
+        "ts": 1796617542057
       },
       {
-        "cat": "aibio",
-        "source": "GNews·AI药物与蛋白设计",
-        "title": "Powering next-generation synthetic biology by de novo protein design - Nature",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?o",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96Nm5zUW51Q0NVLTRYeG90QVRadG5nRlpTdDhiSUVLTXBRVjNyMWFKNmNuVTY2UVlXc2EtTG91VkVqUnhiU2tSSDRCeEM0eHBYcG9CUXJnTWJhQWlWcXFn?oc=5",
+        "cat": "nih",
+        "source": "GNews·NIH/FDA/EPA/ECHA",
+        "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?o",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5",
         "date": "12-06",
-        "ts": 1796564384000
+        "ts": 1796544730000
       },
       {
         "cat": "tox",
@@ -154,10 +154,10 @@
         "cat": "pharma",
         "source": "GNews·药企研发中文",
         "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市 - 东方财富网",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sa1JUR3ctbjY5UU5WRnA2cS1jXzVQbzVUV0d3c1huc1FfLVF5WXVNa09tUE4tOC0tX0RCODBycHdCcWE3TTlOaXVPMkotVG5pUE1NaW5IOHZxVnlPOHJKcQ",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sa1JUR3ctbjY5UU5WRnA2cS1jXzVQbzVUV0d3c1huc1FfLVF5WXVNa09tUE4tOC0tX0RCODBycHdCcWE3TTlOaXVPMkotVG5pUE1NaW5IOHZxVnlPOHJKcQ?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMHdTN3AzNmNnT0F5dHpaWko4VF9wX0o1YzBoZkptWEpqLXZVbmdDVjNkTlhOSlNVRXpXOWJzLTZONTBtNkdmOGlqZ05pbEI2c3dxRVpoSXNGTjhpMnJ6RW",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMHdTN3AzNmNnT0F5dHpaWko4VF9wX0o1YzBoZkptWEpqLXZVbmdDVjNkTlhOSlNVRXpXOWJzLTZONTBtNkdmOGlqZ05pbEI2c3dxRVpoSXNGTjhpMnJ6RWViVm50d28?oc=5",
         "date": "12-05",
-        "ts": 1796435111000
+        "ts": 1796434909000
       },
       {
         "cat": "pharma",
@@ -234,6 +234,15 @@
       {
         "cat": "fmcg",
         "source": "GNews·日化研发中文",
+        "title": "欧莱雅首投！亿航生物完成B轮融资- 科技招商中心 - 苏州工业园区管理委员会",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzNwWW5hSmF4S0dLOUFNaG5YQzZTQ3NfbDdJYUVDcXFoY09XTFdXRUZ6c0o5YUhPWWo0OVVEbDItLXhFc0FhZzlabjBVc0ZqVkVLWTJuVlNZTHo5bUNpN1",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzNwWW5hSmF4S0dLOUFNaG5YQzZTQ3NfbDdJYUVDcXFoY09XTFdXRUZ6c0o5YUhPWWo0OVVEbDItLXhFc0FhZzlabjBVc0ZqVkVLWTJuVlNZTHo5bUNpN1lVb1BPWkdNVnJuLWFNRVBDWTFXN0xpTTU2TTJUU1RJRVNBcnBRRTdzTnc?oc=5",
+        "date": "12-04",
+        "ts": 1796348167000
+      },
+      {
+        "cat": "fmcg",
+        "source": "GNews·日化研发中文",
         "title": "欧莱雅2026年AI Token支出达1000万欧元，加码生成式AI营销与研发 - 虎嗅网",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V0RXb0RNMkIyMkdteGVnSEhCWFpWS1c4QlFIMUJGdjVfU3VVMmFjSHRvM0JyREZCZzlKX2t6V0wtMnZQcGl6alM1RVlaZmpLSEdhdQ?oc=5\" target=\"_",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V0RXb0RNMkIyMkdteGVnSEhCWFpWS1c4QlFIMUJGdjVfU3VVMmFjSHRvM0JyREZCZzlKX2t6V0wtMnZQcGl6alM1RVlaZmpLSEdhdQ?oc=5",
@@ -268,15 +277,6 @@
         "ts": 1796317605000
       },
       {
-        "cat": "nih",
-        "source": "US FDA 官方公告",
-        "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-        "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically i",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-        "date": "12-04",
-        "ts": 1796314263000
-      },
-      {
         "cat": "aibio",
         "source": "OpenAlex·AI制药",
         "title": "Artificial Intelligence-Driven Medicinal Chemistry: From Target Identification to De Novo Drug Design, Lead Optimisation and ADMET Predictio",
@@ -297,6 +297,15 @@
       {
         "cat": "nih",
         "source": "GNews·NIH/FDA/EPA/ECHA",
+        "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5\" ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
+        "date": "12-03",
+        "ts": 1796284800000
+      },
+      {
+        "cat": "nih",
+        "source": "GNews·NIH/FDA/EPA/ECHA",
         "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer - Civil Eats",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWk",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWkJvdUNTSlN4YU5kVVc0cmpxTmxHSTNmcU9KSzFUUVZ4VjlFSENxbVN2cnVMazNuMzdiOXZDZ2lPdGpuU1dNZw?oc=5",
@@ -304,22 +313,13 @@
         "ts": 1796257661000
       },
       {
-        "cat": "nih",
-        "source": "GNews·NIH/FDA/EPA/ECHA",
-        "title": "Tampa Bay Water tests PFAS levels ahead of new EPA limits - Bay News 9",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazNsVWxkUlA2Vi1BaU0tTEc0WjJ6RWZoVWU2QjFPc0VhS05uS3NWeFVOSmlVckUtZTc5ekw0Z3pXQnphSE5vTTZRSDg1Qjd1TENGY1d5ZDZZaHR6Z3ljd1",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazNsVWxkUlA2Vi1BaU0tTEc0WjJ6RWZoVWU2QjFPc0VhS05uS3NWeFVOSmlVckUtZTc5ekw0Z3pXQnphSE5vTTZRSDg1Qjd1TENGY1d5ZDZZaHR6Z3ljd1R0aVhJbVRkbFpKLTBxZHFqNWg3QlpxelpUNlpwZ2V2S3dsOFdEUFRQS3FuZFJ6SndvbHFKWnhVSDVxdEl1S3B6SEw4Vk81MGFTdw?oc=5",
+        "cat": "aibio",
+        "source": "GNews·AI药物与蛋白设计",
+        "title": "Gilead tacks on two more targets to AI drug discovery pact with Genesis - FirstWord Pharma",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5\" target=\"_bl",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5",
         "date": "12-03",
-        "ts": 1796245440000
-      },
-      {
-        "cat": "nih",
-        "source": "GNews·NIH/FDA/EPA/ECHA",
-        "title": "EPA issues guidance on PFAS risks from land-applied biosolids - Wastewater Digest",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0JUT2ZCX3hSSFhKYVNYOFJTVVRMTHlFRUNZZDJjVU5PSW16TnhJTzVXeDVTVXYyZ0UyYXdKaEF1dG9UY3pGaGIzZXFYR3B5QWh3aHFFZlRKZThDOU9XM2",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0JUT2ZCX3hSSFhKYVNYOFJTVVRMTHlFRUNZZDJjVU5PSW16TnhJTzVXeDVTVXYyZ0UyYXdKaEF1dG9UY3pGaGIzZXFYR3B5QWh3aHFFZlRKZThDOU9XM2o5ano5aDlheXN5WjBLV1dQR21wRnJYYVRxUlZsd0lTWGRVX25qZnV6WEZJR3Fzd2loVUVPaktyMHAxUnFRaC1TWE5neVJOQ0hVYkROTE1MVjlteWh2dw?oc=5",
-        "date": "12-03",
-        "ts": 1796243395000
+        "ts": 1796241519000
       },
       {
         "cat": "fmcg",
@@ -338,15 +338,6 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhGazRPN2tUblUtQTNXQ3piTXo4ejd2UGIxUk9kb0hKeWM4Z2NkQVVFbGZsYWdpdkpFRGZYeHNCYm1zXzlaR29qNWI1VDRZT2RyeDMtaG9yY2kxZzNRdjNQZVc1QUthRnRXX21oWVk4RjYxSTQ5enBibjBKdHlQbDg2T2dwbmUyV0VMeUZJZ013eEU?oc=5",
         "date": "12-01",
         "ts": 1796112000000
-      },
-      {
-        "cat": "fmcg",
-        "source": "GNews·香精日化研发安全",
-        "title": "L’Oreal’s AI Bet Puts It Years Ahead of Rivals, Jefferies Says - Bloomberg",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0pwQ1NaMXNFOHBFSlVFdjdPT2NjTU80Mk1jNHk4VFV0VG9MTUgzNk5LQ0lNVUdwcHQ3YVlUUFNJY3NTMXVWX3JhMHZueTVweFhKdE5mSjRuT3QteFhNa2",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0pwQ1NaMXNFOHBFSlVFdjdPT2NjTU80Mk1jNHk4VFV0VG9MTUgzNk5LQ0lNVUdwcHQ3YVlUUFNJY3NTMXVWX3JhMHZueTVweFhKdE5mSjRuT3QteFhNa21yZnk0cHp2MXA5UmhTQ2xzbE1uMTl4MnJXWjdBMzhnUnIyOGNyVHlKTWY0LUtGeWxUQTV3RlZQQkx6R1c2d05oMnpYUTRhenAwYllJWGpueXd3?oc=5",
-        "date": "11-30",
-        "ts": 1796038353000
       }
     ]
   }
