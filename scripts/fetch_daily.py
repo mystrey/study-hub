@@ -254,6 +254,7 @@ def clean_text(raw):
     if not raw:
         return ""
     s = re.sub(r"<!\[CDATA\[([\s\S]*?)\]\]>", r"\1", str(raw))
+    s = html.unescape(s)
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s)
     s = re.sub(r"\s+", " ", s).strip()

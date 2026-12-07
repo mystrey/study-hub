@@ -37,3 +37,9 @@ jobs:
             git commit -m "chore(daily): update brief $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           fi
+
+      - name: Send WeChat push via PushPlus
+        continue-on-error: true
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+        run: python scripts/notify_pushplus.py

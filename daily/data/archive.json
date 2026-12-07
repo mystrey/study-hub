@@ -1,8 +1,8 @@
 [
   {
     "date": "2026-12-07",
-    "updatedAt": "2026-12-07T15:10:20.878471+08:00",
-    "updatedLabel": "12-07 15:10",
+    "updatedAt": "2026-12-07T15:20:35.450092+08:00",
+    "updatedLabel": "12-07 15:20",
     "okSources": 25,
     "totalSources": 26,
     "categories": {
@@ -57,7 +57,7 @@
         {
           "title": "A Ticking Time Bomb",
           "cat": "经济与法律",
-          "what": "<p dir=\"ltr\">The 2009 Fort Hood terror attack was a harbinger for homegrown extremism.</p><div><br /></div>",
+          "what": "The 2009 Fort Hood terror attack was a harbinger for homegrown extremism.",
           "why": "精准命中你的核心赛道「法经济学与规制政策」，零付费墙可直达原文。",
           "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
           "url": "https://www.lawfaremedia.org/article/a-ticking-time-bomb"
@@ -65,7 +65,7 @@
         {
           "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
           "cat": "监管科学",
-          "what": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?o",
+          "what": "来源：GNews·NIH/FDA/EPA/ECHA（12-06）",
           "why": "精准命中你的核心赛道「NIH / FDA / EPA / ECHA」，零付费墙可直达原文。",
           "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5"
@@ -86,7 +86,7 @@
         "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
         "date": "12-07",
-        "ts": 1796627422477
+        "ts": 1796628037071
       },
       {
         "cat": "tox",
@@ -95,7 +95,7 @@
         "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
         "date": "12-07",
-        "ts": 1796627422477
+        "ts": 1796628037071
       },
       {
         "cat": "tox",
@@ -104,7 +104,7 @@
         "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42971126）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42971126/",
         "date": "12-07",
-        "ts": 1796627422477
+        "ts": 1796628037071
       },
       {
         "cat": "tox",
@@ -113,13 +113,13 @@
         "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42892167）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42892167/",
         "date": "12-07",
-        "ts": 1796627422477
+        "ts": 1796628037071
       },
       {
         "cat": "econ_law",
         "source": "Lawfare·科技与法律",
         "title": "A Ticking Time Bomb",
-        "summary": "<p dir=\"ltr\">The 2009 Fort Hood terror attack was a harbinger for homegrown extremism.</p><div><br /></div>",
+        "summary": "The 2009 Fort Hood terror attack was a harbinger for homegrown extremism.",
         "url": "https://www.lawfaremedia.org/article/a-ticking-time-bomb",
         "date": "12-07",
         "ts": 1796574399000
@@ -128,7 +128,7 @@
         "cat": "nih",
         "source": "GNews·NIH/FDA/EPA/ECHA",
         "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?o",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5",
         "date": "12-06",
         "ts": 1796544730000
@@ -137,7 +137,7 @@
         "cat": "tox",
         "source": "GNews·计算毒理/PBPK",
         "title": "Regression-Aware Data Augmentation Improves QSAR Predictions for Acetylcholinesterase Inhibitors - Bioengineer.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVJoeWdSeTVkdHFueGo5VWtldU5XOWxvVm56akNjWDRpUlBxT0FidVVfY041RWdwak5ZOFVvNUEySXZ1dGlYZzlCV2piNWRoeVhsSjgwakdZQ2UwTlNkQU",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVJoeWdSeTVkdHFueGo5VWtldU5XOWxvVm56akNjWDRpUlBxT0FidVVfY041RWdwak5ZOFVvNUEySXZ1dGlYZzlCV2piNWRoeVhsSjgwakdZQ2UwTlNkQURkenVBZDFSRHhSdVBLdUhTbk5LVm1lUHRsN0JyYkhNV3JSb1BIalBKelV6MmxFT19qbDZYX2hIRlB2Z01ZNEM0bTJoamp6WWtCSmh0VlVEQ2NsdUd2dDE0UlowTkRn?oc=5",
         "date": "12-06",
         "ts": 1796542896000
@@ -155,7 +155,7 @@
         "cat": "pharma",
         "source": "GNews·药企研发中文",
         "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市 - 东方财富网",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMHdTN3AzNmNnT0F5dHpaWko4VF9wX0o1YzBoZkptWEpqLXZVbmdDVjNkTlhOSlNVRXpXOWJzLTZONTBtNkdmOGlqZ05pbEI2c3dxRVpoSXNGTjhpMnJ6RW",
+        "summary": "礼来：中国首个获批口服GLP-1减重药物穆优达上市 东方财富网",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMHdTN3AzNmNnT0F5dHpaWko4VF9wX0o1YzBoZkptWEpqLXZVbmdDVjNkTlhOSlNVRXpXOWJzLTZONTBtNkdmOGlqZ05pbEI2c3dxRVpoSXNGTjhpMnJ6RWViVm50d28?oc=5",
         "date": "12-05",
         "ts": 1796434909000
@@ -173,7 +173,7 @@
         "cat": "pharma",
         "source": "GNews·制药巨头研发",
         "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2Uk",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5",
         "date": "12-05",
         "ts": 1796420100000
@@ -200,7 +200,7 @@
         "cat": "pharma",
         "source": "BioPharma Dive",
         "title": "The week in charts: the FDA’s revolving door",
-        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/pYD3j5yHNQKa20_p-YozLhgHtUmmjO5JVAIccUnyifU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0x",
+        "summary": "The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks.",
         "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
         "date": "12-05",
         "ts": 1796400540000
@@ -227,7 +227,7 @@
         "cat": "fmcg",
         "source": "GNews·香精日化研发安全",
         "title": "Firmenich, Givaudan, and IFF Face $627 Million in Antitrust Fines - BeautyMatter",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMVmZESFhPcWhRMVpZTHBNZS1QRlJvOVlHVjhLdDVtMTluSDB1aWRmU1VobGFjUHdFSXgwWllBZGhodGZkWFByWnZNM09wdGNzQU5tbWgxem9iZWxXVn",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMVmZESFhPcWhRMVpZTHBNZS1QRlJvOVlHVjhLdDVtMTluSDB1aWRmU1VobGFjUHdFSXgwWllBZGhodGZkWFByWnZNM09wdGNzQU5tbWgxem9iZWxXVnFZYkZLbExtRWdESDJPR1JhMW50eG9ZWkcwTWpUUkYteHR4WS1RajFCbm9ZcnpORFhjWXkzZnJnY0h3?oc=5",
         "date": "12-04",
         "ts": 1796398896000
@@ -236,7 +236,7 @@
         "cat": "pharma",
         "source": "GNews·制药巨头研发",
         "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more - STAT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhCWkdoUHJIdkJ0SmtFTk83ZWUtVUpSMm5tVVZta1lHWVU2VmJ6MnBFVFJrR056RjRfOU0yTmZZcDBrckJ6Nl96blgtdW9oRmY1RlZfUDNma0pJdWt5el",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhCWkdoUHJIdkJ0SmtFTk83ZWUtVUpSMm5tVVZta1lHWVU2VmJ6MnBFVFJrR056RjRfOU0yTmZZcDBrckJ6Nl96blgtdW9oRmY1RlZfUDNma0pJdWt5elNKbFBiMU90YUFNMW1hbFZQRWZnd2FEa0ZWWmtMWmNFRWIxaVZ0VUs2OU1tSTI5N2M3em8zS3pXVGh3?oc=5",
         "date": "12-04",
         "ts": 1796394876000
@@ -254,7 +254,7 @@
         "cat": "fmcg",
         "source": "GNews·日化研发中文",
         "title": "欧莱雅首投！亿航生物完成B轮融资- 科技招商中心 - 苏州工业园区管理委员会",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzNwWW5hSmF4S0dLOUFNaG5YQzZTQ3NfbDdJYUVDcXFoY09XTFdXRUZ6c0o5YUhPWWo0OVVEbDItLXhFc0FhZzlabjBVc0ZqVkVLWTJuVlNZTHo5bUNpN1",
+        "summary": "欧莱雅首投！亿航生物完成B轮融资- 科技招商中心 苏州工业园区管理委员会",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzNwWW5hSmF4S0dLOUFNaG5YQzZTQ3NfbDdJYUVDcXFoY09XTFdXRUZ6c0o5YUhPWWo0OVVEbDItLXhFc0FhZzlabjBVc0ZqVkVLWTJuVlNZTHo5bUNpN1lVb1BPWkdNVnJuLWFNRVBDWTFXN0xpTTU2TTJUU1RJRVNBcnBRRTdzTnc?oc=5",
         "date": "12-04",
         "ts": 1796348167000
@@ -263,7 +263,7 @@
         "cat": "fmcg",
         "source": "GNews·日化研发中文",
         "title": "欧莱雅2026年AI Token支出达1000万欧元，加码生成式AI营销与研发 - 虎嗅网",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V0RXb0RNMkIyMkdteGVnSEhCWFpWS1c4QlFIMUJGdjVfU3VVMmFjSHRvM0JyREZCZzlKX2t6V0wtMnZQcGl6alM1RVlaZmpLSEdhdQ?oc=5\" target=\"_",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V0RXb0RNMkIyMkdteGVnSEhCWFpWS1c4QlFIMUJGdjVfU3VVMmFjSHRvM0JyREZCZzlKX2t6V0wtMnZQcGl6alM1RVlaZmpLSEdhdQ?oc=5",
         "date": "12-04",
         "ts": 1796339243000
@@ -272,7 +272,7 @@
         "cat": "aibio",
         "source": "GNews·AI药物与蛋白设计",
         "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1NOSXVQQkNfZXkzRmtEcU42aGdaZ0loMHNNTTU2ZTFDOHZPcHZfZVNBVHg2c0cwMjVza3hEWWxOVDQzT1V6Z2VpQWoxc1N6a0FXcjlTaUNTRm1LejU5S1",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1NOSXVQQkNfZXkzRmtEcU42aGdaZ0loMHNNTTU2ZTFDOHZPcHZfZVNBVHg2c0cwMjVza3hEWWxOVDQzT1V6Z2VpQWoxc1N6a0FXcjlTaUNTRm1LejU5S1BWZldNNnNTNjhiZ09hVjJ0bWNlWkw1Y1k1T2pxcG10LVdONl9iX0RVWk45dXJuRVNvZ1hjbjNiMUpldDFvWV90cFpyOGkwakRHWkdkSnoycDdVOG1yWXZKRDBjMmdR?oc=5",
         "date": "12-04",
         "ts": 1796327553000
@@ -281,7 +281,7 @@
         "cat": "nih",
         "source": "GNews·NIH/FDA/EPA/ECHA",
         "title": "EPA seeks research proposals for PFAS destruction technologies - WaterWorld",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVE1SlFqd1J1TW5HNGRJVkdqT3d6TFhKdkx5TW9kQUJNaWhUWi1veDZFUWFqTGt0R0dTeGZMQ2lsMlN1TkJLZzJVUDdOa0E3Mm9NNlEzNGhLX3JQLWs0SW",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVE1SlFqd1J1TW5HNGRJVkdqT3d6TFhKdkx5TW9kQUJNaWhUWi1veDZFUWFqTGt0R0dTeGZMQ2lsMlN1TkJLZzJVUDdOa0E3Mm9NNlEzNGhLX3JQLWs0SWVSRzZnSkkzb2Joc096ZzBOYzRlVmc1T1ZDUm1LVERUc0JNTV8yem9USVZuVXpMd0kzV3p0RlRZeE9NMFZHWElNWmxPMm1mblUtTFVycGp2T0ZiNUdkMi0za1dhT1h3aFlVUUNvX2FUWW9lRDhYdw?oc=5",
         "date": "12-04",
         "ts": 1796317605000
@@ -326,7 +326,7 @@
         "cat": "nih",
         "source": "GNews·NIH/FDA/EPA/ECHA",
         "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5\" ",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
         "date": "12-03",
         "ts": 1796284800000
@@ -335,7 +335,7 @@
         "cat": "nih",
         "source": "GNews·NIH/FDA/EPA/ECHA",
         "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer - Civil Eats",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWk",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWkJvdUNTSlN4YU5kVVc0cmpxTmxHSTNmcU9KSzFUUVZ4VjlFSENxbVN2cnVMazNuMzdiOXZDZ2lPdGpuU1dNZw?oc=5",
         "date": "12-03",
         "ts": 1796257661000
@@ -344,7 +344,7 @@
         "cat": "aibio",
         "source": "GNews·AI药物与蛋白设计",
         "title": "Gilead tacks on two more targets to AI drug discovery pact with Genesis - FirstWord Pharma",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5\" target=\"_bl",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5",
         "date": "12-03",
         "ts": 1796241519000
@@ -362,7 +362,7 @@
         "cat": "fmcg",
         "source": "GNews·香精日化研发安全",
         "title": "Unilever buys Dollar Shave Club: desperate or strategic? - www.imd.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhGazRPN2tUblUtQTNXQ3piTXo4ejd2UGIxUk9kb0hKeWM4Z2NkQVVFbGZsYWdpdkpFRGZYeHNCYm1zXzlaR29qNWI1VDRZT2RyeDMtaG9yY2kxZzNRdj",
+        "summary": "",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhGazRPN2tUblUtQTNXQ3piTXo4ejd2UGIxUk9kb0hKeWM4Z2NkQVVFbGZsYWdpdkpFRGZYeHNCYm1zXzlaR29qNWI1VDRZT2RyeDMtaG9yY2kxZzNRdjNQZVc1QUthRnRXX21oWVk4RjYxSTQ5enBibjBKdHlQbDg2T2dwbmUyV0VMeUZJZ013eEU?oc=5",
         "date": "12-01",
         "ts": 1796112000000
