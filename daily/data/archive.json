@@ -1,5 +1,393 @@
 [
   {
+    "date": "2026-12-08",
+    "updatedAt": "2026-12-08T16:26:16.182015+08:00",
+    "updatedLabel": "12-08 16:26",
+    "okSources": 24,
+    "totalSources": 26,
+    "categories": {
+      "tox": {
+        "label": "计算毒理 / PBPK / NAMs",
+        "short": "毒理与PBPK",
+        "color": "#0f766e"
+      },
+      "fmcg": {
+        "label": "香精香料与日化研发",
+        "short": "香精与日化",
+        "color": "#ea580c"
+      },
+      "pharma": {
+        "label": "跨国药企研发管线",
+        "short": "制药巨头",
+        "color": "#2563eb"
+      },
+      "nih": {
+        "label": "NIH / FDA / EPA / ECHA",
+        "short": "监管科学",
+        "color": "#7c3aed"
+      },
+      "aibio": {
+        "label": "小分子与蛋白 AI 制药",
+        "short": "AI 制药",
+        "color": "#0891b2"
+      },
+      "econ_law": {
+        "label": "法经济学与规制政策",
+        "short": "经济与法律",
+        "color": "#b45309"
+      },
+      "fun": {
+        "label": "摸鱼下饭 · 精准英字视频",
+        "short": "摸鱼下饭",
+        "color": "#9333ea"
+      }
+    },
+    "editorial": {
+      "headline": "2026-12-08 高信噪比精选（34 条）",
+      "tldr": "已去噪提纯并直采 24/26 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+      "top3": [
+        {
+          "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+          "cat": "毒理与PBPK",
+          "what": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+          "why": "精准命中你的核心赛道「计算毒理 / PBPK / NAMs」，零付费墙可直达原文。",
+          "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
+        },
+        {
+          "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+          "cat": "制药巨头",
+          "what": "Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company.",
+          "why": "精准命中你的核心赛道「跨国药企研发管线」，零付费墙可直达原文。",
+          "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+          "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/"
+        },
+        {
+          "title": "Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illi",
+          "cat": "经济与法律",
+          "what": "来源：SCOTUSblog·法律判例（12-08）",
+          "why": "精准命中你的核心赛道「法经济学与规制政策」，零付费墙可直达原文。",
+          "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+          "url": "https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/"
+        }
+      ],
+      "ielts_bonus": {
+        "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
+        "quote": "Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illi",
+        "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
+      },
+      "ai_generated": false
+    },
+    "items": [
+      {
+        "cat": "tox",
+        "source": "PubMed·In Vitro Model",
+        "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+        "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
+        "date": "12-08",
+        "ts": 1796718376882
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·In Vitro Model",
+        "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
+        "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
+        "date": "12-08",
+        "ts": 1796718376882
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·Comput Biol Chem",
+        "title": "Computational repurposing of FDA-approved drugs as candidate PPARδ ligands with potential relevance to hepatic fibrosis.",
+        "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42971126）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42971126/",
+        "date": "12-08",
+        "ts": 1796718376882
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·Comput Biol Chem",
+        "title": "A multi-modal computational strategy integrating ensemble learning, molecular docking, and drug-likeness profiling for the discovery of nove",
+        "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42892167）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42892167/",
+        "date": "12-08",
+        "ts": 1796718376882
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+        "summary": "Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company.",
+        "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+        "date": "12-08",
+        "ts": 1796663820000
+      },
+      {
+        "cat": "econ_law",
+        "source": "SCOTUSblog·法律判例",
+        "title": "Supreme Court declines to act on several Trump-linked petitions; turns down cases involving pro-Palestinian student protests and former Illi",
+        "summary": "",
+        "url": "https://www.scotusblog.com/2026/12/supreme-court-declines-to-act-on-several-trump-linked-petitions-turns-down-cases-involving-pro-p/",
+        "date": "12-08",
+        "ts": 1796663340000
+      },
+      {
+        "cat": "econ_law",
+        "source": "Lawfare·科技与法律",
+        "title": "1,444 Cases: The Government's Habeas Non-Compliance Problem",
+        "summary": "Far above earlier tallies, Lawfare finds judges documented the government ignoring their orders in 1,444 immigration cases.",
+        "url": "https://www.lawfaremedia.org/article/1-444-cases--the-government's-habeas-non-compliance-problem",
+        "date": "12-08",
+        "ts": 1796662805000
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+        "summary": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects.",
+        "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+        "date": "12-08",
+        "ts": 1796661360000
+      },
+      {
+        "cat": "econ_law",
+        "source": "Lawfare·科技与法律",
+        "title": "Lawfare Live: Encryption, Data Security, and the Move to Post-Quantum",
+        "summary": "Kevin Frazier and Jessica Sorrell discuss post-quantum encryption",
+        "url": "https://www.lawfaremedia.org/article/lawfare-live--encryption--data-security--and-the-move-to-post-quantum",
+        "date": "12-08",
+        "ts": 1796659200000
+      },
+      {
+        "cat": "econ_law",
+        "source": "SCOTUSblog·法律判例",
+        "title": "Court to hear argument on whether man’s religious-rights case can go forward",
+        "summary": "",
+        "url": "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
+        "date": "12-07",
+        "ts": 1796653800000
+      },
+      {
+        "cat": "econ_law",
+        "source": "SCOTUSblog·法律判例",
+        "title": "SCOTUSblog Forums: In conversation with the ACLU",
+        "summary": "",
+        "url": "https://www.scotusblog.com/2026/12/scotusblog-forums-in-conversation-with-the-aclu/",
+        "date": "12-07",
+        "ts": 1796652000000
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+        "summary": "The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer.",
+        "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+        "date": "12-07",
+        "ts": 1796649780000
+      },
+      {
+        "cat": "pharma",
+        "source": "GNews·药企研发中文",
+        "title": "礼来下一代减肥药正面击败Zepbound！三期试验减重幅度达25.7% - 财联社",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83SnR2cHdXU0lyM0EwaGNka0kweXVfanRZVTlkTi1KRndyZW9Nc1NSS0hQLUlaYnZQcWtxT25tOGpINmtFWk9SUA?oc=5",
+        "date": "12-07",
+        "ts": 1796649664000
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+        "summary": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program.",
+        "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+        "date": "12-07",
+        "ts": 1796637600000
+      },
+      {
+        "cat": "fun",
+        "source": "Vox·现象拆解",
+        "title": "Can we pass the AI God Test? | The Gray Area",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=wFPjQ0QD6bw",
+        "date": "12-07",
+        "ts": 1796572800000
+      },
+      {
+        "cat": "aibio",
+        "source": "OpenAlex·AI制药",
+        "title": "Data and code for: A systematic review of distribution shift and data leakage in machine learning for drug discovery",
+        "summary": "期刊/平台：Zenodo (CERN European Organization for Nuclear Research)",
+        "url": "https://doi.org/10.5281/zenodo.24736399",
+        "date": "12-07",
+        "ts": 1796572800000
+      },
+      {
+        "cat": "nih",
+        "source": "GNews·NIH/FDA/EPA/ECHA",
+        "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5",
+        "date": "12-06",
+        "ts": 1796544730000
+      },
+      {
+        "cat": "tox",
+        "source": "GNews·计算毒理/PBPK",
+        "title": "Regression-Aware Data Augmentation Improves QSAR Predictions for Acetylcholinesterase Inhibitors - Bioengineer.org",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVJoeWdSeTVkdHFueGo5VWtldU5XOWxvVm56akNjWDRpUlBxT0FidVVfY041RWdwak5ZOFVvNUEySXZ1dGlYZzlCV2piNWRoeVhsSjgwakdZQ2UwTlNkQURkenVBZDFSRHhSdVBLdUhTbk5LVm1lUHRsN0JyYkhNV3JSb1BIalBKelV6MmxFT19qbDZYX2hIRlB2Z01ZNEM0bTJoamp6WWtCSmh0VlVEQ2NsdUd2dDE0UlowTkRn?oc=5",
+        "date": "12-06",
+        "ts": 1796542896000
+      },
+      {
+        "cat": "nih",
+        "source": "GNews·NIH/FDA/EPA/ECHA",
+        "title": "EPA Issues Final Guidance on PFOA and PFOS in Biosolids: What Water and Wastewater Utilities Need to Know - Baker Donelson",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMGs3QXd0NlFTSlphcml3anROOGkzcjdESS1JVlMxYXBWbEx0OGliR2RxQk8tUmotck1jYjY2Mmw2ZVNCWHZYRERzeVFGQkhlbUtGcFlSX3VRczFuTzB4RV8zdDB6bTJ1MExiTmo0X3hiNjZ3cm9ySEJSR3llb1VxTmVYN1FZckVuaUI4NDN5dzh4Z3N5SmVxOHVRcE5URHlPX2I1aHlMSHplbDNfLW9nclozZTlRZEtnZ1dzNzZ2c2FWTlJRbnhnVFV2MVVhM2M?oc=5",
+        "date": "12-05",
+        "ts": 1796419376000
+      },
+      {
+        "cat": "aibio",
+        "source": "OpenAlex·AI制药",
+        "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts",
+        "summary": "期刊/平台：Journal of Chemical Information and Modeling",
+        "url": "https://doi.org/10.1021/acs.jcim.6c03043",
+        "date": "12-05",
+        "ts": 1796400000000
+      },
+      {
+        "cat": "fun",
+        "source": "LegalEagle·律师吐槽",
+        "title": "Trump’s Crypto Company Implodes",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=DEsvrfBIOWU",
+        "date": "12-05",
+        "ts": 1796400000000
+      },
+      {
+        "cat": "fmcg",
+        "source": "GNews·香精日化研发安全",
+        "title": "Firmenich, Givaudan, and IFF Face $627 Million in Antitrust Fines - BeautyMatter",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMVmZESFhPcWhRMVpZTHBNZS1QRlJvOVlHVjhLdDVtMTluSDB1aWRmU1VobGFjUHdFSXgwWllBZGhodGZkWFByWnZNM09wdGNzQU5tbWgxem9iZWxXVnFZYkZLbExtRWdESDJPR1JhMW50eG9ZWkcwTWpUUkYteHR4WS1RajFCbm9ZcnpORFhjWXkzZnJnY0h3?oc=5",
+        "date": "12-04",
+        "ts": 1796398896000
+      },
+      {
+        "cat": "fmcg",
+        "source": "GNews·日化研发中文",
+        "title": "欧莱雅2026年AI Token支出达1000万欧元，加码生成式AI营销与研发 - 虎嗅网",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V0RXb0RNMkIyMkdteGVnSEhCWFpWS1c4QlFIMUJGdjVfU3VVMmFjSHRvM0JyREZCZzlKX2t6V0wtMnZQcGl6alM1RVlaZmpLSEdhdQ?oc=5",
+        "date": "12-04",
+        "ts": 1796339243000
+      },
+      {
+        "cat": "aibio",
+        "source": "GNews·AI药物与蛋白设计",
+        "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1NOSXVQQkNfZXkzRmtEcU42aGdaZ0loMHNNTTU2ZTFDOHZPcHZfZVNBVHg2c0cwMjVza3hEWWxOVDQzT1V6Z2VpQWoxc1N6a0FXcjlTaUNTRm1LejU5S1BWZldNNnNTNjhiZ09hVjJ0bWNlWkw1Y1k1T2pxcG10LVdONl9iX0RVWk45dXJuRVNvZ1hjbjNiMUpldDFvWV90cFpyOGkwakRHWkdkSnoycDdVOG1yWXZKRDBjMmdR?oc=5",
+        "date": "12-04",
+        "ts": 1796327553000
+      },
+      {
+        "cat": "fun",
+        "source": "Vox·现象拆解",
+        "title": "The post-America, post-Trump world order | The Gray Area",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=NbvuDgxnTRg",
+        "date": "12-04",
+        "ts": 1796313600000
+      },
+      {
+        "cat": "nih",
+        "source": "GNews·NIH/FDA/EPA/ECHA",
+        "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
+        "date": "12-03",
+        "ts": 1796284800000
+      },
+      {
+        "cat": "nih",
+        "source": "GNews·NIH/FDA/EPA/ECHA",
+        "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer - Civil Eats",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWkJvdUNTSlN4YU5kVVc0cmpxTmxHSTNmcU9KSzFUUVZ4VjlFSENxbVN2cnVMazNuMzdiOXZDZ2lPdGpuU1dNZw?oc=5",
+        "date": "12-03",
+        "ts": 1796257661000
+      },
+      {
+        "cat": "aibio",
+        "source": "GNews·AI药物与蛋白设计",
+        "title": "Novo expands AI drug discovery ambitions with $250M R&D facility - FirstWord Pharma",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtT0VoN3BZbkZ6VV9HWnhNUkRjcG5ZUkhvWEtRMFplXzRSS2t5S1lhNnNqT1FrUnZGS21mYkFiZlFFT2RIcm9RVC10Wm85U2RfV2dJ?oc=5",
+        "date": "12-03",
+        "ts": 1796246019000
+      },
+      {
+        "cat": "fmcg",
+        "source": "ACS C&EN·化学品安全",
+        "title": "Business Watch: Fragrance ingredient firms fined for price-fixing, and more",
+        "summary": "Here’s what we’re watching in the chemical and pharmaceutical industries this week",
+        "url": "https://cen.acs.org/business/business-watch-firmenich-givaudan-iff-fragrance-ingredients/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+        "date": "12-02",
+        "ts": 1796158993000
+      },
+      {
+        "cat": "aibio",
+        "source": "GNews·AI药物与蛋白设计",
+        "title": "OpenAI launches exam for AI drug discovery models - Chemical & Engineering News",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFwTEFUWndKLW1DY3YwVkFLSzdDdlQ2RzVjUVR2N3RQLUExZW9uTnFGRDF3M2ZjLWhxOHN5V1d0cS1FTXN1MkdwTmFwWHdmeEpPbDR5QWRuZ21aRng0OU04UFZIU3FoSjVxS2Q4dlJVdU1NRS1KdmwtdVluTmx6YWRyMGFZcW8zYlJVMjBzNktfN1U3cHF4ZVI3SQ?oc=5",
+        "date": "12-01",
+        "ts": 1796126438000
+      },
+      {
+        "cat": "fmcg",
+        "source": "GNews·香精日化研发安全",
+        "title": "Unilever buys Dollar Shave Club: desperate or strategic? - www.imd.org",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXhGazRPN2tUblUtQTNXQ3piTXo4ejd2UGIxUk9kb0hKeWM4Z2NkQVVFbGZsYWdpdkpFRGZYeHNCYm1zXzlaR29qNWI1VDRZT2RyeDMtaG9yY2kxZzNRdjNQZVc1QUthRnRXX21oWVk4RjYxSTQ5enBibjBKdHlQbDg2T2dwbmUyV0VMeUZJZ013eEU?oc=5",
+        "date": "12-01",
+        "ts": 1796112000000
+      },
+      {
+        "cat": "fun",
+        "source": "Vox·现象拆解",
+        "title": "You have more time than you think (ft Ben Cahn & Emil DeRosa) | Best of Luck with Kyla Scanlon",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=7liX4xtQw9k",
+        "date": "12-01",
+        "ts": 1796054400000
+      },
+      {
+        "cat": "fun",
+        "source": "LegalEagle·律师吐槽",
+        "title": "Are You Kidding Me?",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=ts9_SavMaFs",
+        "date": "12-01",
+        "ts": 1796054400000
+      },
+      {
+        "cat": "fmcg",
+        "source": "GNews·香精日化研发安全",
+        "title": "L’Oreal’s AI Bet Puts It Years Ahead of Rivals, Jefferies Says - Bloomberg.com",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0pwQ1NaMXNFOHBFSlVFdjdPT2NjTU80Mk1jNHk4VFV0VG9MTUgzNk5LQ0lNVUdwcHQ3YVlUUFNJY3NTMXVWX3JhMHZueTVweFhKdE5mSjRuT3QteFhNa21yZnk0cHp2MXA5UmhTQ2xzbE1uMTl4MnJXWjdBMzhnUnIyOGNyVHlKTWY0LUtGeWxUQTV3RlZQQkx6R1c2d05oMnpYUTRhenAwYllJWGpueXd3?oc=5",
+        "date": "11-30",
+        "ts": 1796038353000
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "updatedAt": "2026-12-07T15:20:35.450092+08:00",
     "updatedLabel": "12-07 15:20",
