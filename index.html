@@ -852,6 +852,60 @@
       color: var(--text-muted);
       line-height: 1.48;
     }
+    .ielts-plan-wrap {
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ielts-banner {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 12.8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .ielts-plan-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 14px;
+    }
+    .ielts-stage-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .ielts-stage {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.2px;
+    }
+    .ielts-stage strong {
+      display: block;
+      font-size: 12.6px;
+      margin-bottom: 3px;
+      color: var(--text);
+    }
+    .ielts-stage .st-time {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 2px;
+      display: block;
+    }
+    @media (max-width: 900px) {
+      .ielts-plan-grid { grid-template-columns: 1fr; }
+      .ielts-stage-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     .hidden { display: none !important; }
 
     /* Portable Sync Modal & Mobile Helpers */
@@ -1202,12 +1256,65 @@
     <!-- Law x Economics x IELTS Light-Study Checklist -->
     <section class="section-card" id="law-econ-sec">
       <div class="section-title">
-        <span>法学 × 经济学 × 雅思 7.0+ 轻学与摸鱼清单（独立休闲线 · 可勾选）</span>
-        <span class="card-progress-badge" id="leProgressBadge">0 / 21 已完成</span>
+        <span>雅思 7.0+ 定制排表 &amp; 法学 × 经济学轻学清单（独立休闲线 · 可勾选）</span>
+        <span class="card-progress-badge" id="leProgressBadge">0 / 29 已完成</span>
       </div>
       <p class="section-hint" style="margin: -4px 0 14px;">
-        兴趣与考证解绑，不打卡、不挤占科研；优先刷「摸鱼下饭清单」无痛养语感（全程开官英字幕、不暂停抄词），所有音视频均按人工耳蜗友好标准筛选，勾选自动存入本地 localStorage。
+        基于 2026-12-09 摸底定制（B1+ 被动读写型）：戒双字幕提阅读速度 + 只修 10 个基础句法骨架，零背单词书、科研忙季随时暂停。所有勾选自动存入本地 localStorage 并支持手机同步码。
       </p>
+
+      <!-- Weekly Schedule + 10 Skeletons + 4 Stages -->
+      <div class="ielts-plan-wrap">
+        <div class="ielts-banner">
+          <div>
+            <strong>🎯 2027 夏秋稳过 7.0 配分目标：</strong>
+            阅读 <strong>7.5–8.0</strong>（提速拉总分）＋ 写作 <strong>6.5</strong>（修基础骨架）＋ 口语 <strong>6.5</strong> ＋ 听力 <strong>6.5</strong>（2027.03–04 办 Special Arrangements）
+          </div>
+          <button class="btn" id="resetWeeklyBtn" type="button">开启新一周（清空本周勾选）</button>
+        </div>
+
+        <div class="ielts-plan-grid">
+          <div class="le-group">
+            <div class="le-group-head">
+              <h3>📅 本周 1.5–2.5h 极简排表（随缘点菜，不欠账）</h3>
+              <span class="pill pill-teal" id="weeklyProgressBadge">0 / 8</span>
+            </div>
+            <div class="le-list" id="ieltsWeeklyList"></div>
+          </div>
+
+          <div class="le-group">
+            <div class="le-group-head">
+              <h3>🧱 10 个救命基础句型骨架（专治写/说 4.5 → 6.5+）</h3>
+              <span class="pill pill-orange" id="skeletonProgressBadge">0 / 10</span>
+            </div>
+            <div class="le-list" id="ieltsSkeletonList"></div>
+          </div>
+        </div>
+
+        <div class="ielts-stage-row">
+          <div class="ielts-stage">
+            <span class="st-time">阶段 1 · 2026.12 — 2027.02</span>
+            <strong>无痛泡语感 + 焊基础骨架</strong>
+            <span style="color:var(--text-muted)">只跑每周排表，不碰真题、不买单词书；纯英字刷顺 15 分钟科普与 10 个句型。</span>
+          </div>
+          <div class="ielts-stage">
+            <span class="st-time">阶段 2 · 2027.03 — 2027.04</span>
+            <strong>办无障碍 + 剑雅二测</strong>
+            <span style="color:var(--text-muted)">硬节点：备英文听力学/耳蜗证明申请 IELTS Special Arrangements + 限时做 1 套真题看短板。</span>
+          </div>
+          <div class="ielts-stage">
+            <span class="st-time">阶段 3 · 2027.05 — 2027.06</span>
+            <strong>精准套路补短板</strong>
+            <span style="color:var(--text-muted)">写作只练 10 个逻辑框架，口语聊熟高频题库，阅读/听力每周 1 套真题练节奏。</span>
+          </div>
+          <div class="ielts-stage">
+            <span class="st-time">阶段 4 · 2027.07 — 2027.09</span>
+            <strong>全真模考一战出分</strong>
+            <span style="color:var(--text-muted)">考前 3 周全真模考 3–4 套，调整耳蜗佩戴与节奏，拿下总分 ≥ 7.0。</span>
+          </div>
+        </div>
+      </div>
+
       <div class="le-grid" id="lawEconHub"></div>
     </section>
 
@@ -1846,11 +1953,43 @@
           },
           {
             id: "le_fun_suits",
-            title: "《金装律师》Suits（备选纯乐呵：《摩登家庭》Modern Family）",
+            title: "《金装律师》Suits（断奶首选：《摩登家庭》/《足球教练》/《咱们裸熊》）",
             url: "",
-            lang: "美剧 · 42min/集",
-            caption: "Netflix 官英精准 · 吐字清晰",
-            desc: "不压抑的商法谈判爽剧，每集一个合同/并购博弈局，专门无痛养“英文讲条件、优雅回怼”的语感；累到不想动脑就切《摩登家庭》。"
+            lang: "美剧 · 11–42min",
+            caption: "官英字幕精准 · 循序渐进戒双字",
+            desc: "前 2 周戒双字先从《摩登家庭》/《咱们裸熊》/Netflix《Explained》起步，顺手后再刷《硅谷》《足球教练》《金装律师》。"
+          },
+          {
+            id: "le_fun_kurzgesagt",
+            title: "Kurzgesagt – In a Nutshell（顶级英音科普动画）",
+            url: "https://www.youtube.com/@kurzgesagt",
+            lang: "YouTube · 8–12min",
+            caption: "官英精校 · 英音极稳耳蜗天花板",
+            desc: "英音旁白沉稳清晰、配乐克制，讲 AI/经济/生物/哲学，难度精准卡在雅思阅读 7.0–7.5 甜区。"
+          },
+          {
+            id: "le_fun_teded",
+            title: "TED-Ed（5 分钟冷知识与悖论动画）",
+            url: "https://www.youtube.com/@TEDEd",
+            lang: "YouTube · 4–6min",
+            caption: "官英人工字幕 + 官网完整文稿",
+            desc: "短小精悍零负担，最适合用来练“纯英字一口气看完 + 回拖 30 秒遮字复听”。"
+          },
+          {
+            id: "le_fun_coldfusion",
+            title: "ColdFusion（科技商业大厂发家与翻车史）",
+            url: "https://www.youtube.com/@ColdFusion",
+            lang: "YouTube · 12–20min",
+            caption: "官英精校 · 旁白平稳极下饭",
+            desc: "深度拆解英伟达、OpenAI、波音与金融危机幕后故事，CS/商业脑极易刷上头。"
+          },
+          {
+            id: "le_fun_languagereactor",
+            title: "Language Reactor（戒双字幕断奶浏览器插件）",
+            url: "https://www.languagereactor.com/",
+            lang: "Chrome / Edge 插件",
+            caption: "免费 · 隐藏中字悬停闪看 1 秒",
+            desc: "支持 YouTube/Netflix：平时强制只显示纯英文字幕，卡壳时鼠标一晃偷看 1 秒中文，专治双字幕偷懒依赖。"
           }
         ]
       },
@@ -1951,16 +2090,56 @@
             title: "The Economist (Free Exchange / Leaders)",
             url: "https://www.economist.com/",
             lang: "英文",
-            caption: "需订阅 · 官方英音朗读+原文",
-            desc: "经济学专栏与社论标杆。配雅思：直接对标雅思阅读最高难度与官方英音语音，精练一词多义与高级同义替换。"
+            caption: "需订阅 · 进阶期再刷",
+            desc: "经济学专栏与社论标杆（当前 B1+ 先不急着硬啃，等阶段 2 阅读提速后再拿来精练同义替换）。"
+          },
+          {
+            id: "le_blog_paulgraham",
+            title: "Paul Graham Essays（YC 创始人极简随笔）",
+            url: "https://paulgraham.com/articles.html",
+            lang: "英文纯文本",
+            caption: "免费 · 极简短词写出顶级深度",
+            desc: "CS 人必读：全用初高中短词短句讲透科技、思考与人性，既是阅读提速甜区，也是治写作骨架的满分范本。"
+          },
+          {
+            id: "le_blog_conversation",
+            title: "The Conversation（免费学者大众专栏）",
+            url: "https://theconversation.com/",
+            lang: "英文纯文本",
+            caption: "免费无墙 · 1:1 对标雅思阅读",
+            desc: "每篇约 800 词，覆盖经济/法律/科技/环境，文风结构与雅思阅读真题几乎一致，比《经济学人》亲民得多。"
           }
         ]
       },
       {
         id: "books",
-        title: "四、书单（中英文搭配，挑着读不吃灰）",
+        title: "四、书单 & 轻量语法/词块工具",
         pillClass: "pill-gold",
         items: [
+          {
+            id: "le_book_undercover",
+            title: "《卧底经济学》/ The Undercover Economist (Tim Harford)",
+            url: "",
+            lang: "中 / 英 · 首选提速书",
+            caption: "B1+→B2 裸读提速第 1 本",
+            desc: "90%+ 词你本就认识，每天顺读 2 页不查词、不回看，读完用 1 句中文复述因果（专治阅读慢和靠脑补）。"
+          },
+          {
+            id: "le_book_martian",
+            title: "《火星救援》原版 / The Martian (Andy Weir)",
+            url: "",
+            lang: "英文原版小说",
+            caption: "理工科吐槽爽文 · 零查词泡语感",
+            desc: "工程男主在火星靠数学求生的日记体，全是短句、高频生活词与强逻辑，像刷爽文一样无痛拉高阅读流利度。"
+          },
+          {
+            id: "le_book_grammar",
+            title: "剑桥蓝宝书 English Grammar in Use + YouGlish",
+            url: "https://youglish.com/",
+            lang: "语法速查 + 真人原声库",
+            caption: "哪里漏零件只翻 1 页 · 绝不从头刷",
+            desc: "写/说暴露哪个基础零件错误（如 who/which、make sb+adj）只查对应 1 页；用 YouGlish 搜词块听英音真人用法。"
+          },
           {
             id: "le_book_lawsorder",
             title: "《经济学语境下的法律规则》/ Law's Order (David Friedman)",
@@ -1986,14 +2165,6 @@
             desc: "随机实验、回归、IV、RDD、DID，一眼看穿“相关性冒充因果”。配雅思：精准区分 correlation vs causation，告别套路论证。"
           },
           {
-            id: "le_book_undercover",
-            title: "《卧底经济学》/ The Undercover Economist (Tim Harford)",
-            url: "",
-            lang: "中 / 英",
-            caption: "B2→C1 英文原版最丝滑",
-            desc: "用咖啡馆租金、二手车、医保讲透稀缺、信息不对称与外部性。配雅思：刷英文裸读手感，积攒地道日常经济 C1 表达。"
-          },
-          {
             id: "le_book_circle",
             title: "《圆圈正义》(罗翔)",
             url: "",
@@ -2003,6 +2174,30 @@
           }
         ]
       }
+    ];
+
+    const IELTS_WEEKLY_PLAN = [
+      { id: "wk_vid_1", day: "下饭 #1", title: "纯英字看 1 集视频/美剧（10–15min）", desc: "Kurzgesagt / TED-Ed / Vox /《摩登家庭》，禁开双字幕、禁查词，挑 30 秒遮字复听 1 遍。" },
+      { id: "wk_vid_2", day: "下饭 #2", title: "纯英字看 1 集视频/美剧（10–15min）", desc: "顺手记下 1 句你觉得真顺嘴的短表达，存进手机 DSH Go「存灵感笔记」。" },
+      { id: "wk_vid_3", day: "下饭 #3", title: "纯英字看 1 集视频/美剧（10–15min）", desc: "检验不暂停能不能跟上主线，扛过前 3 集断奶期后速度会明显起飞。" },
+      { id: "wk_read_1", day: "顺读 #1", title: "一口气顺读 2 页《卧底经济学》或 Paul Graham（5min）", desc: "不回看、不查词，读完用 1 句中文说清因果链（专治阅读慢和靠脑补）。" },
+      { id: "wk_read_2", day: "顺读 #2", title: "一口气顺读 1 篇 The Conversation 或 2 页原版书（5min）", desc: "把原本认识但调取慢的 4,000 个高频词从 2 秒压到 0.2 秒。" },
+      { id: "wk_out_1", day: "修骨架 #1", title: "给 AI 发 2–3 句大白话英文（3min）", desc: "随便吐槽日常/视频/法经瓜 → 只修基础句法零件（不塞生僻词）→ 对照重敲一遍。" },
+      { id: "wk_out_2", day: "修骨架 #2", title: "给 AI 发 2–3 句大白话英文（3min）", desc: "刻意用上右边 10 个骨架里的 1–2 个，把正确结构变成肌肉记忆。" },
+      { id: "wk_out_3", day: "修骨架 #3", title: "给 AI 发 2–3 句大白话英文（3min）", desc: "忙季可跳过不欠账；每周完成 5/8 以上就算满血达标。" }
+    ];
+
+    const IELTS_SKELETONS = [
+      { id: "sk_01", title: "① 主系表绝不漏 be 动词", desc: "AI is a double-edged sword. / This rule is too strict." },
+      { id: "sk_02", title: "② 指人用 who，指物用 that", desc: "It helps people who are willing to think deeply." },
+      { id: "sk_03", title: "③ make + 人 + 形容词 / 动词原形", desc: "Overusing AI can make people lazy. / It makes me feel relaxed." },
+      { id: "sk_04", title: "④ It takes (sb) + 时间 + to do", desc: "It took me a while to get the hang of the new workflow.（取代 spend...to do）" },
+      { id: "sk_05", title: "⑤ It is + 形容词 + (for sb) + to do", desc: "It is hard for me to follow fast speech without subtitles." },
+      { id: "sk_06", title: "⑥ 极高频动作三连：willing / tend / end up", desc: "People tend to rely on subtitles, and end up ignoring the English line." },
+      { id: "sk_07", title: "⑦ 因果与对比：The reason why... / while", desc: "The reason why it failed is that it ignored incentives. / A works, while B backfires." },
+      { id: "sk_08", title: "⑧ 动作影响：help / allow / stop sb from", desc: "Good rules stop companies from cutting corners and help users save time." },
+      { id: "sk_09", title: "⑨ 一句话只留一个主谓核心", desc: "两个完整句用句号或 and / but / so / because 断开，绝不用逗号硬连。" },
+      { id: "sk_10", title: "⑩ 万能短动词平替（别硬憋大词）", desc: "拿不准直接用 get / keep / turn / cut down on / lead to / boil down to。" }
     ];
 
     const PRIORITY_META = {
@@ -2374,6 +2569,41 @@
     }
 
     function renderLawEconChecklist() {
+      const wkEl = document.getElementById("ieltsWeeklyList");
+      if (wkEl) {
+        wkEl.innerHTML = IELTS_WEEKLY_PLAN.map((it) => {
+          const checked = !!state.checks[it.id];
+          return `
+            <div class="le-item ${checked ? "done" : ""}" data-le-wrap="${it.id}">
+              <input type="checkbox" id="cb-${it.id}" data-le-key="${it.id}" ${checked ? "checked" : ""} />
+              <div class="le-item-body">
+                <div class="le-item-title">
+                  <span>${escapeHtml(it.title)}</span>
+                  <span class="link-kind">${escapeHtml(it.day)}</span>
+                </div>
+                <div class="le-desc">${escapeHtml(it.desc)}</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      const skEl = document.getElementById("ieltsSkeletonList");
+      if (skEl) {
+        skEl.innerHTML = IELTS_SKELETONS.map((it) => {
+          const checked = !!state.checks[it.id];
+          return `
+            <div class="le-item ${checked ? "done" : ""}" data-le-wrap="${it.id}">
+              <input type="checkbox" id="cb-${it.id}" data-le-key="${it.id}" ${checked ? "checked" : ""} />
+              <div class="le-item-body">
+                <div class="le-item-title"><span>${escapeHtml(it.title)}</span></div>
+                <div class="le-desc">${escapeHtml(it.desc)}</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
       const hub = document.getElementById("lawEconHub");
       if (!hub) return;
       hub.innerHTML = LAW_ECON_GROUPS.map((g) => `
@@ -2406,15 +2636,18 @@
         </div>
       `).join("");
 
-      hub.querySelectorAll('input[data-le-key]').forEach((cb) => {
-        cb.addEventListener("change", () => {
-          const key = cb.getAttribute("data-le-key");
-          state.checks[key] = cb.checked;
-          const wrap = hub.querySelector(`[data-le-wrap="${key}"]`);
-          if (wrap) wrap.classList.toggle("done", cb.checked);
-          saveState();
+      const sec = document.getElementById("law-econ-sec");
+      if (sec) {
+        sec.querySelectorAll('input[data-le-key]').forEach((cb) => {
+          cb.addEventListener("change", () => {
+            const key = cb.getAttribute("data-le-key");
+            state.checks[key] = cb.checked;
+            const wrap = sec.querySelector(`[data-le-wrap="${key}"]`);
+            if (wrap) wrap.classList.toggle("done", cb.checked);
+            saveState();
+          });
         });
-      });
+      }
     }
 
     function updateStats() {
@@ -2451,6 +2684,14 @@
       document.getElementById("toggleAllBtn").textContent = allCollapsed ? "全部展开" : "全部折叠";
 
       // Independent Law x Econ x IELTS checklist stats
+      const wkDone = IELTS_WEEKLY_PLAN.filter((it) => !!state.checks[it.id]).length;
+      const wkBadge = document.getElementById("weeklyProgressBadge");
+      if (wkBadge) wkBadge.textContent = `${wkDone} / ${IELTS_WEEKLY_PLAN.length}`;
+
+      const skDone = IELTS_SKELETONS.filter((it) => !!state.checks[it.id]).length;
+      const skBadge = document.getElementById("skeletonProgressBadge");
+      if (skBadge) skBadge.textContent = `${skDone} / ${IELTS_SKELETONS.length}`;
+
       let leTotal = 0;
       let leDone = 0;
       LAW_ECON_GROUPS.forEach((g) => {
@@ -2666,6 +2907,17 @@
     fabTop.addEventListener("click", () => {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
+
+    const resetWeeklyBtn = document.getElementById("resetWeeklyBtn");
+    if (resetWeeklyBtn) {
+      resetWeeklyBtn.addEventListener("click", () => {
+        if (!confirm("清空本周 8 项排表勾选，开启新的一周？（10 个骨架与 29 项资源勾选不受影响）")) return;
+        IELTS_WEEKLY_PLAN.forEach((it) => { delete state.checks[it.id]; });
+        saveState();
+        renderLawEconChecklist();
+        updateStats();
+      });
+    }
 
     // Init
     applyTheme();
