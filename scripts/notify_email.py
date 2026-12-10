@@ -36,6 +36,7 @@ def build_email_parts(data):
     ed = data.get("editorial") or {}
     top3 = ed.get("top3") or []
     bonus = ed.get("ielts_bonus") or {}
+    sentinel_items = [it for it in items if it.get("cat") == "sentinel"][:4]
     fun_items = [it for it in items if it.get("cat") == "fun"][:2]
 
     subject = f"阿中每日专报（{mmdd} · {len(items)}条）"
@@ -50,6 +51,11 @@ def build_email_parts(data):
     txt = [subject, ""]
     if tldr:
         txt += [tldr, ""]
+    if sentinel_items:
+        txt.append("零、高信噪比观察哨（监管落地 / 真实JD / XBI资本周期 / AI替代边界）")
+        for it in sentinel_items:
+            txt.append(f"- {plain(it.get('title', ''))} ({it.get('url', '')})")
+        txt.append("")
     if top3:
         txt.append("一、今日 Top 3 头条")
         for idx, c in enumerate(top3[:3], 1):
@@ -97,6 +103,14 @@ def build_email_parts(data):
             + "</div>"
         )
 
+    sentinel_html = []
+    for it in sentinel_items:
+        u = html.escape(str(it.get("url", "")).strip(), quote=True)
+        sentinel_html.append(
+            f'<li style="margin-bottom:6px;line-height:1.5;">'
+            f'<a href="{u}" style="color:#991b1b;font-weight:600;text-decoration:none;">{esc(it.get("title", ""))} ↗</a></li>'
+        )
+
     fun_html = []
     for it in fun_items:
         u = html.escape(str(it.get("url", "")).strip(), quote=True)
@@ -134,6 +148,7 @@ def build_email_parts(data):
     </div>
     <div style="padding:16px 18px;">
       {f'<p style="margin:0 0 14px;font-size:13px;color:#475569;line-height:1.6;">{esc(tldr)}</p>' if tldr else ''}
+      {f'<div style="background:#fef2f2;border-left:4px solid #dc2626;border-radius:8px;padding:11px 14px;margin:0 0 14px;"><div style="font-size:13.5px;font-weight:800;color:#b91c1c;margin-bottom:6px;">🔥 高信噪比观察哨（监管落地 / JD词频 / XBI周期 / AI替代边界）</div><ul style="margin:0;padding-left:18px;font-size:12.8px;">{"".join(sentinel_html)}</ul></div>' if sentinel_html else ''}
       <div style="font-size:14px;font-weight:800;margin:0 0 8px;color:#0f172a;">一、今日 Top 3 头条</div>
       {''.join(top3_html)}
       {f'<div style="font-size:14px;font-weight:800;margin:14px 0 6px;color:#0f172a;">二、今日摸鱼下饭新片（官英正片）</div><ul style="margin:0;padding-left:18px;font-size:13.2px;">{"".join(fun_html)}</ul>' if fun_html else ''}

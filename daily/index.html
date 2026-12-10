@@ -424,12 +424,12 @@
     <section class="bonus-box" id="bonusBox"></section>
 
     <div class="sec-head">
-      <h2>七大板块实时情报流</h2>
+      <h2>八大板块实时情报流（含 4 大高信噪比观察哨）</h2>
       <span id="feedCount">0 条</span>
     </div>
     <div class="controls">
       <div class="tabs" id="catTabs"></div>
-      <input id="searchBox" class="search" type="search" placeholder="搜索关键词（如 FDA、QSAR、Lilly、Planet Money、Wendover）…" />
+      <input id="searchBox" class="search" type="search" placeholder="搜索关键词（如 XBI、NAMs、PARC、chemsafe、PBPK、Lilly）…" />
     </div>
     <section class="feed-list" id="feedList"></section>
   </main>
@@ -439,6 +439,7 @@
   <script>
     const CAT_ORDER = [
       { id: "all", label: "全部精选" },
+      { id: "sentinel", label: "🔥 观察哨" },
       { id: "tox", label: "计算毒理/AI药" },
       { id: "fmcg", label: "香精与日化" },
       { id: "pharma", label: "制药巨头" },

@@ -24,6 +24,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 TZ_CN = datetime.timezone(datetime.timedelta(hours=8))
 
 CAT_META = {
+    "sentinel": {"label": "高信噪比观察哨（监管/JD/XBI/AI边界）", "short": "观察哨", "color": "#dc2626"},
     "tox": {"label": "计算毒理 / PBPK / NAMs", "short": "毒理与PBPK", "color": "#0f766e"},
     "fmcg": {"label": "香精香料与日化研发", "short": "香精与日化", "color": "#ea580c"},
     "pharma": {"label": "跨国药企研发管线", "short": "制药巨头", "color": "#2563eb"},
@@ -52,6 +53,48 @@ def gnews(query, hl="en-US", gl="US", ceid="US:en"):
 
 
 SOURCES = [
+    # 0. 高信噪比观察哨（监管落地 / 真实 JD 词频 / 医药资本周期 XBI / AI 替代边界）
+    {
+        "cat": "sentinel",
+        "kind": "xbi",
+        "source": "医药资本周期哨·XBI指数",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/XBI?range=1mo&interval=1d",
+        "limit": 1,
+    },
+    {
+        "cat": "sentinel",
+        "kind": "rss",
+        "source": "监管落地哨·FDA/EMA/PARC",
+        "url": gnews('(FDA (NAMs OR MIDD OR ISTAND OR "new approach methodologies" OR "model-informed drug development")) OR ("EU PARC" OR (EMA (NGRA OR NAMs))) when:30d'),
+        "limit": 3,
+    },
+    {
+        "cat": "sentinel",
+        "kind": "github_org",
+        "source": "AI替代边界哨·Spjuth/pharmbio",
+        "url": "https://api.github.com/orgs/pharmbio/repos?sort=pushed&per_page=5",
+        "limit": 2,
+    },
+    {
+        "cat": "sentinel",
+        "kind": "openalex",
+        "source": "AI替代边界哨·保形预测/毒理基准",
+        "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22conformal+prediction%22,title_and_abstract.search:toxicology,from_publication_date:2025-01-01&sort=publication_date:desc&per-page=3&select=id,title,publication_date,doi,primary_location",
+        "limit": 2,
+    },
+    {
+        "cat": "sentinel",
+        "kind": "rss",
+        "source": "医药资本周期哨·XBI/美联储利率",
+        "url": gnews('(XBI OR "biotech funding" OR "biotech IPO" OR "biotech VC") ("Federal Reserve" OR "interest rate" OR "rate cut" OR "Nasdaq" OR "US biotech") -stock -quote when:21d'),
+        "limit": 2,
+    },
+    {
+        "cat": "sentinel",
+        "kind": "jd_anchor",
+        "source": "真实JD词频哨·大厂直查",
+        "limit": 1,
+    },
     # 1. 计算毒理 / QSAR / PBPK / NAMs
     {
         "cat": "tox",
@@ -336,6 +379,103 @@ def fetch_source(src):
         limit = src.get("limit", 4)
         items = []
 
+        if kind == "xbi":
+            j = None
+            for u in (
+                src["url"],
+                src["url"].replace("query1.finance.yahoo.com", "query2.finance.yahoo.com"),
+            ):
+                try:
+                    req = urllib.request.Request(
+                        u,
+                        headers={"User-Agent": UA, "Accept": "application/json"},
+                    )
+                    with urllib.request.urlopen(req, timeout=12) as resp:
+                        j = json.loads(resp.read().decode("utf-8", errors="replace"))
+                    break
+                except Exception:
+                    continue
+            if not j:
+                return False, []
+            res = (j.get("chart") or {}).get("result") or []
+            if not res:
+                return False, []
+            meta = res[0].get("meta") or {}
+            closes = [x for x in (((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []) if x is not None]
+            price = meta.get("regularMarketPrice") or (closes[-1] if closes else None)
+            prev = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
+            m0 = closes[0] if closes else None
+            if price is None:
+                return False, []
+            day_pct = ((price - prev) / prev * 100.0) if prev else 0.0
+            mo_pct = ((price - m0) / m0 * 100.0) if m0 else 0.0
+            now_cn = datetime.datetime.now(TZ_CN)
+            sign_d = "+" if day_pct >= 0 else ""
+            sign_m = "+" if mo_pct >= 0 else ""
+            items.append(
+                {
+                    "cat": src["cat"],
+                    "source": src["source"],
+                    "title": f"[资本周期哨] 美国生物科技指数 XBI 现报 ${price:.2f}（日 {sign_d}{day_pct:.2f}% ｜ 近1月 {sign_m}{mo_pct:.2f}%）",
+                    "summary": "医药研发高度吃融资利率：跟踪 XBI 与美联储利率节奏，判断大厂与 Biotech 扩张招聘窗口。",
+                    "url": "https://finance.yahoo.com/quote/XBI/",
+                    "date": now_cn.strftime("%m-%d"),
+                    "ts": int(now_cn.timestamp() * 1000) + 5000,
+                }
+            )
+            return True, items
+
+        if kind == "github_org":
+            repos = json.loads(fetch_url(src["url"]))
+            if not isinstance(repos, list):
+                return False, []
+            priority = ("chemsafe", "repuragent", "phenaros", "agent", "conformal", "tox", "cpsign")
+            repos.sort(
+                key=lambda r: (
+                    0 if any(k in (r.get("name") or "").lower() for k in priority) else 1,
+                    -(parse_date(r.get("pushed_at", ""))[0]),
+                )
+            )
+            for r in repos:
+                if len(items) >= limit:
+                    break
+                rname = clean_text(r.get("name", ""))
+                desc = clean_text(r.get("description", ""))
+                rurl = safe_https(r.get("html_url", ""))
+                if not rname or not rurl:
+                    continue
+                ts, dstr = parse_date(r.get("pushed_at", ""))
+                items.append(
+                    {
+                        "cat": src["cat"],
+                        "source": src["source"],
+                        "title": f"[AI边界哨] Ola Spjuth/pharmbio 更新 {rname}：{desc or '自动化实验与 Agentic 毒理仓库'}",
+                        "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
+                        "url": rurl,
+                        "date": dstr,
+                        "ts": ts,
+                    }
+                )
+            return True, items
+
+        if kind == "jd_anchor":
+            now_cn = datetime.datetime.now(TZ_CN)
+            half_year_note = (
+                "【本月为半年 JD 词频复盘窗口】" if now_cn.month in (1, 7) else "每半年（1月/7月）定时扫一次"
+            )
+            items.append(
+                {
+                    "cat": src["cat"],
+                    "source": src["source"],
+                    "title": f"[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
+                    "summary": f"{half_year_note}：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
+                    "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
+                    "date": now_cn.strftime("%m-%d"),
+                    "ts": int(now_cn.timestamp() * 1000) - 1000,
+                }
+            )
+            return True, items
+
         if kind == "pubmed":
             es_url = (
                 "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
@@ -453,7 +593,7 @@ def generate_editorial_with_deepseek(items, today_str):
         '  "headline": "20字以内今日总标题",\n'
         '  "tldr": "60-90字今日全局导读",\n'
         '  "top3": [\n'
-        '    {"title": "中文标题", "cat": "板块名", "what": "发生了什么(1-2句)", "why": "为什么重要(1句)", "impact": "与计算毒理/QSAR/PBPK/AI制药/跨国日化药企/申博或法经视野的关系(1句)", "url": "原链接"}\n'
+        '    {"title": "中文标题", "cat": "板块名", "what": "发生了什么(1-2句)", "why": "为什么重要(1句)", "impact": "关联4大观察哨(监管落地FDA NAMs/MIDD与EMA PARC、大厂JD工具链、XBI/利率资本周期、Spjuth/Agentic毒理与保形预测边界)或主线科研(1句)", "url": "原链接"}\n'
         "  ],\n"
         '  "ielts_bonus": {\n'
         '    "topic": "今日 1 分钟法经吃瓜彩蛋标题",\n'
@@ -515,7 +655,8 @@ def main():
         if is_near_duplicate(it["title"], seen_tokens):
             continue
         c = it["cat"]
-        if per_cat.get(c, 0) >= 5:
+        cap = 6 if c == "sentinel" else 5
+        if per_cat.get(c, 0) >= cap:
             continue
         seen_exact.add(key)
         seen_tokens.append(title_tokens(it["title"]))
