@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T15:48:48.970266+08:00",
-  "updatedLabel": "12-09 15:48",
-  "okSources": 21,
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T19:25:27.832872+08:00",
+  "updatedLabel": "12-10 19:25",
+  "okSources": 24,
   "totalSources": 26,
   "categories": {
     "tox": {
@@ -42,8 +42,8 @@
     }
   },
   "editorial": {
-    "headline": "2026-12-09 高信噪比精选（29 条）",
-    "tldr": "已去噪提纯并直采 21/26 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-10 高信噪比精选（34 条）",
+    "tldr": "已去噪提纯并直采 24/26 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
         "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
@@ -54,25 +54,25 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
       },
       {
-        "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
-        "cat": "经济与法律",
-        "what": "来源：SCOTUSblog·法律判例（12-09）",
-        "why": "精准命中你的核心赛道「法经济学与规制政策」，零付费墙可直达原文。",
+        "title": "Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+        "cat": "制药巨头",
+        "what": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.",
+        "why": "精准命中你的核心赛道「跨国药企研发管线」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/"
+        "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss"
       },
       {
-        "title": "The future of cool may be in reviving old refrigerants",
-        "cat": "香精与日化",
-        "what": "PFAS concerns are leading some firms to consider natural products instead of fluorochemicals",
-        "why": "精准命中你的核心赛道「香精香料与日化研发」，零付费墙可直达原文。",
+        "title": "Justices allow suit over data sharing based on decades-old video privacy law to proceed",
+        "cat": "经济与法律",
+        "what": "来源：SCOTUSblog·法律判例（12-10）",
+        "why": "精准命中你的核心赛道「法经济学与规制政策」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://cen.acs.org/business/specialty-chemicals/future-cool-reviving-old-refrigerants/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
+        "url": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/"
       }
     ],
     "ielts_bonus": {
       "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
-      "quote": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
+      "quote": "Justices allow suit over data sharing based on decades-old video privacy law to proceed",
       "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
@@ -84,8 +84,8 @@
       "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "12-09",
-      "ts": 1796802529419
+      "date": "12-10",
+      "ts": 1796901928361
     },
     {
       "cat": "tox",
@@ -93,8 +93,8 @@
       "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "12-09",
-      "ts": 1796802529419
+      "date": "12-10",
+      "ts": 1796901928361
     },
     {
       "cat": "tox",
@@ -102,8 +102,8 @@
       "title": "Computational repurposing of FDA-approved drugs as candidate PPARδ ligands with potential relevance to hepatic fibrosis.",
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42971126）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971126/",
-      "date": "12-09",
-      "ts": 1796802529419
+      "date": "12-10",
+      "ts": 1796901928361
     },
     {
       "cat": "tox",
@@ -111,17 +111,116 @@
       "title": "A multi-modal computational strategy integrating ensemble learning, molecular docking, and drug-likeness profiling for the discovery of nove",
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 42892167）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42892167/",
-      "date": "12-09",
-      "ts": 1796802529419
+      "date": "12-10",
+      "ts": 1796901928361
+    },
+    {
+      "cat": "pharma",
+      "source": "STAT News",
+      "title": "Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+      "summary": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community.",
+      "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+      "date": "12-10",
+      "ts": 1796895000000
     },
     {
       "cat": "econ_law",
       "source": "SCOTUSblog·法律判例",
-      "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
+      "title": "Justices allow suit over data sharing based on decades-old video privacy law to proceed",
       "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/",
+      "date": "12-10",
+      "ts": 1796859655000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
+      "date": "12-10",
+      "ts": 1796857548000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "Sixteen relists a-waiting",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/sixteen-relists-a-waiting/",
+      "date": "12-10",
+      "ts": 1796855400000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "EPA Guidance Offers Recommendations for Reducing Risk from PFOA and PFOS in Land Application of Biosolids - JD Supra",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmhka2xtakdkeEdGQ1BzYi16Y2dXNmF6VU53Q2ZoaEpTa2VSbEFHMFd5cnJVTWNfc2NLZkMycm4zQ1JlbWtWQ2N6Q0dJczhmNnRmOWxOSTFXLWVFazFtYkdWZTR1RVJ2YW1GRlNwd0I2YzBZeG5nTjBGSWFmaHoteGg4UXR0dm8ybHc?oc=5",
+      "date": "12-10",
+      "ts": 1796853308000
+    },
+    {
+      "cat": "econ_law",
+      "source": "GNews·专利/反垄断/AI法",
+      "title": "Chicago law firm appointed to lead price-fixing lawsuits against McDonald’s - Reuters",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWFMLTJBQXpManJDVmlSRFp3YXpYUzZfLWRFUDBHRWNpZWdveXRmSGNWR2xuQVJTTlBfRG5TalY1RExfczZLSXZrWHltWXIzTWpBU2ZxNjc1VlF6VVFMNDJJQ3p1QlhMZ1BnXzhHYUNGZGRfYWhGam4yc1dQLWd3d2NXLW9IOEl3eDhTN2JmYnJxdTZOY1V6ZHg2ZnNMUGhoR0M3Si16eVVEaWx4aDg3MzdzUWtsSmZmMkJHemFCbFJIVFNBUVE?oc=5",
+      "date": "12-10",
+      "ts": 1796842929000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Lawfare·科技与法律",
+      "title": "The Office of Strategic Capital Is Undermining Itself in Venezuela",
+      "summary": "",
+      "url": "https://www.lawfaremedia.org/article/the-office-of-strategic-capital-is-undermining-itself-in-venezuela",
+      "date": "12-10",
+      "ts": 1796842803000
+    },
+    {
+      "cat": "pharma",
+      "source": "BioPharma Dive",
+      "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+      "summary": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives",
+      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "date": "12-10",
+      "ts": 1796833440000
+    },
+    {
+      "cat": "tox",
+      "source": "Nature Drug Discovery",
+      "title": "Navigating the NAMs roadmap: balancing innovation and patient safety in biotherapeutic development",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41573-026-01573-6",
+      "date": "12-10",
+      "ts": 1796832000000
+    },
+    {
+      "cat": "pharma",
+      "source": "GNews·药企研发中文",
+      "title": "诺华FIC肾病新药启动III期临床 - 中国医药创新促进会",
+      "summary": "诺华FIC肾病新药启动III期临床 中国医药创新促进会",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vMTlYQjZ4ZUc1SE9zVFpVcVBMSnBydWRzQlFnZUxITi1jVWFyeFNtRHExWGozX0Ewam9KYTlDeWI3WUdMN3VvTFUzUEFicUNuUHl5Y3YxRXV5ZXh0dGRiSzhVenVIRE5DdGhDenpHVzdLTDY5TkVCcndn?oc=5",
       "date": "12-09",
-      "ts": 1796774571000
+      "ts": 1796826861000
+    },
+    {
+      "cat": "pharma",
+      "source": "BioPharma Dive",
+      "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
+      "summary": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH thera",
+      "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+      "date": "12-09",
+      "ts": 1796826720000
+    },
+    {
+      "cat": "pharma",
+      "source": "BioPharma Dive",
+      "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+      "summary": "The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche.",
+      "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+      "date": "12-09",
+      "ts": 1796818680000
     },
     {
       "cat": "fmcg",
@@ -133,24 +232,6 @@
       "ts": 1796754791000
     },
     {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Dispatch: John Bolton Learns the Rules Apply to Everyone",
-      "summary": "The specter of vindictive prosecutions looms over an otherwise righteous case.",
-      "url": "https://www.lawfaremedia.org/article/dispatch--john-bolton-learns-the-rules-apply-to-everyone",
-      "date": "12-09",
-      "ts": 1796752804000
-    },
-    {
-      "cat": "pharma",
-      "source": "GNews·药企研发中文",
-      "title": "正式获批！诺华Fabhalta获FDA传统批准，全球唯一IgAN补体抑制剂可延缓肾功能衰退 - ByDrug",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SOS1hYWhucXVvZXk2UFVUODRtRlZRckpVNzdrMDBCM3lubUJlQWNIdmx5ampRZXFia0FNcEcxSERkUnpwV0QwZXBMMkRBVnhoLURCbFY0WS1fZUhUVXlRMEF2RHJjNkJDV0ZvR01uMTFjUVlKYXhNZ3VaMGIydw?oc=5",
-      "date": "12-09",
-      "ts": 1796752728000
-    },
-    {
       "cat": "fmcg",
       "source": "GNews·香精日化研发安全",
       "title": "SuanNutra completes acquisition of IFF speciality natural ingredients business - Nutraceutical Business Review",
@@ -160,119 +241,83 @@
       "ts": 1796750241000
     },
     {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "J&J, with latest sales forecast, asks investors to think long-term",
-      "summary": "The pharma giant’s 2027 outlook fell short of expectations. But J&J projects faster growth afterwards, fueled by 17 medicines it believes can top $5 billion in annual sales.",
-      "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
+      "cat": "aibio",
+      "source": "Nature Biotechnology",
+      "title": "FDA probes tumor links to Zolgensma gene therapy",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41587-026-03413-9",
       "date": "12-09",
-      "ts": 1796749854000
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "Justice Thomas delivers for you: USPS v. Konan",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/justice-thomas-delivers-for-you-usps-v-konan/",
-      "date": "12-08",
-      "ts": 1796742000000
-    },
-    {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Scaling Laws: Live at ASU Law with Dr. Nathan Johnson on Energy Abundance",
-      "summary": "Kevin Frazier, director of the AI Innovation and Law Program and the University of Texas School of Law and a Senior Editor at Lawfare, takes the Scaling Laws roadshow to Tempe, Ari",
-      "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-asu-law-with-dr.-nathan-johnson-on-energy-abundance",
-      "date": "12-08",
-      "ts": 1796741445000
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "The Roberts court’s treatment of precedent",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/the-roberts-courts-treatment-of-precedent/",
-      "date": "12-08",
-      "ts": 1796740200000
-    },
-    {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
-      "summary": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summer expanding affordable access.",
-      "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
-      "date": "12-08",
-      "ts": 1796738460000
-    },
-    {
-      "cat": "tox",
-      "source": "GNews·计算毒理/PBPK",
-      "title": "NASEM Will Hold Webinar on New Report Reviewing Methods in NTP’s Report on Carcinogens Handbook - JD Supra",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFlIZE5ZUnJsNEZnUmQ4d1I5SC0tSk5xZFJnd0VzTENSYWxDMzA3bXFwM05WckFBYXpvYnB4ekswbDhnRGxDanZNSURXT0Z0UE5WNXdOSG9YcmJockMxc2FvSXQwem5taWVTZWNEZjFUdkFELWR2dlpOYnBvT2xTclZORERDaEE?oc=5",
-      "date": "12-08",
-      "ts": 1796738162000
-    },
-    {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "FDA demands safeguards before approving Cogent drug for rare disease",
-      "summary": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%.",
-      "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
-      "date": "12-08",
-      "ts": 1796736720000
-    },
-    {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
-      "summary": "Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life.",
-      "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
-      "date": "12-08",
-      "ts": 1796727600000
+      "ts": 1796745600000
     },
     {
       "cat": "aibio",
       "source": "Nature Biotechnology",
-      "title": "Building a better board",
+      "title": "Plant-root-inspired bioadhesives for fixing blood vessels",
       "summary": "",
-      "url": "https://www.nature.com/articles/s41587-026-03425-5",
+      "url": "https://www.nature.com/articles/s41587-026-03419-3",
+      "date": "12-09",
+      "ts": 1796745600000
+    },
+    {
+      "cat": "aibio",
+      "source": "Nature Biotechnology",
+      "title": "Biotech news from around the world",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41587-026-03407-7",
+      "date": "12-09",
+      "ts": 1796745600000
+    },
+    {
+      "cat": "aibio",
+      "source": "OpenAlex·AI制药",
+      "title": "SolGTrans– a graph transformer framework for solubility-centric molecular screening in drug design across diverse domains",
+      "summary": "期刊/平台：Neural Computing and Applications",
+      "url": "https://doi.org/10.1007/s00521-026-12680-1",
+      "date": "12-09",
+      "ts": 1796745600000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "New EU pharmaceutical legislation - European Medicines Agency (EMA)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVJUd1A2dUFELWNuSTh0Tzgzd0N2NmdHNzNWQWw1a2RzblRJNXBuei02UGRuTVJZd3ZLQzROVG5LUFgwc3NXYzlWSHFVRlVkU1hLZkdibGhHc2hna2ZaNmdmVXVwclRldk9HNGpYdG5BQ3pSRmNqcWxSWnBzd2lHUGZTSlZ6U3U0Q1JkTXpMX0YyQQ?oc=5",
+      "date": "12-08",
+      "ts": 1796733540000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Congress v. SCOTUS Is About to Get Nasty",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=YyzAWpEHD-s",
       "date": "12-08",
       "ts": 1796659200000
     },
     {
-      "cat": "aibio",
-      "source": "Nature Biotechnology",
-      "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "\"How much money do you actually need?\" (ft Elizabeth Wilkins) | Best of Luck with Kyla Scanlon",
       "summary": "",
-      "url": "https://www.nature.com/articles/s41587-026-03367-y",
+      "url": "https://www.youtube.com/watch?v=K4ebQeLcWLY",
       "date": "12-08",
       "ts": 1796659200000
     },
     {
       "cat": "aibio",
       "source": "OpenAlex·AI制药",
-      "title": "Data and code for: A systematic review of distribution shift and data leakage in machine learning for drug discovery",
+      "title": "Drug Repurposing: An Innovative Approach to Accelerating Drug Discovery and Development",
       "summary": "期刊/平台：Zenodo (CERN European Organization for Nuclear Research)",
-      "url": "https://doi.org/10.5281/zenodo.24736399",
-      "date": "12-07",
-      "ts": 1796572800000
+      "url": "https://doi.org/10.5281/zenodo.24963474",
+      "date": "12-08",
+      "ts": 1796659200000
     },
     {
-      "cat": "aibio",
-      "source": "OpenAlex·AI制药",
-      "title": "New Developments in Medicinal Chemistry Approaches for Drug Candidate Identification",
-      "summary": "期刊/平台：Cambridge University Press eBooks",
-      "url": "https://doi.org/10.1017/9781009300483.009",
-      "date": "12-07",
-      "ts": 1796572800000
-    },
-    {
-      "cat": "aibio",
-      "source": "OpenAlex·AI制药",
-      "title": "Mtb-MTAP: A Multitask Learning Framework for Predicting Minimum Inhibitory Concentration and Target-Specific Activity of Compounds against M",
-      "summary": "期刊/平台：Journal of Chemical Information and Modeling",
-      "url": "https://doi.org/10.1021/acs.jcim.6c02906",
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "The spiritual and moral challenge of AI | The Gray Area",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=wFPjQ0QD6bw",
       "date": "12-07",
       "ts": 1796572800000
     },
@@ -284,6 +329,15 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5",
       "date": "12-06",
       "ts": 1796544730000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump’s Crypto Company Implodes",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=DEsvrfBIOWU",
+      "date": "12-05",
+      "ts": 1796400000000
     },
     {
       "cat": "fmcg",
@@ -304,22 +358,13 @@
       "ts": 1796317605000
     },
     {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer - Civil Eats",
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "The post-America, post-Trump world order | The Gray Area",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGlLRldzLTJTSENoTU1RbEdacU9NcEV0ZnNMZFR2T29mSWdESTV5UTllSk9EbHB5V3NFeldiRE5FT0hoOEwtQTNVYWJwb1RvdmNsaUhRX0NZUElfZmhVWkJvdUNTSlN4YU5kVVc0cmpxTmxHSTNmcU9KSzFUUVZ4VjlFSENxbVN2cnVMazNuMzdiOXZDZ2lPdGpuU1dNZw?oc=5",
-      "date": "12-03",
-      "ts": 1796257661000
-    },
-    {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "EPA issues guidance on PFAS risks from land-applied biosolids - Wastewater Digest",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0JUT2ZCX3hSSFhKYVNYOFJTVVRMTHlFRUNZZDJjVU5PSW16TnhJTzVXeDVTVXYyZ0UyYXdKaEF1dG9UY3pGaGIzZXFYR3B5QWh3aHFFZlRKZThDOU9XM2o5ano5aDlheXN5WjBLV1dQR21wRnJYYVRxUlZsd0lTWGRVX25qZnV6WEZJR3Fzd2loVUVPaktyMHAxUnFRaC1TWE5neVJOQ0hVYkROTE1MVjlteWh2dw?oc=5",
-      "date": "12-03",
-      "ts": 1796243395000
+      "url": "https://www.youtube.com/watch?v=NbvuDgxnTRg",
+      "date": "12-04",
+      "ts": 1796313600000
     },
     {
       "cat": "fmcg",
