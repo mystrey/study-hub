@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-12",
-  "updatedAt": "2026-12-12T20:25:06.232356+08:00",
-  "updatedLabel": "12-12 20:25",
-  "okSources": 29,
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T18:09:22.813467+08:00",
+  "updatedLabel": "12-13 18:09",
+  "okSources": 28,
   "totalSources": 32,
   "categories": {
     "sentinel": {
@@ -47,24 +47,24 @@
     }
   },
   "editorial": {
-    "headline": "2026-12-12 高信噪比精选（40 条）",
-    "tldr": "已去噪提纯并直采 29/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-13 高信噪比精选（40 条）",
+    "tldr": "已去噪提纯并直采 28/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
-        "title": "Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions",
+        "title": "DNA‐Encoded Libraries: Principles and Applications",
         "cat": "AI 制药",
-        "what": "期刊/平台：Chemical Science",
+        "what": "期刊/平台：Wiley eBooks",
         "why": "精准命中你的核心赛道「小分子与蛋白 AI 制药」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://doi.org/10.1039/d6sc05965a"
+        "url": "https://doi.org/10.1002/9781394309252"
       },
       {
-        "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
+        "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
         "cat": "毒理与PBPK",
-        "what": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
+        "what": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
         "why": "精准命中你的核心赛道「计算毒理 / PBPK / NAMs」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
       },
       {
         "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
@@ -86,6 +86,24 @@
     {
       "cat": "aibio",
       "source": "OpenAlex·AI制药",
+      "title": "DNA‐Encoded Libraries: Principles and Applications",
+      "summary": "期刊/平台：Wiley eBooks",
+      "url": "https://doi.org/10.1002/9781394309252",
+      "date": "01-08",
+      "ts": 1799337600000
+    },
+    {
+      "cat": "aibio",
+      "source": "OpenAlex·AI制药",
+      "title": "Assay-based machine learning: rethinking evaluation in drug discovery",
+      "summary": "期刊/平台：Digital Discovery",
+      "url": "https://doi.org/10.1039/d6dd00472e",
+      "date": "01-01",
+      "ts": 1798732800000
+    },
+    {
+      "cat": "aibio",
+      "source": "OpenAlex·AI制药",
       "title": "Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions",
       "summary": "期刊/平台：Chemical Science",
       "url": "https://doi.org/10.1039/d6sc05965a",
@@ -93,13 +111,13 @@
       "ts": 1798732800000
     },
     {
-      "cat": "aibio",
-      "source": "OpenAlex·AI制药",
-      "title": "Fast, lightweight BBB permeability predictions for molecular design",
-      "summary": "期刊/平台：Molecular Systems Design & Engineering",
-      "url": "https://doi.org/10.1039/d6me00041j",
-      "date": "01-01",
-      "ts": 1798732800000
+      "cat": "tox",
+      "source": "PubMed·In Vitro Model",
+      "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+      "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
+      "date": "12-13",
+      "ts": 1797156563434
     },
     {
       "cat": "tox",
@@ -107,8 +125,8 @@
       "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "12-12",
-      "ts": 1797078306892
+      "date": "12-13",
+      "ts": 1797156563434
     },
     {
       "cat": "tox",
@@ -116,8 +134,8 @@
       "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
       "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
-      "date": "12-12",
-      "ts": 1797078306892
+      "date": "12-13",
+      "ts": 1797156563434
     },
     {
       "cat": "tox",
@@ -125,17 +143,8 @@
       "title": "A statistical evaluation of the predictive performance of M-polynomial descriptors for anticancer agents.",
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 43097824）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097824/",
-      "date": "12-12",
-      "ts": 1797078306892
-    },
-    {
-      "cat": "tox",
-      "source": "PubMed·In Vitro Model",
-      "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
-      "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "12-12",
-      "ts": 1797078306891
+      "date": "12-13",
+      "ts": 1797156563434
     },
     {
       "cat": "sentinel",
@@ -143,8 +152,8 @@
       "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
       "summary": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
       "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
-      "date": "12-12",
-      "ts": 1797078305243
+      "date": "12-13",
+      "ts": 1797156561847
     },
     {
       "cat": "econ_law",
@@ -184,12 +193,12 @@
     },
     {
       "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Jensen Huang Testifies Before Senate Banking Committee",
-      "summary": "Today on Lawfare No Bull: On Dec. 3, Nvidia C.E.O. Jensen Huang testified before the Senate Banking Committee in a hearing about chip diversion to China and his affair with a forme",
-      "url": "https://www.lawfaremedia.org/article/jensen-huang-testifies-before-senate-banking-committee",
+      "source": "SCOTUSblog·法律判例",
+      "title": "AR-15s, six-packs of beer, terminated grants of asylum, and other criminal law tidbits",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/ar-15s-six-packs-of-beer-terminated-grants-of-asylum-and-other-criminal-law-tidbits/",
       "date": "12-12",
-      "ts": 1797019260000
+      "ts": 1797018063000
     },
     {
       "cat": "fmcg",
@@ -228,6 +237,15 @@
       "ts": 1797004500000
     },
     {
+      "cat": "fmcg",
+      "source": "GNews·香精日化研发安全",
+      "title": "Givaudan launches AI platform to accelerate innovation - Snack Food & Wholesale Bakery",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzFLaW5CSy03bHJZUENNU09RWTd5dXdzSlNsVVl3aTVWTEpYWVpRTlM5RVJKV01MSEdrTDljeFF5cXhaeVlTN1QtUlNUMzNwRHVFYTVXSmlsYkRvYjAwalZQSU94R2xMZmdCNWtOV01BUERadld4VFFMSlM1b2pOWUJDSGh5MUJscTl0eWRKZ3ZJYUxwcUJlemc5WGJBZWJQNmk0?oc=5",
+      "date": "12-11",
+      "ts": 1797002100000
+    },
+    {
       "cat": "pharma",
       "source": "STAT News",
       "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
@@ -244,15 +262,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XUkI1WDQ1RmlTZTJNRjJWTGo4SEw1Mk1oYkdQSDRYU1g4V3VyV3J0UjNhRDVacWY5RWozMjd0NWlTS3lNcDI3SEpQa2ZHMDVBQk9JYWpKemtIaW42YUVudlpBTDVmeUNtM1hHR0pkd1VacHRLWUdheDl3?oc=5",
       "date": "12-11",
       "ts": 1796996299000
-    },
-    {
-      "cat": "fmcg",
-      "source": "GNews·日化研发中文",
-      "title": "欧莱雅重仓AI 今年已花1000万欧元买Token - 每日经济新闻",
-      "summary": "欧莱雅重仓AI 今年已花1000万欧元买Token 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0VkkxeHdxWVBTYm5QT3BtYkpTMkdEa015R3Y3VEJVYmhxbXBabTZnWXZvR01PN3ZMX1BFdVk4NXg4dFMwU3NlTkRCZG9mLUM0NG0zYlVvbjhFVmhTWllEQnF3dkd6dw?oc=5",
-      "date": "12-11",
-      "ts": 1796966580000
     },
     {
       "cat": "tox",
@@ -296,15 +305,6 @@
       "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 repuragent-web：AI Agent for Drug Repurposing",
       "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
       "url": "https://github.com/pharmbio/repuragent-web",
-      "date": "12-11",
-      "ts": 1796918400000
-    },
-    {
-      "cat": "aibio",
-      "source": "OpenAlex·AI制药",
-      "title": "Journey of a Drug: From Discovery to Regulatory",
-      "summary": "期刊/平台：International Journal of Science Strategic Management and Technology",
-      "url": "https://doi.org/10.55041/ijsmt.v2i12.018",
       "date": "12-11",
       "ts": 1796918400000
     },
@@ -399,6 +399,15 @@
       "ts": 1796659200000
     },
     {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "EPA Won’t Tell North Carolina What It Knows About a Chemical Polluting Drinking Water in the State - WUNC News",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEV5djRtd0tpOHNiRnpORnQzUElXY2ZDNDQ3bmpaNmRUb0czUzhYbFhoNTRxdk1VZ2d4YWFmbElMemo1Ni1hTWlqcnpVSG5aWk5ZaHJDOF9fOUNwM2FrWGd4eV9wZnJfNzREZi1HV2xwbFZsLVhsbWpwTHQ3Zml2cU9keF96VVJYU2x3alBMRTRhd2NKX0lZ?oc=5",
+      "date": "12-07",
+      "ts": 1796658180000
+    },
+    {
       "cat": "sentinel",
       "source": "医药资本周期哨·XBI/美联储利率",
       "title": "[Interview] U.S. Biotech Veteran Who Has Worked with 1,000+ Companies Urges Korean Biotechs to Rethink Exit Strategies - 더바이오",
@@ -406,15 +415,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XSXdDOXlRV0lZakpJbGJSSUQ2cUEwbUhTU2xMNEV0NTFwVGRKRUdOSE9Yb2w1X0toaGo3V0tBNXJxSnVKMDAtblc4ZVJLRHdvb29iMmJUaGROZUpBVENCNENOUkdHT0N5R3ZtStIBcEFVX3lxTE05Tk1uRVF0el9OS21XZk1kNUpLU3FkY25yVTRrMlhyOWVxTC1WZjVLR1d4VGVsVUtBWDlKUDZyZzdVMTJKX1hHVXhkN2JXSXVQSU0xU0VPQXVsXzBfTl9Id1ZJelR2LVVhMGN4dVBKY3g?oc=5",
       "date": "12-07",
       "ts": 1796619600000
-    },
-    {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "EPA Launches PFAS Out Initiative to Help Proactively Address PFAS in Drinking Water - Oklahoma Farm Report",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DNFZqUElDUlFtd3l3a0lRaFlQN29wZmFCX1Vja2MyZG5zWXRBOThUa3ltUTdVaXRZTUFpaUJLV2NoRDJEMjk1RUNYR2VxVWlxWmF6NS1Qc1VoOGlVS3pV?oc=5",
-      "date": "12-06",
-      "ts": 1796544730000
     },
     {
       "cat": "sentinel",
