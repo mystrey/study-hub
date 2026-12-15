@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T18:55:10.427398+08:00",
-  "updatedLabel": "12-14 18:55",
-  "okSources": 28,
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T00:55:30.867733+08:00",
+  "updatedLabel": "12-16 00:55",
+  "okSources": 29,
   "totalSources": 32,
   "categories": {
     "sentinel": {
@@ -47,8 +47,8 @@
     }
   },
   "editorial": {
-    "headline": "2026-12-14 高信噪比精选（40 条）",
-    "tldr": "已去噪提纯并直采 28/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-16 高信噪比精选（40 条）",
+    "tldr": "已去噪提纯并直采 29/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
         "title": "DNA‐Encoded Libraries: Principles and Applications",
@@ -59,12 +59,12 @@
         "url": "https://doi.org/10.1002/9781394309252"
       },
       {
-        "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
+        "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
         "cat": "毒理与PBPK",
-        "what": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
+        "what": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
         "why": "精准命中你的核心赛道「计算毒理 / PBPK / NAMs」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
       },
       {
         "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
@@ -77,7 +77,7 @@
     ],
     "ielts_bonus": {
       "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
-      "quote": "How to Lose Friends and Influence Nobody",
+      "quote": "Race Against the Court: The J.G.G. Case Epitomizes Trump DOJ Abuses",
       "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
@@ -113,11 +113,20 @@
     {
       "cat": "tox",
       "source": "PubMed·In Vitro Model",
+      "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+      "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
+      "date": "12-16",
+      "ts": 1797353731408
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·In Vitro Model",
       "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "12-14",
-      "ts": 1797245710855
+      "date": "12-16",
+      "ts": 1797353731408
     },
     {
       "cat": "tox",
@@ -125,8 +134,8 @@
       "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
       "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
-      "date": "12-14",
-      "ts": 1797245710855
+      "date": "12-16",
+      "ts": 1797353731408
     },
     {
       "cat": "tox",
@@ -134,17 +143,8 @@
       "title": "A statistical evaluation of the predictive performance of M-polynomial descriptors for anticancer agents.",
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 43097824）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097824/",
-      "date": "12-14",
-      "ts": 1797245710855
-    },
-    {
-      "cat": "tox",
-      "source": "PubMed·In Vitro Model",
-      "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
-      "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "12-14",
-      "ts": 1797245710854
+      "date": "12-16",
+      "ts": 1797353731408
     },
     {
       "cat": "sentinel",
@@ -152,125 +152,197 @@
       "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
       "summary": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
       "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
-      "date": "12-14",
-      "ts": 1797245709438
-    },
-    {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "The expanding role of testing in clinical trial design",
-      "summary": "Clinical trials are evolving fast. Is your testing strategy keeping up?",
-      "url": "https://www.biopharmadive.com/spons/the-expanding-role-of-testing-in-clinical-trial-design/876521/",
-      "date": "12-14",
-      "ts": 1797242400000
-    },
-    {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "From risk to readiness: Building safety evidence before submission",
-      "summary": "How early risk assessments can help cell and gene therapy developers avoid regulatory delays.",
-      "url": "https://www.biopharmadive.com/spons/from-risk-to-readiness-building-safety-evidence-before-submission/876637/",
-      "date": "12-14",
-      "ts": 1797242400000
-    },
-    {
-      "cat": "pharma",
-      "source": "STAT News",
-      "title": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
-      "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
-      "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
-      "date": "12-14",
-      "ts": 1797240600000
-    },
-    {
-      "cat": "pharma",
-      "source": "STAT News",
-      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
-      "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
-      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
-      "date": "12-14",
-      "ts": 1797240600000
+      "date": "12-16",
+      "ts": 1797353729877
     },
     {
       "cat": "econ_law",
       "source": "Lawfare·科技与法律",
-      "title": "How to Lose Friends and Influence Nobody",
-      "summary": "U.S. policy in the Caribbean is undermining the Trump Corollary.",
-      "url": "https://www.lawfaremedia.org/article/how-to-lose-friends-and-influence-nobody",
-      "date": "12-13",
-      "ts": 1797170409000
+      "title": "Race Against the Court: The J.G.G. Case Epitomizes Trump DOJ Abuses",
+      "summary": "The government flew 137 Venezuelans to a Salvadoran prison using stealth, dissembling, and likely contempt. DOJ says no judge can inquire.",
+      "url": "https://www.lawfaremedia.org/article/race-against-the-court--the-j.g.g.-case-epitomizes-trump-doj-abuses",
+      "date": "12-16",
+      "ts": 1797350408000
+    },
+    {
+      "cat": "pharma",
+      "source": "GNews·制药巨头研发",
+      "title": "Novartis wins first FDA approval for Sjögren’s in Khondaya—with a catch - Fierce Pharma",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFpHZEU3bGxTUEIzU3pYcG4zTzJDM3o0UGcxcUg4MnIwdGV5Z0xaTlEzQVhhV04yRkhGVXlvdXl5TWphVXoxVlRXMm9YMnlQN0VNbDNncGNPWnEwRmZYa081Nlc0YWNUX0tTaWNGMnllZnB6NTFZaEJoMlFYcnltY1ZUUktBSHUtcGh1MlR6QmczMU1xY0Zv?oc=5",
+      "date": "12-15",
+      "ts": 1797349761000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "Are judges good jazz musicians?",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/are-judges-good-jazz-musicians/",
+      "date": "12-15",
+      "ts": 1797346800000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Lawfare·科技与法律",
+      "title": "Asylum, Withholding, and the Convention Against Torture at the Supreme Court This Term",
+      "summary": "Two cases this Supreme Court term will determine what form of protection is afforded to those who receive fear-based forms of relief from removal other than asylum.",
+      "url": "https://www.lawfaremedia.org/article/asylum--withholding--and-the-convention-against-torture-at-the-supreme-court-this-term",
+      "date": "12-15",
+      "ts": 1797345974000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "The justices asked the wrong questions in the AR-15 case",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/the-justices-asked-the-wrong-questions-in-the-ar-15-case/",
+      "date": "12-15",
+      "ts": 1797345000000
+    },
+    {
+      "cat": "econ_law",
+      "source": "GNews·经济与医药政策",
+      "title": "Beyond economic gains: How college education contributes to better health - EurekAlert!",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40UEJPWjNST2N5S1J2amlZTGxBenpBeWZFTXRRRE1YeEZINHRUYVdnelFEMl9BcEgwRUhWUXJtSS1WWXdubVZiLWhpdk9Eem9WRjhDR1Y1cV9udk4x?oc=5",
+      "date": "12-15",
+      "ts": 1797343589000
+    },
+    {
+      "cat": "tox",
+      "source": "GNews·计算毒理/PBPK",
+      "title": "EMA opens consultation on regulatory acceptance of new approach methodologies - European Pharmaceutical Review",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZFZuRHlyaEEzQjhWelBsZmFycXVFZkIzNDRsYlBoX3Rtbzk0clNHbFJpQkRsQUdmNEhyMmkwLTBfS1BpZVhtY3AydHJlMzJLcmgzZHNQbmJLRHRNbVM5aHcxeGlCRXNxUGZyV0FJMEFYdVNvSUw4aVZXX180MWYxa2VUWWw3VHI5aXlPc0R4V1ZuRDJ2TVRkM3VYUms1VUg5aUozOXk3eFREVXB2SGFvRWxacFNuU1hqN2sxOTFlTGYtUFJKejBQNXBodmlJYTdqUnh6bjI4WjNqTTA?oc=5",
+      "date": "12-15",
+      "ts": 1797340645000
     },
     {
       "cat": "fmcg",
-      "source": "GNews·香精日化研发安全",
-      "title": "RIFM (Research Institute for Fragrance Materials): What It Does and How Its Assessments Reach IFRA Standards - CASRAI",
+      "source": "GNews·日化研发中文",
+      "title": "凤凰专访欧莱雅集团首席信息官Etienne BERTIN：AI如何重构美妆信任边界 - 凤凰网",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBpZzBKQXp1Uk9Lcm16T1l0NGNwMXFXMGJaRWFQR1ctWmpVbVV1WEM3YWp5VjFHc01FMWpsbnJlUWpIMG12?oc=5",
-      "date": "12-13",
-      "ts": 1797163500000
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tWlFBbUFHTjZ2VHdBamwtbTRHaVdPcTV0enBHMmpvNy04RnhZYnRmTFZzc0xYRjZCMHNGWDVBeUhPQVRndmVRc3p5NjdmcjJz?oc=5",
+      "date": "12-15",
+      "ts": 1797335865000
     },
     {
-      "cat": "sentinel",
-      "source": "AI替代边界哨·Spjuth/pharmbio",
-      "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 repuragent-web：AI Agent for Drug Repurposing",
-      "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
-      "url": "https://github.com/pharmbio/repuragent-web",
-      "date": "12-13",
-      "ts": 1797091200000
-    },
-    {
-      "cat": "fun",
-      "source": "LegalEagle·律师吐槽",
-      "title": "I Prosecuted Your GTA 6 Crimes",
+      "cat": "pharma",
+      "source": "GNews·制药巨头研发",
+      "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition - Pharmaceutical Technology",
       "summary": "",
-      "url": "https://www.youtube.com/watch?v=S6jNn6yTNVs",
-      "date": "12-13",
-      "ts": 1797091200000
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVdseThacndIMTgwelc5SGVZc2ZTcW4xd3JkLU5ZeTJiS3NHVGtWUDNiVnB1OUNiRWpIdlNxd1pFdmRfTjVRUWtSNEpPVGJUTGxxYllrQnZIYWxMR1pGODQyR2hZeXJBNHFkYWFhQXZMXzBxTU9zaHZFc3BTMEp5QzBvYVZCTHJpNndhcHlxWTJvOU1sMHVBX3VMSkVjQjNxRW1PelEyWkFEdjBnTnotUHU2aWRqOHpxTVQ1cEItMA?oc=5",
+      "date": "12-15",
+      "ts": 1797335668000
     },
     {
-      "cat": "econ_law",
-      "source": "NPR Planet Money·带文稿",
-      "title": "Beach houses are falling into the ocean. And you’re paying for it",
-      "summary": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip",
-      "date": "12-12",
-      "ts": 1797037200000
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/",
-      "date": "12-12",
-      "ts": 1797029334000
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "Supreme Court temporarily pauses lower court ruling preventing Trump administration from ending protections for Venezuelan nationals",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/",
-      "date": "12-12",
-      "ts": 1797026640000
+      "cat": "pharma",
+      "source": "STAT News",
+      "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+      "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes.",
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "date": "12-15",
+      "ts": 1797327000000
     },
     {
       "cat": "nih",
       "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "Federal court rules EPA ‘got it right’ in HDPE bottle fluorination cases - Plastics News",
+      "title": "EMA drafts revised 3Rs guideline to include NAMs - RAPS",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEUtanFVbElfYmJXTFczMjBKRzRmVVB1ZzVicWRaWC00VlRycXRvbFpFS3JnVDliaEEySEQ2eUNnSmRBZzlJbmZwWGhnNzRWa3FNNDRjTlpNYWZJUXZPX3ZCMVNZempybEt5VDZLaUt2VWxCYjBMcU5wXzAza3ppU3JtSVZmSm1MSXVHaXhHTnF3WDhyVDk2NWU5aF9jMlNrZUZV?oc=5",
-      "date": "12-12",
-      "ts": 1797021780000
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQS13RGZROTdOZVVVRmUxUHFNMXNmRVdQZnk5V2ZjSU1jTk0tWlVyZHNWZmtQVTUxZllfelVLSm4weDZ6dGYyLWNuY1VuUHVGUWZMRjUzbTlFTUdEbFozRjhxbUpSTmtZaXhhd2RkRVFDdWNkdkNVaVpSZFFBLXFXY095UkxRcGFRTnBr?oc=5",
+      "date": "12-15",
+      "ts": 1797286860000
     },
     {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "AR-15s, six-packs of beer, terminated grants of asylum, and other criminal law tidbits",
+      "cat": "pharma",
+      "source": "BioPharma Dive",
+      "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+      "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion.",
+      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "date": "12-15",
+      "ts": 1797278700000
+    },
+    {
+      "cat": "pharma",
+      "source": "BioPharma Dive",
+      "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
+      "summary": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns.",
+      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+      "date": "12-15",
+      "ts": 1797268380000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "EPA announces more than $13M in grants for PFAS, critical minerals recycling - Waste Dive",
       "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/ar-15s-six-packs-of-beer-terminated-grants-of-asylum-and-other-criminal-law-tidbits/",
-      "date": "12-12",
-      "ts": 1797018063000
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlZhR013eXhnVnpEdElfbVRNMk5KOHJmWVRiaV8yUVJsWUJsdzB5Y1ZxbjI3ZHhKVlpBbkU2bmdYSURVR1JRVE93TnhJMXdKZTRJRjNzSFUzZUdObHpaRzBBUWVIVnlMU21LenV6ZG1SZzJOaFNpNzloUnozVGl4dk9URDN5VXdOMlpTYnZXLWZvWFB6aTliMS1uSjBJdC1FdHNJdVRVTTB1YXM?oc=5",
+      "date": "12-15",
+      "ts": 1797265618000
+    },
+    {
+      "cat": "aibio",
+      "source": "Nature Biotechnology",
+      "title": "Volumetric imaging",
+      "summary": "",
+      "url": "https://www.nature.com/articles/s41587-026-03380-1",
+      "date": "12-15",
+      "ts": 1797264000000
+    },
+    {
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "Is a college degree still worth it? | Best of Luck with Kyla Scanlon",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=_XmkT6CEWUA",
+      "date": "12-15",
+      "ts": 1797264000000
+    },
+    {
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "Why we’re so nostalgic for vintage Christmas lights",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=ldmIpC5tqqw",
+      "date": "12-15",
+      "ts": 1797264000000
+    },
+    {
+      "cat": "sentinel",
+      "source": "AI替代边界哨·Spjuth/pharmbio",
+      "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 repuragent：Multi-agentic AI system for Drug Repurposing",
+      "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
+      "url": "https://github.com/pharmbio/repuragent",
+      "date": "12-14",
+      "ts": 1797177600000
+    },
+    {
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "The real meaning in the fake world of GTA VI | The Gray Area",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=B_Z-1QjKLc4",
+      "date": "12-14",
+      "ts": 1797177600000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump Hijacks TikTok Settlement To Pay For Arch",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=WMrR9Wose-A",
+      "date": "12-14",
+      "ts": 1797177600000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Real Criminal Prosecutor v. GTA 6 YouTube",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=S6jNn6yTNVs",
+      "date": "12-13",
+      "ts": 1797091200000
     },
     {
       "cat": "fmcg",
@@ -282,15 +354,6 @@
       "ts": 1797015173000
     },
     {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-      "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
-      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-      "date": "12-12",
-      "ts": 1797009120000
-    },
-    {
       "cat": "fmcg",
       "source": "GNews·香精日化研发安全",
       "title": "Givaudan launches AI platform to accelerate innovation - Snack Food & Wholesale Bakery",
@@ -298,15 +361,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzFLaW5CSy03bHJZUENNU09RWTd5dXdzSlNsVVl3aTVWTEpYWVpRTlM5RVJKV01MSEdrTDljeFF5cXhaeVlTN1QtUlNUMzNwRHVFYTVXSmlsYkRvYjAwalZQSU94R2xMZmdCNWtOV01BUERadld4VFFMSlM1b2pOWUJDSGh5MUJscTl0eWRKZ3ZJYUxwcUJlemc5WGJBZWJQNmk0?oc=5",
       "date": "12-11",
       "ts": 1797002100000
-    },
-    {
-      "cat": "tox",
-      "source": "GNews·计算毒理/PBPK",
-      "title": "NV-KERMT v2.1: NVIDIA 70M ADMET Encoder (Dec 11) - explainx.ai",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmtCRXR5SFlPN3U1QTRfTW04U29vNERLa1NUOVAxTzdPMlZKdTNiM1VYNnBOUUN4OWMyUWM4Sk02U2tDeEZFX2JCQnNMRlBYYURMcFJ6cDF6eVZfMkJ2ZmVCSU85WGJVYlZ4LUJGNGRBRkRtLXdZVXBqQUZiSFk4NXZOTmdBbGlXTDhrbDQxYXAxVEpRcDZR?oc=5",
-      "date": "12-11",
-      "ts": 1796947200000
     },
     {
       "cat": "nih",
@@ -327,33 +381,6 @@
       "ts": 1796940602000
     },
     {
-      "cat": "aibio",
-      "source": "GNews·AI药物与蛋白设计",
-      "title": "AI Drug Discovery Faces Its Reality Check - Genetic Engineering and Biotechnology News",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWNSZ3dqWXVZWmtjMzRqYTBlOWNEcXpWV0tGaklVVXZOLTctR01lekVUNkluNEpEMFcwLWlybVZDbktEOTBoNm9oMU9oWm5IdEVuS3gyM3hIUUNZVERuRkRpX0Fsc1JaNHJyYjVmdXYzek51aVp5YzB2SHVpZUFIblg5eXlmZ3YyZkpNR3dGYjN0V0k4WXVyMzN5LS1wejAwcmc?oc=5",
-      "date": "12-11",
-      "ts": 1796918506000
-    },
-    {
-      "cat": "fun",
-      "source": "Vox·现象拆解",
-      "title": "What do we owe our parents? | The Gray Area",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=nhMIXoVRv5E",
-      "date": "12-11",
-      "ts": 1796918400000
-    },
-    {
-      "cat": "fun",
-      "source": "LegalEagle·律师吐槽",
-      "title": "ICE Agent Facing 6 Years",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=lAJsVskThbU",
-      "date": "12-11",
-      "ts": 1796918400000
-    },
-    {
       "cat": "nih",
       "source": "GNews·NIH/FDA/EPA/ECHA",
       "title": "EPA Guidance Offers Recommendations for Reducing Risk from PFOA and PFOS in Land Application of Biosolids - JD Supra",
@@ -363,49 +390,31 @@
       "ts": 1796853048000
     },
     {
-      "cat": "fun",
-      "source": "Vox·现象拆解",
-      "title": "Vancouverism, explained",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=tFHOzuW8Fio",
-      "date": "12-10",
-      "ts": 1796832000000
-    },
-    {
-      "cat": "fun",
-      "source": "LegalEagle·律师吐槽",
-      "title": "Huang Testimony Gave Me Lawyer-Nightmares",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=MMhrxb2EMoA",
-      "date": "12-10",
-      "ts": 1796832000000
-    },
-    {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "Trump EPA Falls Behind on Updates to Guidance Visibility Effort - Bloomberg Law News",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGRBdjhwYTFkTnZuWmdUdVhlY3lkN21Sdm1vWV8zenFkVWhsaUw5NVVmdHRFSWRTTTVsVTFvdmNPRDVuaUlMeGpWWU1kZ3lGNnFpb1FSeGFnSnlISnE4aV9BVmVWTVNDb0VMd0h2VV9GSXBZU0dDZWxQMHBtZ2lQa0Z1Z3dRNlBQN2NfQlZuemY1MzlNUmdua2ZOdTFYTFIwdEtCYXFvODBWT0JRM3l2NlJ4ZG1OUGc?oc=5",
-      "date": "12-09",
-      "ts": 1796812500000
-    },
-    {
-      "cat": "fmcg",
-      "source": "ACS C&EN·化学品安全",
-      "title": "The future of cool may be in reviving old refrigerants",
-      "summary": "PFAS concerns are leading some firms to consider natural products instead of fluorochemicals",
-      "url": "https://cen.acs.org/business/specialty-chemicals/future-cool-reviving-old-refrigerants/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "date": "12-09",
-      "ts": 1796754791000
-    },
-    {
       "cat": "fmcg",
       "source": "GNews·香精日化研发安全",
-      "title": "SuanNutra completes acquisition of IFF speciality natural ingredients business - Nutraceutical Business Review",
+      "title": "Givaudan launches AI platform to accelerate food and beverage reformulation - FoodBev Media",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjU2emJhdWR2VlJIWUN1cjVnN3VuMVVoRjNJeFNBazhfakttUXdFdXpnNXJjc2hFSHc5SEdjTE9PUmUzcUwtRnNHZkcyQTNQb2ZaMmE2QlN4M0k1UTh6XzhTcTlteEkzOUZPTWlkcFZaYkF5OE1fTlcwMFFBZlEzbDB6Nmlqa1RNQWxXeEZsVTN1Qm0wWTJsdDRSVGR5cVM1S01XUVVtaUlCUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1VZTG5jNmwtSEpQamFxQnd2THFZLWNxd09PMXl6X05leU9fVXYwaWQ3cmVmTTQyY3laTDhkN28wamxXeFFDd1REeEwyX1hpVXVBMFdMS0JVMVBnMUdrTVpaV1BVeFhSMDRnRjdSZnY4c2Uwdm8tWUhyZktLUUt2MGR1elZnejRUSEZhWk5ZeGF6azBwc0dJLTR5VFJJWWZybmVOSG5NNA?oc=5",
       "date": "12-09",
-      "ts": 1796750241000
+      "ts": 1796814024000
+    },
+    {
+      "cat": "fmcg",
+      "source": "GNews·日化研发中文",
+      "title": "欧莱雅如何借助 IBM，在 150 个国家或地区扩展财务规划 - IBM",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZnNORWlxTDh3dmJISDJneHhvTGNRNTNlSG9wSWZiSDh4M3JfdE5tM1BQNGxEUGl0ZWJZZXVXQ0dpWWMtMFhpbzQ2TS1QRlVER2t1elI4RXF5RFBteUxJQ2E2b1hKd25Xc1NaMWczcjlQc3dSOWtRZHNSZ0VDb3pGWmVySVR1N2hKdkcxWDgyUDNoenBJd0E2NGlKU2xzTVBneHNWeWd5WGtrUFVkOGc?oc=5",
+      "date": "12-09",
+      "ts": 1796803200000
+    },
+    {
+      "cat": "sentinel",
+      "source": "医药资本周期哨·XBI/美联储利率",
+      "title": "KXCO's Model Books Are Five for Five on FDA Decisions, by Shayne Heffernan - Live Trading News",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHROV3dSMmowdWRhbWJqaktBTEtXYXF5cXlzSzVYRUhGRW5GU1dNaGRYbmVnWUhfVkRtR1hfS2tTbDJXMERtWng5aW5CeVphZFdOanFWZUpVWUdmRE9RS3BGMUhWeHB4NmJNQ0tncGk0QWh3VGdKTElHSTNsYWpyMm1ITV9zM1FBQi11UQ?oc=5",
+      "date": "11-26",
+      "ts": 1795680000000
     },
     {
       "cat": "sentinel",
@@ -433,15 +442,6 @@
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSElsRkRPTDd4M00zLU4taktWZS12Z05VXzUyQ3BqdzhNVWpEci1kX0dJRFpacEJxaThnNzNwR0Ftemt4NWRBWXhfYm5qWWF6S25OclBUWC1tWWlPdTJUcVhtRVA0MmxqREd6R2hoUENZREtPcERkN3R5NUw3TjktNktseHc1YVE0S3I5ZWVVOTNFancwcmQyc0hLSTdRek5rZ2RtWnpTNk9vdWFUUjI5Q3ExS2kzVldTdVFUdkFPSkw2dTVYR1hzbnlHRmxNd05PdVNnZ01TWl9pMk5qMlA3UWVwMlY5MG5HRU5xeVJPbDdaWE5qUjdaeHVWMGF6YzgwaGlrQjJzZlFKVWxtdldmU0lYa0JCSXN6aTFFRjlR?oc=5",
       "date": "11-17",
       "ts": 1794902400000
-    },
-    {
-      "cat": "sentinel",
-      "source": "AI替代边界哨·保形预测/毒理基准",
-      "title": "Reliability-aware molecular screening for drug-induced liver injury in predictive toxicology under chemical scaffold shift",
-      "summary": "期刊/平台：Frontiers in Pharmacology",
-      "url": "https://doi.org/10.3389/fphar.2026.1976307",
-      "date": "11-02",
-      "ts": 1793548800000
     }
   ]
 }
