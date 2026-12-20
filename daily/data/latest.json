@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T10:26:50.792854+08:00",
-  "updatedLabel": "12-19 10:26",
-  "okSources": 28,
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T10:06:44.653484+08:00",
+  "updatedLabel": "12-20 10:06",
+  "okSources": 29,
   "totalSources": 32,
   "categories": {
     "sentinel": {
@@ -47,8 +47,8 @@
     }
   },
   "editorial": {
-    "headline": "2026-12-19 高信噪比精选（40 条）",
-    "tldr": "已去噪提纯并直采 28/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-20 高信噪比精选（40 条）",
+    "tldr": "已去噪提纯并直采 29/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
         "title": "DNA‐Encoded Libraries: Principles and Applications",
@@ -77,7 +77,7 @@
     ],
     "ielts_bonus": {
       "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
-      "quote": "Beware: the skincare sales trap",
+      "quote": "The Week That Was",
       "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
@@ -116,8 +116,8 @@
       "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "12-19",
-      "ts": 1797647211559
+      "date": "12-20",
+      "ts": 1797732405195
     },
     {
       "cat": "tox",
@@ -125,8 +125,8 @@
       "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "12-19",
-      "ts": 1797647211559
+      "date": "12-20",
+      "ts": 1797732405195
     },
     {
       "cat": "tox",
@@ -134,8 +134,8 @@
       "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
       "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
-      "date": "12-19",
-      "ts": 1797647211559
+      "date": "12-20",
+      "ts": 1797732405195
     },
     {
       "cat": "tox",
@@ -143,8 +143,8 @@
       "title": "A statistical evaluation of the predictive performance of M-polynomial descriptors for anticancer agents.",
       "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 43097824）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097824/",
-      "date": "12-19",
-      "ts": 1797647211559
+      "date": "12-20",
+      "ts": 1797732405195
     },
     {
       "cat": "sentinel",
@@ -152,8 +152,26 @@
       "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
       "summary": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
       "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
+      "date": "12-20",
+      "ts": 1797732403665
+    },
+    {
+      "cat": "fmcg",
+      "source": "GNews·日化研发中文",
+      "title": "合作38年后，欧莱雅“上桌”成阿玛尼股东，下的什么棋？ - 21财经",
+      "summary": "合作38年后，欧莱雅“上桌”成阿玛尼股东，下的什么棋？ 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTR2a2pkbllCS1A2TUN6SVdlSjBvNUFlUzNyYjdhUVB1RG5GZmt4RGZLc1hUZEVwWkd4SnhQbkVxMll1RlpjLXE0SzJzMjdmSGRyV2ZPQ0l2VmJoNThmV2dzZlNOYTUyWmluekxSSFhaTm5OejJER1dkN0xjZWRfN3c1aWU4a1BRdU4tZQ?oc=5",
       "date": "12-19",
-      "ts": 1797647209805
+      "ts": 1797691320000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Lawfare·科技与法律",
+      "title": "The Week That Was",
+      "summary": "Your weekly summary of everything on the site.",
+      "url": "https://www.lawfaremedia.org/article/the-week-that-was-12-19-2026",
+      "date": "12-19",
+      "ts": 1797681606000
     },
     {
       "cat": "econ_law",
@@ -166,30 +184,21 @@
     },
     {
       "cat": "econ_law",
+      "source": "GNews·经济与医药政策",
+      "title": "Is ‘Skilled’ AI Work Being Outsourced? - The University of Chicago Booth School of Business",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3JkRWNKNVlpM3I3V2JFRXVVOGxYTFFMdlhOS21ZZUJiOUtrbnBJZ3M0SDZTeVgwelE5a1pQVlJCcGJPUFlJc2J0ajF6dUpadGZHb1MwTXBfbGhRTUhEbjJTc2o2ck9Qekl6VEgtTC1OdGRHUVA3ZENNYmszQWhlZkVvU1hEVjVYeXZVWk9n?oc=5",
+      "date": "12-19",
+      "ts": 1797626641000
+    },
+    {
+      "cat": "econ_law",
       "source": "SCOTUSblog·法律判例",
       "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
       "summary": "",
       "url": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/",
       "date": "12-19",
       "ts": 1797623192000
-    },
-    {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Soldiers Too Have Human Rights",
-      "summary": "A review of Saira Mohamed, “What a Country Owes Its Soldiers” (Harvard University Press, 2026).",
-      "url": "https://www.lawfaremedia.org/article/what-do-we-owe-the-military",
-      "date": "12-19",
-      "ts": 1797620451000
-    },
-    {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "There Is No Such Thing as ‘China’ in the AI Race",
-      "summary": "Beijing, its ministries, and its AI labs disagree over chips, risks, and speed. Those fault lines give Washington its best leverage for safer AI.",
-      "url": "https://www.lawfaremedia.org/article/there-is-no-such-thing-as--china--in-the-ai-race",
-      "date": "12-19",
-      "ts": 1797613204000
     },
     {
       "cat": "pharma",
@@ -229,12 +238,12 @@
     },
     {
       "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Brace for Impact",
-      "summary": "The latest edition of the Seriously Risky Business cybersecurity newsletter, now on Lawfare.",
-      "url": "https://www.lawfaremedia.org/article/brace-for-impact",
+      "source": "SCOTUSblog·法律判例",
+      "title": "The Federal Constitutional Court of Pakistan",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/the-federal-constitutional-court-of-pakistan/",
       "date": "12-18",
-      "ts": 1797606195000
+      "ts": 1797606000000
     },
     {
       "cat": "pharma",
@@ -253,6 +262,15 @@
       "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
       "date": "12-18",
       "ts": 1797598855000
+    },
+    {
+      "cat": "fmcg",
+      "source": "GNews·日化研发中文",
+      "title": "欧莱雅将收购阿玛尼集团10%股权 - 中华网财经",
+      "summary": "欧莱雅将收购阿玛尼集团10%股权 中华网财经",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GOGdXaHFaUzdMVlRKcVYwbzdrc01LaHJZN3VQdzZuajVXdTZwaXQxTE1VN0hwdmRzLW5KUUlidlVtbmZfQ3BnU1UweV9XeGwtb3J1VXNUUld0V182TEdoY2VCdF9yZGE2ajRGZ1dYYzhlRkE?oc=5",
+      "date": "12-18",
+      "ts": 1797564911000
     },
     {
       "cat": "fmcg",
@@ -327,13 +345,13 @@
       "ts": 1797465706000
     },
     {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "ECHA publishes PFAS opinions - Speciality Chemicals Magazine",
-      "summary": "ECHA publishes PFAS opinions Speciality Chemicals Magazine",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44SXRHdUdxMGlXWGJHRng1b0p5Y0FOcFB1MzdIajFReEU0LW15LUxLY0dqdHh6STFfZXBpdk5rOFJxRGRieGRpZ0o0VmN2V0ZnYlNRMzB1bFZwV2hIODltN2VvNkZhOTFCb2FpeUFsS3BLdw?oc=5",
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "One state fixed gerrymandering. Here’s how.",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=VRtwUd0jwZA",
       "date": "12-17",
-      "ts": 1797449116000
+      "ts": 1797436800000
     },
     {
       "cat": "fun",
@@ -345,13 +363,13 @@
       "ts": 1797436800000
     },
     {
-      "cat": "fun",
-      "source": "Vox·现象拆解",
-      "title": "One state fixed gerrymandering. Here’s how.",
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
       "summary": "",
-      "url": "https://www.youtube.com/watch?v=VRtwUd0jwZA",
-      "date": "12-17",
-      "ts": 1797436800000
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
+      "date": "12-16",
+      "ts": 1797408000000
     },
     {
       "cat": "nih",
@@ -364,15 +382,6 @@
     },
     {
       "cat": "fun",
-      "source": "LegalEagle·律师吐槽",
-      "title": "Congress Just Unlocked the Epstein Files",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=5vg4EqTeDkA",
-      "date": "12-16",
-      "ts": 1797350400000
-    },
-    {
-      "cat": "fun",
       "source": "Vox·现象拆解",
       "title": "Elizabeth Warren takes on the tech gods",
       "summary": "",
@@ -381,13 +390,13 @@
       "ts": 1797350400000
     },
     {
-      "cat": "fmcg",
-      "source": "GNews·日化研发中文",
-      "title": "凤凰专访欧莱雅集团首席信息官Etienne BERTIN：AI如何重构美妆信任边界 - 凤凰网财经",
+      "cat": "fun",
+      "source": "Wendover Productions·商业规则",
+      "title": "China’s Growing Influence in the Amazon",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tWlFBbUFHTjZ2VHdBamwtbTRHaVdPcTV0enBHMmpvNy04RnhZYnRmTFZzc0xYRjZCMHNGWDVBeUhPQVRndmVRc3p5NjdmcjJz?oc=5",
-      "date": "12-15",
-      "ts": 1797335865000
+      "url": "https://www.youtube.com/watch?v=s03YMVDpryA",
+      "date": "12-16",
+      "ts": 1797350400000
     },
     {
       "cat": "nih",
@@ -406,15 +415,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQS13RGZROTdOZVVVRmUxUHFNMXNmRVdQZnk5V2ZjSU1jTk0tWlVyZHNWZmtQVTUxZllfelVLSm4weDZ6dGYyLWNuY1VuUHVGUWZMRjUzbTlFTUdEbFozRjhxbUpSTmtZaXhhd2RkRVFDdWNkdkNVaVpSZFFBLXFXY095UkxRcGFRTnBr?oc=5",
       "date": "12-15",
       "ts": 1797286860000
-    },
-    {
-      "cat": "fmcg",
-      "source": "GNews·日化研发中文",
-      "title": "专业筑基 数智赋能联合利华饮食策划助力调味品产业高质量发展 - 美通社",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85LUI1U2RKMjhZNVJWQ2lHNmZMWDc3NVdZQ1podXRUdmVBQTlVTTYzYjZ6cFlwWWFYU09FQVM3VU1ocE15OGZ4WlI2a05hS0V0M3drYkdsWQ?oc=5",
-      "date": "12-14",
-      "ts": 1797229260000
     },
     {
       "cat": "sentinel",
