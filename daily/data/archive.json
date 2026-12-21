@@ -1,5 +1,407 @@
 [
   {
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T10:27:14.225292+08:00",
+    "updatedLabel": "12-21 10:27",
+    "okSources": 18,
+    "totalSources": 32,
+    "categories": {
+      "sentinel": {
+        "label": "高信噪比观察哨（监管/JD/XBI/AI边界）",
+        "short": "观察哨",
+        "color": "#dc2626"
+      },
+      "tox": {
+        "label": "计算毒理 / PBPK / NAMs",
+        "short": "毒理与PBPK",
+        "color": "#0f766e"
+      },
+      "fmcg": {
+        "label": "香精香料与日化研发",
+        "short": "香精与日化",
+        "color": "#ea580c"
+      },
+      "pharma": {
+        "label": "跨国药企研发管线",
+        "short": "制药巨头",
+        "color": "#2563eb"
+      },
+      "nih": {
+        "label": "NIH / FDA / EPA / ECHA",
+        "short": "监管科学",
+        "color": "#7c3aed"
+      },
+      "aibio": {
+        "label": "小分子与蛋白 AI 制药",
+        "short": "AI 制药",
+        "color": "#0891b2"
+      },
+      "econ_law": {
+        "label": "法经济学与规制政策",
+        "short": "经济与法律",
+        "color": "#b45309"
+      },
+      "fun": {
+        "label": "摸鱼下饭 · 精准英字视频",
+        "short": "摸鱼下饭",
+        "color": "#9333ea"
+      }
+    },
+    "editorial": {
+      "headline": "2026-12-21 高信噪比精选（35 条）",
+      "tldr": "已去噪提纯并直采 18/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+      "top3": [
+        {
+          "title": "DNA‐Encoded Libraries: Principles and Applications",
+          "cat": "AI 制药",
+          "what": "期刊/平台：Wiley eBooks",
+          "why": "精准命中你的核心赛道「小分子与蛋白 AI 制药」，零付费墙可直达原文。",
+          "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+          "url": "https://doi.org/10.1002/9781394309252"
+        },
+        {
+          "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+          "cat": "毒理与PBPK",
+          "what": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+          "why": "精准命中你的核心赛道「计算毒理 / PBPK / NAMs」，零付费墙可直达原文。",
+          "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
+        },
+        {
+          "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
+          "cat": "观察哨",
+          "what": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
+          "why": "精准命中你的核心赛道「高信噪比观察哨（监管/JD/XBI/AI边界）」，零付费墙可直达原文。",
+          "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+          "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK"
+        }
+      ],
+      "ielts_bonus": {
+        "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
+        "quote": "Corruption Is a Sign of Democratic Backsliding",
+        "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
+      },
+      "ai_generated": false
+    },
+    "items": [
+      {
+        "cat": "aibio",
+        "source": "OpenAlex·AI制药",
+        "title": "DNA‐Encoded Libraries: Principles and Applications",
+        "summary": "期刊/平台：Wiley eBooks",
+        "url": "https://doi.org/10.1002/9781394309252",
+        "date": "01-08",
+        "ts": 1799337600000
+      },
+      {
+        "cat": "aibio",
+        "source": "OpenAlex·AI制药",
+        "title": "Assay-based machine learning: rethinking evaluation in drug discovery",
+        "summary": "期刊/平台：Digital Discovery",
+        "url": "https://doi.org/10.1039/d6dd00472e",
+        "date": "01-01",
+        "ts": 1798732800000
+      },
+      {
+        "cat": "aibio",
+        "source": "OpenAlex·AI制药",
+        "title": "Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions",
+        "summary": "期刊/平台：Chemical Science",
+        "url": "https://doi.org/10.1039/d6sc05965a",
+        "date": "01-01",
+        "ts": 1798732800000
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·In Vitro Model",
+        "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+        "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
+        "date": "12-21",
+        "ts": 1797820034596
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·In Vitro Model",
+        "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
+        "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
+        "date": "12-21",
+        "ts": 1797820034596
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·Toxicol In Vitro",
+        "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
+        "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
+        "date": "12-21",
+        "ts": 1797820034596
+      },
+      {
+        "cat": "tox",
+        "source": "PubMed·Comput Biol Chem",
+        "title": "A statistical evaluation of the predictive performance of M-polynomial descriptors for anticancer agents.",
+        "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 43097824）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43097824/",
+        "date": "12-21",
+        "ts": 1797820034596
+      },
+      {
+        "cat": "sentinel",
+        "source": "真实JD词频哨·大厂直查",
+        "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
+        "summary": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
+        "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
+        "date": "12-21",
+        "ts": 1797820033266
+      },
+      {
+        "cat": "econ_law",
+        "source": "Lawfare·科技与法律",
+        "title": "Corruption Is a Sign of Democratic Backsliding",
+        "summary": "Voters in the U.S. midterm elections were motivated by rising corruption, pushing back against what democratic backsliding brings with it.",
+        "url": "https://www.lawfaremedia.org/article/corruption-is-a-sign-of-democratic-backsliding",
+        "date": "12-20",
+        "ts": 1797775276000
+      },
+      {
+        "cat": "sentinel",
+        "source": "AI替代边界哨·Spjuth/pharmbio",
+        "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 chemsafe-agent：AI Agent for Chemical Safety",
+        "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
+        "url": "https://github.com/pharmbio/chemsafe-agent",
+        "date": "12-20",
+        "ts": 1797696000000
+      },
+      {
+        "cat": "fun",
+        "source": "LegalEagle·律师吐槽",
+        "title": "Charges For ICE Agent Who Shot Alex Pretti",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=4pe9G90FqCM",
+        "date": "12-20",
+        "ts": 1797696000000
+      },
+      {
+        "cat": "econ_law",
+        "source": "NPR Planet Money·带文稿",
+        "title": "Beware: the skincare sales trap",
+        "summary": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fa",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
+        "date": "12-19",
+        "ts": 1797643847000
+      },
+      {
+        "cat": "econ_law",
+        "source": "SCOTUSblog·法律判例",
+        "title": "Venezuelan nationals ask Supreme Court to deny Trump administration’s request to end their protected status",
+        "summary": "",
+        "url": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/",
+        "date": "12-19",
+        "ts": 1797623192000
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "Novo to undercut Lilly on price with new obesity drug",
+        "summary": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share.",
+        "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+        "date": "12-19",
+        "ts": 1797612780000
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "This week in charts: Which biotech VCs team up the most?",
+        "summary": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+        "date": "12-18",
+        "ts": 1797608880000
+      },
+      {
+        "cat": "pharma",
+        "source": "BioPharma Dive",
+        "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+        "summary": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine tech",
+        "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+        "date": "12-18",
+        "ts": 1797606780000
+      },
+      {
+        "cat": "econ_law",
+        "source": "SCOTUSblog·法律判例",
+        "title": "The Federal Constitutional Court of Pakistan",
+        "summary": "",
+        "url": "https://www.scotusblog.com/2026/12/the-federal-constitutional-court-of-pakistan/",
+        "date": "12-18",
+        "ts": 1797606000000
+      },
+      {
+        "cat": "pharma",
+        "source": "STAT News",
+        "title": "What to expect in biotech in 2027",
+        "summary": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast.",
+        "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+        "date": "12-18",
+        "ts": 1797605773000
+      },
+      {
+        "cat": "econ_law",
+        "source": "SCOTUSblog·法律判例",
+        "title": "All the justices’ presidents",
+        "summary": "",
+        "url": "https://www.scotusblog.com/2026/12/all-the-justices-presidents/",
+        "date": "12-18",
+        "ts": 1797604200000
+      },
+      {
+        "cat": "pharma",
+        "source": "STAT News",
+        "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+        "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of",
+        "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+        "date": "12-18",
+        "ts": 1797598855000
+      },
+      {
+        "cat": "sentinel",
+        "source": "AI替代边界哨·Spjuth/pharmbio",
+        "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 repuragent：Multi-agentic AI system for Drug Repurposing",
+        "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
+        "url": "https://github.com/pharmbio/repuragent",
+        "date": "12-18",
+        "ts": 1797523200000
+      },
+      {
+        "cat": "fun",
+        "source": "Vox·现象拆解",
+        "title": "Raw meat, Coca-Cola, and the world of alt diets | The Gray Area",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=jBKFYn5Ies0",
+        "date": "12-18",
+        "ts": 1797523200000
+      },
+      {
+        "cat": "fun",
+        "source": "Vox·现象拆解",
+        "title": "One state fixed gerrymandering. Here’s how.",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=VRtwUd0jwZA",
+        "date": "12-17",
+        "ts": 1797436800000
+      },
+      {
+        "cat": "fun",
+        "source": "LegalEagle·律师吐槽",
+        "title": "What it Means That Teenagers Killed Jackie Liang",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=8wIoz-qoo2U",
+        "date": "12-17",
+        "ts": 1797436800000
+      },
+      {
+        "cat": "tox",
+        "source": "Nature Drug Discovery",
+        "title": "AI platform designs dual-target peptides",
+        "summary": "",
+        "url": "https://www.nature.com/articles/d41573-026-00202-6",
+        "date": "12-16",
+        "ts": 1797350400000
+      },
+      {
+        "cat": "fun",
+        "source": "Wendover Productions·商业规则",
+        "title": "China’s Growing Influence in the Amazon",
+        "summary": "",
+        "url": "https://www.youtube.com/watch?v=s03YMVDpryA",
+        "date": "12-16",
+        "ts": 1797350400000
+      },
+      {
+        "cat": "aibio",
+        "source": "Nature Biotechnology",
+        "title": "Volumetric imaging",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41587-026-03380-1",
+        "date": "12-15",
+        "ts": 1797264000000
+      },
+      {
+        "cat": "fmcg",
+        "source": "ACS C&EN·化学品安全",
+        "title": "How PFAS could disrupt the thyroid",
+        "summary": "Forever chemicals in the body can bind to thyroid cells, and early studies link exposure to thyroid cancer",
+        "url": "https://cen.acs.org/policy/global-health/pfos-thyroid-disorders-hormones-t3-t4-cancer/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+        "date": "12-12",
+        "ts": 1797015173000
+      },
+      {
+        "cat": "fmcg",
+        "source": "Perfumer & Flavorist+",
+        "title": "Perfumer & Flavorist+ Expo to Explore What's Next in Fragrance Innovation",
+        "summary": "The Smell showcase will explore fine fragrance, personal and home care concepts, sustainable scent solutions and AI-assisted perfumery.",
+        "url": "https://www.perfumerflavorist.com/fragrance/ambient-scent/news/22979830/perfumer-flavorist-expo-to-explore-whats-next-in-fragrance-innovation",
+        "date": "12-10",
+        "ts": 1796852283000
+      },
+      {
+        "cat": "fmcg",
+        "source": "ACS C&EN·化学品安全",
+        "title": "The future of cool may be in reviving old refrigerants",
+        "summary": "PFAS concerns are leading some firms to consider natural products instead of fluorochemicals",
+        "url": "https://cen.acs.org/business/specialty-chemicals/future-cool-reviving-old-refrigerants/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+        "date": "12-09",
+        "ts": 1796754791000
+      },
+      {
+        "cat": "aibio",
+        "source": "Nature Biotechnology",
+        "title": "FDA probes tumor links to Zolgensma gene therapy",
+        "summary": "",
+        "url": "https://www.nature.com/articles/s41587-026-03413-9",
+        "date": "12-09",
+        "ts": 1796745600000
+      },
+      {
+        "cat": "fmcg",
+        "source": "ACS C&EN·化学品安全",
+        "title": "Business Watch: Fragrance ingredient firms fined for price-fixing, and more",
+        "summary": "Here’s what we’re watching in the chemical and pharmaceutical industries this week",
+        "url": "https://cen.acs.org/business/business-watch-firmenich-givaudan-iff-fragrance-ingredients/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+        "date": "12-02",
+        "ts": 1796158993000
+      },
+      {
+        "cat": "sentinel",
+        "source": "AI替代边界哨·保形预测/毒理基准",
+        "title": "Reliability-aware molecular screening for drug-induced liver injury in predictive toxicology under chemical scaffold shift",
+        "summary": "期刊/平台：Frontiers in Pharmacology",
+        "url": "https://doi.org/10.3389/fphar.2026.1976307",
+        "date": "11-02",
+        "ts": 1793548800000
+      },
+      {
+        "cat": "fmcg",
+        "source": "Perfumer & Flavorist+",
+        "title": "AI Takes on Odor Strength: New Study Maps the Molecular Drivers of Fragrance Impact",
+        "summary": "Odor strength reportedly proved consistently predictable across a range of state-of-the-art models.",
+        "url": "https://www.perfumerflavorist.com/fragrance/regulatory-research/article/22967461/ai-takes-on-odor-strength-new-study-maps-the-molecular-drivers-of-fragrance-impact",
+        "date": "05-22",
+        "ts": 1779460220000
+      },
+      {
+        "cat": "sentinel",
+        "source": "AI替代边界哨·保形预测/毒理基准",
+        "title": "ProQSAR: A modular and reproducible framework for small-data QSAR modeling with fit-and-use models",
+        "summary": "期刊/平台：Journal of Cheminformatics",
+        "url": "https://doi.org/10.1186/s13321-026-01175-9",
+        "date": "04-22",
+        "ts": 1776787200000
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "updatedAt": "2026-12-20T10:06:44.653484+08:00",
     "updatedLabel": "12-20 10:06",
