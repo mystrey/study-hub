@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T11:17:07.148069+08:00",
-  "updatedLabel": "12-25 11:17",
-  "okSources": 25,
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T11:14:44.294957+08:00",
+  "updatedLabel": "12-26 11:14",
+  "okSources": 26,
   "totalSources": 32,
   "categories": {
     "sentinel": {
@@ -47,16 +47,24 @@
     }
   },
   "editorial": {
-    "headline": "2026-12-25 高信噪比精选（39 条）",
-    "tldr": "已去噪提纯并直采 25/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-26 高信噪比精选（40 条）",
+    "tldr": "已去噪提纯并直采 26/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
-        "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
+        "title": "DNA‐Encoded Libraries: Principles and Applications",
+        "cat": "AI 制药",
+        "what": "期刊/平台：Wiley eBooks",
+        "why": "精准命中你的核心赛道「小分子与蛋白 AI 制药」，零付费墙可直达原文。",
+        "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
+        "url": "https://doi.org/10.1002/9781394309252"
+      },
+      {
+        "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
         "cat": "毒理与PBPK",
-        "what": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
+        "what": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
         "why": "精准命中你的核心赛道「计算毒理 / PBPK / NAMs」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
       },
       {
         "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
@@ -65,50 +73,42 @@
         "why": "精准命中你的核心赛道「高信噪比观察哨（监管/JD/XBI/AI边界）」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
         "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK"
-      },
-      {
-        "title": "红杉中国医疗成员企业2026年度盘点｜HealthcareView - 红杉",
-        "cat": "制药巨头",
-        "what": "来源：GNews·药企研发中文（12-25）",
-        "why": "精准命中你的核心赛道「跨国药企研发管线」，零付费墙可直达原文。",
-        "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQOFgxSVc5aWN2SFVVV3JPWEtJSTZScVdXTDVaZHA5YmVoeFVnTWVycktsdTg2T2dibURQSjUwMDF0MlAtVUlSYVZMR3gtd3MzeXNQSVBZY2l2WkhXLWhBbUFlYm5rY1JXZVYxQ1pmbmpvTEgzMnc2eDJrdXhkcy1WZm5ZX00yR1NyVTRKVkhjbTRvUDVEMEFwY2NnRzA4LUsydzFBU0JBdHpvOXlCMDZ2RWI5S3U5Z1VXU0RrcWVXTkIzbnNLNVBLQzExbnU2VjV6WDhybl90WU1ZRjF4bEk4YWZ2OVhIcUJnU1RDeE9FVHBobkRBVXhiVjNfNHhkYS1QckhualdiY19RRGkzbWlkbER4S0l3QQ?oc=5"
       }
     ],
     "ielts_bonus": {
       "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
-      "quote": "A history of the Supreme Court’s surprisingly controversial Christmas party",
+      "quote": "The most economic holiday movie (Classic)",
       "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
   },
   "items": [
     {
-      "cat": "tox",
-      "source": "PubMed·In Vitro Model",
-      "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
-      "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "12-25",
-      "ts": 1798168627663
+      "cat": "aibio",
+      "source": "OpenAlex·AI制药",
+      "title": "DNA‐Encoded Libraries: Principles and Applications",
+      "summary": "期刊/平台：Wiley eBooks",
+      "url": "https://doi.org/10.1002/9781394309252",
+      "date": "01-08",
+      "ts": 1799337600000
     },
     {
-      "cat": "tox",
-      "source": "PubMed·Toxicol In Vitro",
-      "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
-      "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
-      "date": "12-25",
-      "ts": 1798168627663
+      "cat": "aibio",
+      "source": "OpenAlex·AI制药",
+      "title": "Assay-based machine learning: rethinking evaluation in drug discovery",
+      "summary": "期刊/平台：Digital Discovery",
+      "url": "https://doi.org/10.1039/d6dd00472e",
+      "date": "01-01",
+      "ts": 1798732800000
     },
     {
-      "cat": "tox",
-      "source": "PubMed·Comput Biol Chem",
-      "title": "A statistical evaluation of the predictive performance of M-polynomial descriptors for anticancer agents.",
-      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 43097824）",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43097824/",
-      "date": "12-25",
-      "ts": 1798168627663
+      "cat": "aibio",
+      "source": "OpenAlex·AI制药",
+      "title": "Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions",
+      "summary": "期刊/平台：Chemical Science",
+      "url": "https://doi.org/10.1039/d6sc05965a",
+      "date": "01-01",
+      "ts": 1798732800000
     },
     {
       "cat": "tox",
@@ -116,8 +116,35 @@
       "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "12-25",
-      "ts": 1798168627662
+      "date": "12-26",
+      "ts": 1798254885006
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·In Vitro Model",
+      "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
+      "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
+      "date": "12-26",
+      "ts": 1798254885006
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·Toxicol In Vitro",
+      "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
+      "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
+      "date": "12-26",
+      "ts": 1798254885006
+    },
+    {
+      "cat": "tox",
+      "source": "PubMed·Comput Biol Chem",
+      "title": "A statistical evaluation of the predictive performance of M-polynomial descriptors for anticancer agents.",
+      "summary": "PubMed 最新文献（Comput Biol Chem，PMID: 43097824）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097824/",
+      "date": "12-26",
+      "ts": 1798254885006
     },
     {
       "cat": "sentinel",
@@ -125,8 +152,17 @@
       "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
       "summary": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
       "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
-      "date": "12-25",
-      "ts": 1798168626160
+      "date": "12-26",
+      "ts": 1798254883301
+    },
+    {
+      "cat": "econ_law",
+      "source": "NPR Planet Money·带文稿",
+      "title": "The most economic holiday movie (Classic)",
+      "summary": "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes. Hee-haw! Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 c",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club",
+      "date": "12-26",
+      "ts": 1798232400000
     },
     {
       "cat": "pharma",
@@ -165,6 +201,15 @@
       "ts": 1798120800000
     },
     {
+      "cat": "pharma",
+      "source": "GNews·药企研发中文",
+      "title": "辉瑞创新抗菌药物思福诺获批在中国境内生产 - 东方财富",
+      "summary": "辉瑞创新抗菌药物思福诺获批在中国境内生产 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aOWw4SW9pZHlqRkdHZHhQTlNEZFBYRXVYUE1tWjNqckx4WUdQdnNPU3dZWjQ5TzRwcWtuSmFrbkNXWEJXbXNiLWdZV1BVUmY1REwyYXB1Z0pKd2gxb0tIbg?oc=5",
+      "date": "12-24",
+      "ts": 1798115464000
+    },
+    {
       "cat": "sentinel",
       "source": "医药资本周期哨·XBI/美联储利率",
       "title": "From Measles and Peptides to Medical Miracles in 2026 - Bloomberg.com",
@@ -174,6 +219,15 @@
       "ts": 1798114263000
     },
     {
+      "cat": "econ_law",
+      "source": "GNews·经济与医药政策",
+      "title": "The Eighth District Labor Market: A Snapshot - Federal Reserve Bank of St. Louis",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmVRVk90VERJLUxxRGYzR0Jsd1pCWHE3bk9ILWJJUkUxc2NBNjZNSGJSTGI5dW9ud3ZIX3gtdTRJRVQzaVRvbGdRN0FTUl9qV3NYeko1UGxjYWVTU0lkMHlzbGYyWjI1RTJBVW9JbW5JZFd4eV9QNFhuZWZnc21IUHZvRi14cVBVakhBaUNMQVFaZw?oc=5",
+      "date": "12-24",
+      "ts": 1798112101000
+    },
+    {
       "cat": "sentinel",
       "source": "监管落地哨·FDA/EMA/PARC",
       "title": "NAMs Are Moving Toward Primary Evidence Status in Biotherapeutic IND Packages - The Clinical Trial Vanguard",
@@ -181,15 +235,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLW80QVFJRmdwU3JINDZzZDRhaGp3R1JXMnIzWGdWNTdMSVBVZTVuMG5aRlJGM0QwcWtLTm1YNWRMRDRyc0RVMWZEMFdJczJDTGd3b1V3MHNLcmpqVWlsdDJlT3JFbXA4ZHlCcUt4MzRTdDBKN2RsQ240UmZZbmtnV0lVWF9rZ1JsWmpaXzQybHF3cER2RG9rRXVITG9JMUlVMkx4SjBVWi01dlROYkFjXzRKTnpuc2h5eC1PSGE4Zy1zaXIwTkI0VnZoYlEzcDlDQUE?oc=5",
       "date": "12-24",
       "ts": 1798098682000
-    },
-    {
-      "cat": "fmcg",
-      "source": "GNews·香精日化研发安全",
-      "title": "Unilever tries to balance AI with human judgement in marketing - Valor International",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYW5wNVBiODZ2RWRfcjRhNm9vOG1ORmZIZHJqUUNtZ3pnTklQdjFCNWREeGE4RWNxQ0EzR1YxN2JVZWhDeU00YXBSX2hyUl9zUGJqQ2c1VnR3RmVSQ01vMDN2QzRlRmU2clBER2lBUkVSSW5MalFDenRSMkdUZUpGTVMxRjdNWGtteGU5SUVFQW9zN1V4ektnM3JXSDhpS0F3b0pKb2tDOFI5OWhXRXE2MmFHTjdKRndnb3BObWliR1hNR0xNTDY3bDRR0gHYAUFVX3lxTFBUVEZCV0lfOG91ZUtrZm1aMXZueGppOEhUdHNabkJMaXNwaXRicXoyY0puenFERm92d0JUNjhlWllZYjdmRHhCU2h5d3BISHl2eEZROXpGbnV6bV93OGpRZTdiMG1LenRQRWpOX29BeS00VlIxTTJkZjdDbEVndGxBb1pKNThYWk9WNFpSb040aEk3TGs4dk9TVHZhWURCNVBFbERZbEg0dnZtdUR6QkN6V2dpV2ZLVnFWY0hyeTM0VERyc1pRT1hGUGhUU1ROMkdocGxLX3lMcQ?oc=5",
-      "date": "12-24",
-      "ts": 1798063200000
     },
     {
       "cat": "pharma",
@@ -228,33 +273,6 @@
       "ts": 1798038060000
     },
     {
-      "cat": "pharma",
-      "source": "BioPharma Dive",
-      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-      "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcome",
-      "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
-      "date": "12-23",
-      "ts": 1798029720000
-    },
-    {
-      "cat": "econ_law",
-      "source": "NPR Planet Money·带文稿",
-      "title": "The Santa Suit (update)",
-      "summary": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that af",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
-      "date": "12-23",
-      "ts": 1798012800000
-    },
-    {
-      "cat": "econ_law",
-      "source": "GNews·专利/反垄断/AI法",
-      "title": "Michigan AG files new lawsuit against fossil fuel companies for antitrust law violations - MLex",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVXAyNlEwWmNuNm8yaXNzMVVTOHJhQlJQSzh5dHVrWTZkdENBR0MtRnh3N1FmMkRiN1ZSUXFaU3gtaXc1a01ueWM5cHh3YllJNHVfd1p0MHhTdTZ6cUdZWFNWS3FneGRraEc4R1lfaGY5Y011cHRNaU1yTzJWMlI1UmVDUF9oeExGUDFva0hmaXFsR0xwVUQwUFltRm8taVhiQ09EclRTUDFYOUs4amt5d2JtTWJtazN2bXk1Y21GZjdIVE1hY2RRSlY3Z9IBWkFVX3lxTE1vY0JtMlhJNHBJUnlsRzZOYi1veGd2bkw2OUZNejh3bDRZMjlMbXRBMkJJZl94bUJJMk01RkF3Q09Vc1dJWFpJYnVGQ0pxV0xHMWZpVlA5Z3pvZw?oc=5",
-      "date": "12-23",
-      "ts": 1797976993000
-    },
-    {
       "cat": "aibio",
       "source": "GNews·AI药物与蛋白设计",
       "title": "Insilico Medicine rolls out closed-loop AI drug discovery system, setting sights on cyclic peptides - FirstWord Pharma",
@@ -264,15 +282,6 @@
       "ts": 1797973295000
     },
     {
-      "cat": "aibio",
-      "source": "Nature Biotechnology",
-      "title": "Wild and untamed Patagonian brew",
-      "summary": "",
-      "url": "https://www.nature.com/articles/s41587-026-03438-0",
-      "date": "12-23",
-      "ts": 1797955200000
-    },
-    {
       "cat": "fmcg",
       "source": "ACS C&EN·化学品安全",
       "title": "How urban PFAS pollution is reshaped by wildfire",
@@ -280,6 +289,15 @@
       "url": "https://cen.acs.org/environment/persistent-pollutants/la-wildfire-pfas-tfa-pollution/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
       "date": "12-22",
       "ts": 1797952773000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
+      "date": "12-22",
+      "ts": 1797926400000
     },
     {
       "cat": "fmcg",
@@ -302,11 +320,11 @@
     {
       "cat": "nih",
       "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "Latest ECHA Committee Reports Confirm Direction of Travel on EU REACH PFAS Restriction, Next Step to European Commission - Arnold & Porter",
+      "title": "A New Layer To EPA's PFAS Roadmap - Legal 500",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb1RtVmhRakNLbWZIQnEwWHVXdjF1UkFuTUtIWjcyVU84RjcxUmwtYkFieDRJQ1NpN29XMEhmcE5yaDRneHRId0xxM2dFYXhod2tKV0gwZUJPb29iLThtMzE5M3M0amxWZEowT1lteWQwSVBURTFkQlA2YWctZUZfTTZWZzVhZlhzbVNzcldQanYwS21pRS14VkQ5VEp5V1p2MVFnQkFoLXBFWXljN0ljRm14OXVkVUxuTEFzT2lHeXctWkdhamhZNEVYU2NMdUlVVnZjYkdpRGpPNldGaHFqWGF2WHA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTEd6LWtzRThGMFhoYU5CeXpHcU10WlBYMl9IN2ltTm41Q2NNN0FwQW9oLV9CZi1WN3JtY2ZsUVV5MWVPSVN1UWxLWDJqdzZpNVJNaVlaR3NYZTFQR1lwdFZFa0tNdVRoUERpdkhPd1FBWDJkMncwY19oUU9oelUwc2pBSUNlbGFJbjVTNHNwMGZHenBDTnpNaGpHRDRKQQ?oc=5",
       "date": "12-22",
-      "ts": 1797888735000
+      "ts": 1797887347000
     },
     {
       "cat": "aibio",
@@ -328,21 +346,21 @@
     },
     {
       "cat": "fun",
-      "source": "Vox·现象拆解",
-      "title": "What do companies owe you after a layoff? | Best of Luck",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump Plays Lawyer",
       "summary": "",
-      "url": "https://www.youtube.com/watch?v=JFkrJjvGFMk",
+      "url": "https://www.youtube.com/watch?v=ySP1GSA9LCM",
       "date": "12-22",
       "ts": 1797868800000
     },
     {
       "cat": "fun",
       "source": "Vox·现象拆解",
-      "title": "Why the US military tracks Santa",
+      "title": "What do companies owe you after a layoff? | Best of Luck",
       "summary": "",
-      "url": "https://www.youtube.com/watch?v=NpH9iAxD3gk",
-      "date": "12-21",
-      "ts": 1797782400000
+      "url": "https://www.youtube.com/watch?v=JFkrJjvGFMk",
+      "date": "12-22",
+      "ts": 1797868800000
     },
     {
       "cat": "sentinel",
@@ -354,6 +372,33 @@
       "ts": 1797782400000
     },
     {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump Doesn’t Understand How Vetoes Work",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=4KCgnCiC1fs",
+      "date": "12-21",
+      "ts": 1797782400000
+    },
+    {
+      "cat": "fun",
+      "source": "Vox·现象拆解",
+      "title": "Why the US military tracks Santa",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=NpH9iAxD3gk",
+      "date": "12-21",
+      "ts": 1797782400000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Charges For ICE Agent Who Shot Alex Pretti",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=4pe9G90FqCM",
+      "date": "12-20",
+      "ts": 1797696000000
+    },
+    {
       "cat": "fmcg",
       "source": "GNews·日化研发中文",
       "title": "合作38年后，欧莱雅“上桌”成阿玛尼股东，下的什么棋？ - 21财经",
@@ -361,24 +406,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaTR2a2pkbllCS1A2TUN6SVdlSjBvNUFlUzNyYjdhUVB1RG5GZmt4RGZLc1hUZEVwWkd4SnhQbkVxMll1RlpjLXE0SzJzMjdmSGRyV2ZPQ0l2VmJoNThmV2dzZlNOYTUyWmluekxSSFhaTm5OejJER1dkN0xjZWRfN3c1aWU4a1BRdU4tZQ?oc=5",
       "date": "12-19",
       "ts": 1797691320000
-    },
-    {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "Farmers, Advocates Sound Alarm on EPA’s Failure to Regulate Contaminated Sewage Sludge as Farmer v. EPA Lawsuit Moves Through Federal Appeal",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmxHb1BSMWoweEJvLVg1UWhjbV9VTmxrYXR1ZHNvaWJkalNEQ1dWTFVUeXFJNEI3WGJLLW9oUjBNNVBQdkMxSVR3Uk8tQ2JwNzlBMVVLZC1ELURfR2p4aDg5QlJteUZxZkZSaDE2YXdpU1N6N3pjbFJYRkttSm5wbnhFR3UxaWtjaEJMSzBjM0dqcXhndUhNU241T2x3R3ZXaFVN?oc=5",
-      "date": "12-19",
-      "ts": 1797627635000
-    },
-    {
-      "cat": "aibio",
-      "source": "GNews·AI药物与蛋白设计",
-      "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery - Fierce Biotech",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5",
-      "date": "12-18",
-      "ts": 1797606600000
     },
     {
       "cat": "fmcg",
@@ -390,13 +417,13 @@
       "ts": 1797561260000
     },
     {
-      "cat": "fun",
-      "source": "Vox·现象拆解",
-      "title": "Inside the world of dark nutrition | The Gray Area",
+      "cat": "fmcg",
+      "source": "GNews·香精日化研发安全",
+      "title": "GLP-1 users scale back holiday treats, not traditions, Givaudan research finds - Nutrition Insight",
       "summary": "",
-      "url": "https://www.youtube.com/watch?v=jBKFYn5Ies0",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBueHl6S21hQ3BYbUpyYVphTGw1S2sxaGt2MzZ0ZEVjSVM4UGF2YVhzZFEza0JDaFZ2cjZBN1dZMmhCMjNDRlBUaFlCVG5lWWZYcU9qaEdtalFpLW5jTFBHVVFWaGZHNk9DejEySzJzdnoyTW9ZRnVyeDJHT0tabUxBbjk?oc=5",
       "date": "12-18",
-      "ts": 1797523200000
+      "ts": 1797554581000
     },
     {
       "cat": "sentinel",
@@ -408,31 +435,13 @@
       "ts": 1797523200000
     },
     {
-      "cat": "aibio",
-      "source": "GNews·AI药物与蛋白设计",
-      "title": "Google DeepMind releases 154.7 million AlphaFold Kinome predictions - R&D World",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1g0bHJKU0x5NlZhOUc4ODdMR1FBWXJPRDNPZWY0ckFSY01iNkJONGkxU2lkaE1PTUpZTTF4d052YTRKeDZBOEVCZnBCNndxUURoMEdId2VXYUFLNGs3X1hIWHVpWW83ZVNGR3cxZ3YzaDUtR041RU4ydEZuUlgwZDE2STVTRHlvc2c?oc=5",
-      "date": "12-16",
-      "ts": 1797377509000
-    },
-    {
-      "cat": "fun",
-      "source": "Wendover Productions·商业规则",
-      "title": "China’s Growing Influence in the Amazon",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=s03YMVDpryA",
-      "date": "12-16",
-      "ts": 1797350400000
-    },
-    {
-      "cat": "fun",
-      "source": "Wendover Productions·商业规则",
-      "title": "The Decay of the National Park Service",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=uyCqyj-MDNg",
-      "date": "12-01",
-      "ts": 1796054400000
+      "cat": "sentinel",
+      "source": "AI替代边界哨·保形预测/毒理基准",
+      "title": "Reliability-aware molecular screening for drug-induced liver injury in predictive toxicology under chemical scaffold shift",
+      "summary": "期刊/平台：Frontiers in Pharmacology",
+      "url": "https://doi.org/10.3389/fphar.2026.1976307",
+      "date": "11-02",
+      "ts": 1793548800000
     }
   ]
 }
