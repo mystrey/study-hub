@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T12:48:18.743798+08:00",
-  "updatedLabel": "12-29 12:48",
-  "okSources": 23,
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T11:37:58.165176+08:00",
+  "updatedLabel": "12-30 11:37",
+  "okSources": 26,
   "totalSources": 32,
   "categories": {
     "sentinel": {
@@ -47,8 +47,8 @@
     }
   },
   "editorial": {
-    "headline": "2026-12-29 高信噪比精选（34 条）",
-    "tldr": "已去噪提纯并直采 23/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2026-12-30 高信噪比精选（38 条）",
+    "tldr": "已去噪提纯并直采 26/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
         "title": "DNA‐Encoded Libraries: Principles and Applications",
@@ -77,7 +77,7 @@
     ],
     "ielts_bonus": {
       "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
-      "quote": "February argument session will include major immigration dispute, case on race and school admissions",
+      "quote": "The Law and Limits of Trump’s Strikes on Cuba",
       "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
@@ -116,8 +116,8 @@
       "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "12-29",
-      "ts": 1798519699073
+      "date": "12-30",
+      "ts": 1798601878697
     },
     {
       "cat": "tox",
@@ -125,8 +125,8 @@
       "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "12-29",
-      "ts": 1798519699073
+      "date": "12-30",
+      "ts": 1798601878697
     },
     {
       "cat": "tox",
@@ -134,8 +134,8 @@
       "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
       "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
-      "date": "12-29",
-      "ts": 1798519699073
+      "date": "12-30",
+      "ts": 1798601878697
     },
     {
       "cat": "tox",
@@ -143,8 +143,8 @@
       "title": "MS2Kd: A mass spectrometry data driven machine learning model for predicting the adsorption coefficient of microplastics-unknown structure c",
       "summary": "PubMed 最新文献（Anal Chim Acta，PMID: 43243361）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43243361/",
-      "date": "12-29",
-      "ts": 1798519699073
+      "date": "12-30",
+      "ts": 1798601878697
     },
     {
       "cat": "sentinel",
@@ -152,89 +152,125 @@
       "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
       "summary": "每半年（1月/7月）定时扫一次：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
       "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
-      "date": "12-29",
-      "ts": 1798519697787
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "February argument session will include major immigration dispute, case on race and school admissions",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
-      "date": "12-29",
-      "ts": 1798485242000
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
-      "date": "12-29",
-      "ts": 1798480732000
-    },
-    {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Own Goal on the Northern Border",
-      "summary": "Washington’s Self-Defeating Canada Policy",
-      "url": "https://www.lawfaremedia.org/article/own-goal-on-the-northern-border",
-      "date": "12-29",
-      "ts": 1798473996000
-    },
-    {
-      "cat": "econ_law",
-      "source": "SCOTUSblog·法律判例",
-      "title": "The Supreme Court’s year of deferring dangerously",
-      "summary": "",
-      "url": "https://www.scotusblog.com/2026/12/the-supreme-courts-year-of-deferring-dangerously/",
-      "date": "12-28",
-      "ts": 1798470000000
-    },
-    {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Lawfare Daily: Ryan Fedasiuk on AI, China, and Export Controls",
-      "summary": "Peter Harrel and Ryan Fedasiuk discuss the strategic dynamics of U.S.-China AI competition, export controls and more.",
-      "url": "https://www.lawfaremedia.org/article/lawfare-daily--ryan-fedasiuk-on-ai--china--and-export-controls",
-      "date": "12-28",
-      "ts": 1798455611000
+      "date": "12-30",
+      "ts": 1798601877173
     },
     {
       "cat": "pharma",
       "source": "GNews·药企研发中文",
-      "title": "阿斯利康3款经典原研药将退出中国，涉降糖、抗血小板及慢阻肺等治疗领域 - 21财经",
+      "title": "医药行业行业研究：礼来研发日更新：替尔泊肽的背后和之后是什么？ - ByDrug",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1Q2TF9FRU1GN0hCTl9pTklfbHBxVjZQRjBRUmdTSURScERhdTJuYzUzcjJ6Ti05VS1fWC14RHdmWEdVdW84cWhNeHhMSFkwZlRBM2RhbzBITm5yRmxvdmdhM3pmTVc3MC1jLWR2QWNMUWhqZ2tkaXJmRWVYSktwRno0VHItYUVNU25uRQ?oc=5",
-      "date": "12-28",
-      "ts": 1798455068000
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUpoUzRsWGtSU2tJU0pBdWVqUk9veEF2YVI0VnBoaW9PdzdKTG41ME9YLVdJc2FRZXBuT2pVN3hrWENYdEZhWElpTjNaT2JKeXRtd3FMY3BhYm5BSnFOT000MDhhU1A2ZTR4Tk9Xang0SjdUZXdzNTVMMUoxQzZ6eA?oc=5",
+      "date": "12-30",
+      "ts": 1798593097000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "OMB Reviewing Final Rule that Will Amend TSCA Section 8(a)(7) PFAS Reporting Rule - The National Law Review",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMk5TMVM5eDZkdV9QQUZRa1IyZkpKbTFMTnhWTUEzREd3YTQ4WDRELUpuYjFIOWxaVlFlTFBHYjlBSk5OMUJWNnBFNEVfUDZMWV9zbkRPaWlaR0twYm1xejJuTGI2dEs3WFpWREVKSkNsMzM1OFQyX3ZXb29VaGdscm1MdWYyU3gxU0dzY2ExelFYYkRJMU9LSzZBUTdtNExtRWtYc2JMOETSAa4BQVVfeXFMT2lCbnBVTzV3X0h4WGZKQVNiM0FvRlQ5NU5jVWlXZ3I0M2FrOFlGLU9SaXpCWFk2bTRZWjZRdkg0SWVBLW1meWxkYXBOTXlPYndqS0tTOENsZjhSLXpYZEJGTERWT3pFcWFMQVZYQjlnVzNHVFZ4eTVnU1Q2U2h2YnZ5ZHVtZk9iTUJqMjhUMEgyMFVhVUFMaWtUTXNtRDU0emxId1dZSllkSmRVQTVn?oc=5",
+      "date": "12-30",
+      "ts": 1798588659000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Lawfare·科技与法律",
+      "title": "The Law and Limits of Trump’s Strikes on Cuba",
+      "summary": "Trump’s show of strength in Havana is revealing the weakness of his America First foreign policy.",
+      "url": "https://www.lawfaremedia.org/article/the-law-and-limits-of-trump-s-strikes-on-cuba",
+      "date": "12-30",
+      "ts": 1798584901000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "Testing done with EPA grant money finds PFAS contamination in Allegan County - WOODTV.com",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0hmdDJxQ1M5NVJPX3RwdDBNUEprdmhhempPa1lnbjhtS2I1V0E0MUhJOEFxZ1p1aEtHeExGT3gyR1VWT0RCZUNZTkZvanhmTHltaGZyMW83TlEyWENnSXhKblJZX0xUaHFvUTlTcDlteGxwWjJLN0pNQVQ3Nk1JRi1LUjJDLTk5NnhQd2FUaUttRUIxMEQ0NlFweTlVc0NmV0RiTG5DRTBNNmMzV3hEczVHbmdJMmlVQl9kaNIBwgFBVV95cUxPdlVYclBIU1RLa0k3UVQ3VmxNZTI4V0lUUDJSQlZkWjZKUWx0WHJHS3J2c1RaZTNsMFcwRmtNcG9oTXFWenhCMU5ITkNSZmJHaEJmQTJNc09CWHU2Vk9PRVh4OHJWcGxjcUVzaXYxdmFfU2RCSmlBQzdERXI1ZFhzUHI3bUhkUFlWTVdDNUFXR2F1cWJVUHNRMXRGZnpYRHZmSXpaVDItNVF2NTh5Ul9MbUxLaHhYR1RPbzF0NHRkNjZNdw?oc=5",
+      "date": "12-30",
+      "ts": 1798569866000
+    },
+    {
+      "cat": "econ_law",
+      "source": "Lawfare·科技与法律",
+      "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
+      "summary": "The growing role of AI agents raises a question for the law: what to do when nonhuman entities cause harm, do business, or are treated in ways that matter to others?",
+      "url": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents",
+      "date": "12-30",
+      "ts": 1798566529000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "The Supreme Court and Indian country criminal jurisdiction: Part 1 of 3",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/the-supreme-court-and-indian-country-criminal-jurisdiction-part-1-of-3/",
+      "date": "12-29",
+      "ts": 1798556400000
+    },
+    {
+      "cat": "pharma",
+      "source": "GNews·制药巨头研发",
+      "title": "AstraZeneca pays $374M as Ionis parts ways on Wainua after cardiomyopathy stumble - Fierce Pharma",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXFETWtzdE9tQm9XZWJPM2JQNVVOeFRiWUxlRVY5NmVEWHZicmFYOXU0aXlOUTBEOEh3a2RtSHRYV3YwTnVwb0dHZlZGYmVqelNNQWZqZzVxZUM2aG85bEY3RURYUThJSmY5NTJCdXdrejVMd3J2TzhpTmoxR2lFTE9MX285SHhSWU01enllS29SRE11YzYxc3RqRG9SeUJCWEs0ZkRXZWIyRmNlZnBsNmlVUGNiZw?oc=5",
+      "date": "12-29",
+      "ts": 1798555664000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "Kagan’s and Roberts’ competing visions of presidential power",
+      "summary": "",
+      "url": "https://www.scotusblog.com/2026/12/kagan-and-roberts-competing-visions-of-presidential-power/",
+      "date": "12-29",
+      "ts": 1798554600000
+    },
+    {
+      "cat": "econ_law",
+      "source": "SCOTUSblog·法律判例",
+      "title": "Trump administration brings battle over homelessness funding to SCOTUS",
+      "summary": "Plus, the February argument session will open with a major immigration dispute.",
+      "url": "https://www.scotusblog.com/2026/12/trump-administration-brings-battle-over-homelessness-funding-to-scotus/",
+      "date": "12-29",
+      "ts": 1798552800000
     },
     {
       "cat": "pharma",
       "source": "STAT News",
-      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-      "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
-      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
-      "date": "12-28",
-      "ts": 1798450200000
+      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "date": "12-29",
+      "ts": 1798536600000
     },
     {
       "cat": "pharma",
       "source": "STAT News",
-      "title": "Opinion: HIV prevention is being held back by American health policy",
-      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
-      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
-      "date": "12-28",
-      "ts": 1798450200000
+      "title": "3 questions about drug and addiction policy to watch",
+      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "date": "12-29",
+      "ts": 1798536600000
     },
     {
       "cat": "pharma",
       "source": "GNews·药企研发中文",
-      "title": "红杉中国医疗成员企业2026年度盘点｜HealthcareView - 红杉",
+      "title": "君合助力辉瑞达成最高26.3亿美元的体内CAR-T独家许可合作 - 君合",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQOFgxSVc5aWN2SFVVV3JPWEtJSTZScVdXTDVaZHA5YmVoeFVnTWVycktsdTg2T2dibURQSjUwMDF0MlAtVUlSYVZMR3gtd3MzeXNQSVBZY2l2WkhXLWhBbUFlYm5rY1JXZVYxQ1pmbmpvTEgzMnc2eDJrdXhkcy1WZm5ZX00yR1NyVTRKVkhjbTRvUDVEMEFwY2NnRzA4LUsydzFBU0JBdHpvOXlCMDZ2RWI5S3U5Z1VXU0RrcWVXTkIzbnNLNVBLQzExbnU2VjV6WDhybl90WU1ZRjF4bEk4YWZ2OVhIcUJnU1RDeE9FVHBobkRBVXhiVjNfNHhkYS1QckhualdiY19RRGkzbWlkbER4S0l3QQ?oc=5",
-      "date": "12-25",
-      "ts": 1798167408000
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wQkFOWXFBTm5ZU3ktek1JQ2pPT2J5M0YtakEyMmpvS2dlbk9qM1FTM3AycS1sZFdwdndtV2JkWFE2aW9EQkNr?oc=5",
+      "date": "12-29",
+      "ts": 1798536474000
+    },
+    {
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "U.S. EPA Finalized PFAS Reporting Rule Requires Submittal Of 12 Years Of PFAS Data - Legal 500",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV0ZjQTRHb3pxWEl4Z2I3STJqaE45aFh2VmQ0TjBTZzZaR1dzbkxVWF9Db0p3a3U2ZDY2OEtKNXNWZlpjNUNNbmZ6NjhMeVlyZjRtSnBzZTZQYklLdXZjd1JiQUdEZUFJZDBKYnM0SVhxU01NRUIwTGMxWXV3QkN0QmRSM2doQUgxWDJ2aVUzZ19qSEVsa0lOc045YUxONUw2ckxvUG5IU1hmd2xlNktyMVJKNU9TUU4tclBoV1B0dmJDYzlmSlVOVHhEYjRpT2xiLUZkX0d4aG54U2RT?oc=5",
+      "date": "12-29",
+      "ts": 1798533841000
     },
     {
       "cat": "sentinel",
@@ -282,15 +318,6 @@
       "ts": 1798086519000
     },
     {
-      "cat": "pharma",
-      "source": "STAT News",
-      "title": "New vaccine tested in mice may prevent stomach cancer",
-      "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
-      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-      "date": "12-24",
-      "ts": 1798052400000
-    },
-    {
       "cat": "nih",
       "source": "GNews·NIH/FDA/EPA/ECHA",
       "title": "New York Proposes Limits for PFAS in Drinking Water, in Line With Revoked EPA Standards - Food Safety Magazine",
@@ -309,24 +336,6 @@
       "ts": 1798002121000
     },
     {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "EPA Seeks Nominations for Members and Ad Hoc Expert Peer Reviewers for SACC - JD Supra",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWXZDQnBnODZnVU0zWnFUeGRzSEQ3cTF5VEk5YlhFYzIwaXAzQ0FwVTNnTG5QU0Q2QkxKV2djbmhtalNNSEtEUGJkUmdWYUMxYkFjd2pIT2NRdmozQWw0bXFrTmZJOEJJX1hlMDNqVlhLR1h1ZndzNnpLeEtYY1R4Yk1jSHJwNnM?oc=5",
-      "date": "12-23",
-      "ts": 1797975736000
-    },
-    {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "EPA Advances On Key PFAS Roadmap Deadlines - Legal 500",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdm5qYVZEMHFCU0xXUWNxeDF4Mm80WmtDZ1ZkRE5tZl9xYXhLenFPNTh5QUdXb0pNekVkSXo2dGxWODBOdkc1cHQ1R1Z4VE1YUS1GdHhaQ0ItU2hycXNzOUg2UHFOZ0tZYkxLaXlZVTR1UUs3TXJtaWxGVEM0VEVPYjc3LUt4V0tQX1VENGktMkM1amN6OFZjVXdKb0ZqTlE2SjBzN0ItR3JBZw?oc=5",
-      "date": "12-23",
-      "ts": 1797961313000
-    },
-    {
       "cat": "fmcg",
       "source": "ACS C&EN·化学品安全",
       "title": "How urban PFAS pollution is reshaped by wildfire",
@@ -336,22 +345,13 @@
       "ts": 1797952773000
     },
     {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "Chiquita Canyon Landfill, Castaic, CA - U.S. Environmental Protection Agency (.gov)",
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump Plays Lawyer",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yOVp6T1NxOVJGUzJPb01pVlhXdy1OZzJfZmlpYzNSZHZMazFIWDVkd0U1VnNDaWZLdDJUaTlsSGxLRnhyNkFSTnNvb1F5SjdJdkpRNk1MY3V5dTA?oc=5",
+      "url": "https://www.youtube.com/watch?v=ySP1GSA9LCM",
       "date": "12-22",
-      "ts": 1797926400000
-    },
-    {
-      "cat": "fmcg",
-      "source": "GNews·日化研发中文",
-      "title": "美妆AR试色色差ΔE6.8 欧莱雅等禁用AI逼真人脸宣传功效 - 观点网",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sNnJoNmZGWlBPV1BKSWxVa0ZCMGI2MHU5ZDQ4UDJ4c0lfQUwwSnp5VW9qUW1lODdEbTMtV1ZmdVZqWW84NkZ0LVpoa1RHNzJaWThBeVZBX0R2cXNONUxZXzF3?oc=5",
-      "date": "12-22",
-      "ts": 1797907184000
+      "ts": 1797868800000
     },
     {
       "cat": "fmcg",
@@ -363,6 +363,33 @@
       "ts": 1797814800000
     },
     {
+      "cat": "sentinel",
+      "source": "AI替代边界哨·Spjuth/pharmbio",
+      "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 chemsafe-agent：AI Agent for Chemical Safety",
+      "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
+      "url": "https://github.com/pharmbio/chemsafe-agent",
+      "date": "12-21",
+      "ts": 1797782400000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Trump Doesn’t Understand How Vetoes Work",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=4KCgnCiC1fs",
+      "date": "12-21",
+      "ts": 1797782400000
+    },
+    {
+      "cat": "fun",
+      "source": "LegalEagle·律师吐槽",
+      "title": "Charges For ICE Agent Who Shot Alex Pretti",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=4pe9G90FqCM",
+      "date": "12-20",
+      "ts": 1797696000000
+    },
+    {
       "cat": "fmcg",
       "source": "GNews·日化研发中文",
       "title": "合作38年后，欧莱雅“上桌”成阿玛尼股东，下的什么棋？ - 21财经",
@@ -372,15 +399,6 @@
       "ts": 1797691320000
     },
     {
-      "cat": "nih",
-      "source": "US FDA 官方公告",
-      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
-      "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-      "date": "12-19",
-      "ts": 1797633276000
-    },
-    {
       "cat": "fmcg",
       "source": "GNews·日化研发中文",
       "title": "欧莱雅将收购阿玛尼集团10%股份_公司新闻_财经 - 证券之星",
@@ -388,6 +406,24 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56WXVtdnV0dndBb0RiUkZoTnVBQkkwcl83ZjZ5SFUzdnZwb2Nob3NkMUw1N3lmWEVEOXFKLWYwLUNhcm1aMFFNdmFoMnF0RzIwdklIYlhwaUh4YjBhZVZXMg?oc=5",
       "date": "12-18",
       "ts": 1797561260000
+    },
+    {
+      "cat": "fmcg",
+      "source": "GNews·香精日化研发安全",
+      "title": "GLP-1 users scale back holiday treats, not traditions, Givaudan research finds - Nutrition Insight",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBueHl6S21hQ3BYbUpyYVphTGw1S2sxaGt2MzZ0ZEVjSVM4UGF2YVhzZFEza0JDaFZ2cjZBN1dZMmhCMjNDRlBUaFlCVG5lWWZYcU9qaEdtalFpLW5jTFBHVVFWaGZHNk9DejEySzJzdnoyTW9ZRnVyeDJHT0tabUxBbjk?oc=5",
+      "date": "12-18",
+      "ts": 1797554581000
+    },
+    {
+      "cat": "sentinel",
+      "source": "AI替代边界哨·Spjuth/pharmbio",
+      "title": "[AI边界哨] Ola Spjuth/pharmbio 更新 repuragent：Multi-agentic AI system for Drug Repurposing",
+      "summary": "盯紧自动化实验 + Agentic 毒理工作流（chemsafe-agent / Phenaros），锚定基准设计、脏数据审计与保形预测拒判价值。",
+      "url": "https://github.com/pharmbio/repuragent",
+      "date": "12-18",
+      "ts": 1797523200000
     }
   ]
 }
