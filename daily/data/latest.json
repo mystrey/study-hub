@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T11:55:00.334968+08:00",
-  "updatedLabel": "01-01 11:55",
-  "okSources": 27,
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T11:36:29.343905+08:00",
+  "updatedLabel": "01-02 11:36",
+  "okSources": 25,
   "totalSources": 32,
   "categories": {
     "sentinel": {
@@ -47,8 +47,8 @@
     }
   },
   "editorial": {
-    "headline": "2027-01-01 高信噪比精选（40 条）",
-    "tldr": "已去噪提纯并直采 27/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
+    "headline": "2027-01-02 高信噪比精选（39 条）",
+    "tldr": "已去噪提纯并直采 25/32 个免费全球权威源，剔除付费墙/股价页/营销软文与纯组学流水线，严格对齐你的五高赛道。",
     "top3": [
       {
         "title": "DNA‐Encoded Libraries: Principles and Applications",
@@ -59,12 +59,12 @@
         "url": "https://doi.org/10.1002/9781394309252"
       },
       {
-        "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
+        "title": "MS2Kd: A mass spectrometry data driven machine learning model for predicting the adsorption coefficient of microplastics-unknown structure c",
         "cat": "毒理与PBPK",
-        "what": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
+        "what": "PubMed 最新文献（Anal Chim Acta，PMID: 43243361）",
         "why": "精准命中你的核心赛道「计算毒理 / PBPK / NAMs」，零付费墙可直达原文。",
         "impact": "在 DSH Go 里点「5分钟日报」或点右上角复制，单次不到 ¥0.01 即可生成深度中文精读。",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243361/"
       },
       {
         "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
@@ -77,7 +77,7 @@
     ],
     "ielts_bonus": {
       "topic": "今日 1 分钟法经 / 摸鱼彩蛋",
-      "quote": "Chief justice’s year-end report cautions against “intemperate criticism” of the judiciary",
+      "quote": "AI is killing the web. What’s coming next?",
       "takeaway": "打开「摸鱼下饭」或「经济与法律」Tab 挑 1 条带官英字幕/文字稿的新片或播客，图一乐顺手养语感，绝不背词打卡。"
     },
     "ai_generated": false
@@ -94,12 +94,21 @@
     },
     {
       "cat": "tox",
+      "source": "PubMed·Anal Chim Acta",
+      "title": "MS2Kd: A mass spectrometry data driven machine learning model for predicting the adsorption coefficient of microplastics-unknown structure c",
+      "summary": "PubMed 最新文献（Anal Chim Acta，PMID: 43243361）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243361/",
+      "date": "01-02",
+      "ts": 1798860989805
+    },
+    {
+      "cat": "tox",
       "source": "PubMed·In Vitro Model",
       "title": "Human-relevant 3D in vitro liver spheroids for preclinical hepatotoxicity prediction.",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43121741）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121741/",
-      "date": "01-01",
-      "ts": 1798775700652
+      "date": "01-02",
+      "ts": 1798860989804
     },
     {
       "cat": "tox",
@@ -107,8 +116,8 @@
       "title": "Engineering human biology In vitro: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-a",
       "summary": "PubMed 最新文献（In Vitro Model，PMID: 43105020）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105020/",
-      "date": "01-01",
-      "ts": 1798775700652
+      "date": "01-02",
+      "ts": 1798860989804
     },
     {
       "cat": "tox",
@@ -116,17 +125,8 @@
       "title": "Particle-adapted next-generation risk assessment of micro- and nanoplastics from food contact materials: Integrating PBK/PBTK, AOPs and expl",
       "summary": "PubMed 最新文献（Toxicol In Vitro，PMID: 42933706）",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42933706/",
-      "date": "01-01",
-      "ts": 1798775700652
-    },
-    {
-      "cat": "tox",
-      "source": "PubMed·Anal Chim Acta",
-      "title": "MS2Kd: A mass spectrometry data driven machine learning model for predicting the adsorption coefficient of microplastics-unknown structure c",
-      "summary": "PubMed 最新文献（Anal Chim Acta，PMID: 43243361）",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43243361/",
-      "date": "01-01",
-      "ts": 1798775700652
+      "date": "01-02",
+      "ts": 1798860989804
     },
     {
       "cat": "sentinel",
@@ -134,8 +134,26 @@
       "title": "[真实JD词频哨] BioSpace 直查 Roche/Novartis/AZ/Lilly/Certara 毒理与 PBPK 在招岗位",
       "summary": "【本月为半年 JD 词频复盘窗口】：直接看 Computational Toxicologist / Pharmacometrics / PBPK 真实岗位词频，看大厂真正付钱的工具链与监管能力。",
       "url": "https://www.biospace.com/jobs/?Keywords=Computational+Toxicology+OR+Pharmacometrics+OR+PBPK",
+      "date": "01-02",
+      "ts": 1798860988378
+    },
+    {
+      "cat": "econ_law",
+      "source": "NPR Planet Money·带文稿",
+      "title": "AI is killing the web. What’s coming next?",
+      "summary": "The web as we know it is facing an existential threat. We talk to three businesses on the frontlines: Reddit, Shopify, and our very own NPR. A lot of people aren’t clicking through",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search",
+      "date": "01-02",
+      "ts": 1798840800000
+    },
+    {
+      "cat": "pharma",
+      "source": "GNews·制药巨头研发",
+      "title": "Previewing Expected FDA Decisions in Neurology for 2027 - NeurologyLive",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjY5Q244d2UwN1Vrb055SEZsSVI4U2dvdnNHY29aSnhhTU0ybWZCUHZlWUZFQmo1M0VPMUxEd0daTDBELVlWYmhtVDdRM0RySTgwcWVCbWdua18xdFBUNjRYV21HS2dsZmU0dm1VamJvQ0ZieVRkY3dqUl91OXdHZlUwT0tZU3dZLUZOaDR0aWE?oc=5",
       "date": "01-01",
-      "ts": 1798775699388
+      "ts": 1798814807000
     },
     {
       "cat": "econ_law",
@@ -147,13 +165,13 @@
       "ts": 1798758000000
     },
     {
-      "cat": "econ_law",
-      "source": "Lawfare·科技与法律",
-      "title": "Rational Security: The “Hosts of Past, Present, and Future” Special End-of-Year Edition",
-      "summary": "Scott R. Anderson, Benjamin Wittes, Shane Harris, Tyler McBrien, Julia Curlee and Michael Feinberg talk over listener-submitted topics and object lessons",
-      "url": "https://www.lawfaremedia.org/article/rational-security--the--hosts-of-past--present--and-future--special-end-of-year-edition",
+      "cat": "nih",
+      "source": "GNews·NIH/FDA/EPA/ECHA",
+      "title": "The Battle Over Guidance Is Joined Again: EPA Finalizes Its Mountaintop Removal Guidance - Legal 500",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYU9HR3VrMGxWSV80Nlc1bWJmZV83TE50WkpEdDNNRjRYVm1TNzYxVUNUWTh5LWRVVkxSV28xOW5nZmZtdXdIdHNKMl9iVWpPOWdUaFNqN1Q4NVcwWkswSDFKZHdGekJqLU1GMVhENzJTanc4UlM4QWJqQmxNQXhGcjJkSkVyeENrTDUzclBlX0lWUHFraDZDbU9DRDREZFlmS1JMN3JNeF9Ed3hMMzc1b19xaWNnbFVpZjV2ZndLaGd4ajdyRThhUDlseFg1eG93c0MyLU1ZOEtCa1BIQUlQQS1DeDQ5MU9YV1JrTXB3Nk1UNERwTFgxbnVSNGc?oc=5",
       "date": "01-01",
-      "ts": 1798736400000
+      "ts": 1798744633000
     },
     {
       "cat": "aibio",
@@ -181,6 +199,15 @@
       "url": "https://www.scotusblog.com/2026/12/the-supreme-court-wraps-up-2026/",
       "date": "12-31",
       "ts": 1798725600000
+    },
+    {
+      "cat": "pharma",
+      "source": "GNews·药企研发中文",
+      "title": "阿斯利康：莎伏乐在中国获批用于治疗中重度系统性红斑狼疮 - 东方财富",
+      "summary": "阿斯利康：莎伏乐在中国获批用于治疗中重度系统性红斑狼疮 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50anJybEtPamc4T1J4WTRBUFEyUjlfemNNdDRHUE5SMjB1ekpQaVl1d0lhQV9NWXpzb2tLdW1qX0hRT1RTcnNsOGRtNkNrOG5kWXdwV21PNjRrR0duSUhZdFNxVWFLUQ?oc=5",
+      "date": "12-31",
+      "ts": 1798704827000
     },
     {
       "cat": "fmcg",
@@ -273,33 +300,6 @@
       "ts": 1798555664000
     },
     {
-      "cat": "pharma",
-      "source": "STAT News",
-      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
-      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
-      "date": "12-29",
-      "ts": 1798536600000
-    },
-    {
-      "cat": "pharma",
-      "source": "STAT News",
-      "title": "3 questions about drug and addiction policy to watch",
-      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
-      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
-      "date": "12-29",
-      "ts": 1798536600000
-    },
-    {
-      "cat": "nih",
-      "source": "GNews·NIH/FDA/EPA/ECHA",
-      "title": "U.S. EPA Finalized PFAS Reporting Rule Requires Submittal Of 12 Years Of PFAS Data - Legal 500",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV0ZjQTRHb3pxWEl4Z2I3STJqaE45aFh2VmQ0TjBTZzZaR1dzbkxVWF9Db0p3a3U2ZDY2OEtKNXNWZlpjNUNNbmZ6NjhMeVlyZjRtSnBzZTZQYklLdXZjd1JiQUdEZUFJZDBKYnM0SVhxU01NRUIwTGMxWXV3QkN0QmRSM2doQUgxWDJ2aVUzZ19qSEVsa0lOc045YUxONUw2ckxvUG5IU1hmd2xlNktyMVJKNU9TUU4tclBoV1B0dmJDYzlmSlVOVHhEYjRpT2xiLUZkX0d4aG54U2RT?oc=5",
-      "date": "12-29",
-      "ts": 1798533841000
-    },
-    {
       "cat": "fmcg",
       "source": "GNews·香精日化研发安全",
       "title": "Unilever Business Model: How Unilever Makes Money (2026) - FourWeekMBA",
@@ -336,6 +336,15 @@
       "ts": 1798205700000
     },
     {
+      "cat": "aibio",
+      "source": "GNews·AI药物与蛋白设计",
+      "title": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold? - eu.36kr.com",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5",
+      "date": "12-25",
+      "ts": 1798188825000
+    },
+    {
       "cat": "tox",
       "source": "GNews·计算毒理/PBPK",
       "title": "Fig. 1. Overview of developing linked pharmacometrics-pharmacoeconomics (PMPE) model for tacrolimus (TAC). - EurekAlert!",
@@ -364,39 +373,21 @@
     },
     {
       "cat": "fmcg",
-      "source": "GNews·日化研发中文",
-      "title": "Armani 集团15％股权出售协议达成，欧莱雅正式入局 - Forbes China",
-      "summary": "Armani 集团15％股权出售协议达成，欧莱雅正式入局 Forbes China",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiTFBNSkNYVWFvWkxPQ2ljRWQ5UVBta0Z6ekRmbTRZazk2ZDJNYVNLemplS1pLMjJ3dFYza1E4WU11aEx2d2tsU2JxWGw5WDA?oc=5",
-      "date": "12-24",
-      "ts": 1798103669000
-    },
-    {
-      "cat": "sentinel",
-      "source": "监管落地哨·FDA/EMA/PARC",
-      "title": "NAMs Are Moving Toward Primary Evidence Status in Biotherapeutic IND Packages - The Clinical Trial Vanguard",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLW80QVFJRmdwU3JINDZzZDRhaGp3R1JXMnIzWGdWNTdMSVBVZTVuMG5aRlJGM0QwcWtLTm1YNWRMRDRyc0RVMWZEMFdJczJDTGd3b1V3MHNLcmpqVWlsdDJlT3JFbXA4ZHlCcUt4MzRTdDBKN2RsQ240UmZZbmtnV0lVWF9rZ1JsWmpaXzQybHF3cER2RG9rRXVITG9JMUlVMkx4SjBVWi01dlROYkFjXzRKTnpuc2h5eC1PSGE4Zy1zaXIwTkI0VnZoYlEzcDlDQUE?oc=5",
-      "date": "12-24",
-      "ts": 1798098682000
-    },
-    {
-      "cat": "aibio",
-      "source": "GNews·AI药物与蛋白设计",
-      "title": "Dong-A ST joins Lilly’s AI drug discovery network as Korean participation grows - Korea Biomedical Review",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTkdRLVBrcVlxbmtha2FxQ2xBN2kxMDZuWmpVc2ttZWcwcFBFY1BFUlRJcnhicUZkMjZXd1VGV0lhLW9JZ05uUGQ2RWU1R20xa3NjSlBZQktkM0tubTRWQy1heG5INzktY2Y2bXRR0gFyQVVfeXFMUG03emRfMFN1R19TSVNybmk1c205TXE5elRUZ0JwZXRwNUV2OS12ZUZsMmN6UzRvaVRMdk1JRWNmOVBTQ3JBRHRMczhJeU1fZjN4dk5zdElwNUlsQnRHZ2lrZTdzWTVQR0pqdXhXaWNjSHp3?oc=5",
-      "date": "12-24",
-      "ts": 1798086519000
-    },
-    {
-      "cat": "fmcg",
       "source": "GNews·香精日化研发安全",
       "title": "December in review: US UPF definition, GLP-1 nutrition & acquisition deals - Nutrition Insight",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVVQb1Fvc0o0Rnh0dm8zMnhzSUlvZERxZEMtYVM4MkM4Z1VnZkN5Vl9IZXhCbVEweWpZcVg1TTN1V2x1UzNXcU9iX2k1UnZISFpuZEZ5YUppY01rUHBqcHczZUZabDNxWjdhUERwMzFBU21Rdk1vQW96U3FKOThEVzcyeFYtYU5LaVIxV3hib3ZoMFlWRWp2MWhrOHZSUQ?oc=5",
       "date": "12-23",
       "ts": 1797985073000
+    },
+    {
+      "cat": "fmcg",
+      "source": "ACS C&EN·化学品安全",
+      "title": "How urban PFAS pollution is reshaped by wildfire",
+      "summary": "The forever chemicals were pervasive in ash from the 2025 fires in Los Angeles County",
+      "url": "https://cen.acs.org/environment/persistent-pollutants/la-wildfire-pfas-tfa-pollution/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "date": "12-22",
+      "ts": 1797952773000
     },
     {
       "cat": "fun",
